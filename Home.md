@@ -1,9 +1,8 @@
 Welcome to the TrialoftheTitans wiki!
 
 
-
-Data Model
-
-Features
-
-Set-up
+# Features
+# Documentation
+## Data Model
+## Logic
+# Set-up

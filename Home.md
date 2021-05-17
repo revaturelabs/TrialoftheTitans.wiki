@@ -6,4 +6,5 @@ Welcome to the TrialoftheTitans wiki!
 ## Data Model
 ## Automation
 ## Code
+## Style Standards
 # Set-up

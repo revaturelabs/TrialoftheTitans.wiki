@@ -1,2 +1,3 @@
 
-![Trial of Titans Data Model (1)](https://user-images.githubusercontent.com/75951060/118865821-5f254e00-b8af-11eb-8201-522517bb0e4e.png)
+
+![Trial of Titans Data Model (2)](https://user-images.githubusercontent.com/75951060/118871821-f097be80-b8b5-11eb-8ca7-dfbc710646bd.png)

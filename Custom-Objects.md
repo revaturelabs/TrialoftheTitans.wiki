@@ -1,5 +1,6 @@
-## API Name: Candidatec
-## Child List Name: Candidates 
+# Titan
+## API Name: Titan__c
+## Child List Name: Titans
 
 | Required Fields  |                 |                 |
 |------------------|-----------------|-----------------|

@@ -3,7 +3,7 @@ Welcome to the TrialoftheTitans wiki!
 
 # Features
 # Documentation
-* [Custom Objects](https://github.com/revaturelabs/TrialoftheTitans/wiki/Custom-Object)
+* [Custom Objects]
 * Aura Components and appropriate bundle content
 * Aura Apex Controllers
 * Deployment Instructions

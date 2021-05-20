@@ -88,6 +88,35 @@
 | Label                  | API Name                  | Data Type           |
 | Skill                  | Skill__c                  | Lookup              |
 
+## Exam Result
+### API Name: Exam_Result__c
+ 
+
+| Required Fields  |                 |                 |
+|------------------|-----------------|-----------------|
+| Label            | API Name        | Data Type       |
+
+
+| Optional Fields        |                           |                     |
+|------------------------|---------------------------|---------------------|
+| Label                  | API Name                  | Data Type           |
+| Account                | Account__c                | Lookup(Account)     |
+| Exam                   | Exam__c                   | Lookup(Exam)        |
+
+## Hero Answer
+### API Name: Hero_Answer__c
+ 
+
+| Required Fields  |                 |                 |
+|------------------|-----------------|-----------------|
+| Label            | API Name        | Data Type       |
+| Exam Question    | Exam_Question__c| Master_Detail(Exam Question)|
+| Exam Result      | Exam_Result__c  | Master-Detail(Exam Result)|
+
+| Optional Fields        |                           |                     |
+|------------------------|---------------------------|---------------------|
+| Label                  | API Name                  | Data Type           |
+
 
 ## Cohort
 ### API Name: Cohort__c
@@ -128,34 +157,6 @@
 |------------------------|---------------------------|---------------------|
 | Label                  | API Name                  | Data Type           |
 
-## Exam Result
-### API Name: Exam_Result__c
- 
-
-| Required Fields  |                 |                 |
-|------------------|-----------------|-----------------|
-| Label            | API Name        | Data Type       |
-
-
-| Optional Fields        |                           |                     |
-|------------------------|---------------------------|---------------------|
-| Label                  | API Name                  | Data Type           |
-| Account                | Account__c                | Lookup(Account)     |
-| Exam                   | Exam__c                   | Lookup(Exam)        |
-
-## Hero Answer
-### API Name: Hero_Answer__c
- 
-
-| Required Fields  |                 |                 |
-|------------------|-----------------|-----------------|
-| Label            | API Name        | Data Type       |
-| Exam Question    | Exam_Question__c| Master_Detail(Exam Question)|
-| Exam Result      | Exam_Result__c  | Master-Detail(Exam Result)|
-
-| Optional Fields        |                           |                     |
-|------------------------|---------------------------|---------------------|
-| Label                  | API Name                  | Data Type           |
 
 
 

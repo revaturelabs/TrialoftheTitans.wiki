@@ -61,6 +61,32 @@
 |------------------------|---------------------------|---------------------|
 | Label                  | API Name                  | Data Type           |
 
+## Question Assignment
+### API Name: Question_Assignment__c
+
+| Required Fields  |                     |                 |
+|------------------|---------------------|-----------------|
+| Label            | API Name            | Data Type       |
+| Exam Question    | Exam_Question__c    | Master-Detail   |
+| Question Pool    | Question_Pool__c    | Master-Detail   |
+
+
+| Optional Fields        |                           |                     |
+|------------------------|---------------------------|---------------------|
+| Label                  | API Name                  | Data Type           |
+
+## Question Exam Assignment
+### API Name: Exam_Question__c
+
+| Required Fields  |                     |                 |
+|------------------|---------------------|-----------------|
+| Label            | API Name            | Data Type       |
+
+
+| Optional Fields        |                           |                     |
+|------------------------|---------------------------|---------------------|
+| Label                  | API Name                  | Data Type           |
+| Skill                  | Skill__c                  | Lookup              |
 
 
 

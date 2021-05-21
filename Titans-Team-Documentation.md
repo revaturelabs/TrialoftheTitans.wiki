@@ -1,7 +1,7 @@
 Welcome to the Titans Team Documentation wiki!
 
 
-# Features
+# Features and Usage
 # Documentation
 * 
 *

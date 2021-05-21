@@ -4,10 +4,10 @@ Welcome to the TrialoftheTitans wiki!
 # Features
 # Documentation
 * [Custom Objects](https://github.com/revaturelabs/TrialoftheTitans/wiki/Custom-Objects)
-* [Entity Relationship Diagram](https://github.com/revaturelabs/TrialoftheTitans/wiki/Entity-Relationship-Diagram)
+* [Data Model](https://github.com/revaturelabs/TrialoftheTitans/wiki/Data-Model)
 * [Hero Hub Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Hero-Hub-Documentation)
-*
-*
+* Exam Team Documentation
+* Titans Team Documentation
 * Aura Components and appropriate bundle content
 * Aura Apex Controllers
 * Deployment Instructions

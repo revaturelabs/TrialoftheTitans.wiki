@@ -5,7 +5,7 @@ Welcome to the TrialoftheTitans wiki!
 # Documentation
 * [Custom Objects](https://github.com/revaturelabs/TrialoftheTitans/wiki/Custom-Objects)
 * [Entity Relationship Diagram](https://github.com/revaturelabs/TrialoftheTitans/wiki/Entity-Relationship-Diagram)
-* 
+* [Hero Hub Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Hero-Hub-Documentation)
 *
 *
 * Aura Components and appropriate bundle content

@@ -11,6 +11,55 @@
 | Label                  | API Name                  | Data Type           |
 | Curriculum             | Curriculum__c             | Lookup              |
 
+## Curriculum
+### API Name: Curriculum__c
+
+Dependant Package: Core
+Required In: Core
+
+### Required Fields
+
+| Label            | API Name        | Data Type       | In Package      |
+|------------------|-----------------|-----------------|-----------------|
+
+### Optional Fields
+
+| Label                  | API Name                  | Data Type           | In Package          |
+|------------------------|---------------------------|---------------------|---------------------|
+| Technology             | Technology__c             | Global Picklist     | Core                |
+
+## Curriculum
+### API Name: Curriculum__c
+
+Dependant Package: Core
+Required In: Core
+
+### Required Fields
+
+| Label            | API Name        | Data Type       | In Package      |
+|------------------|-----------------|-----------------|-----------------|
+
+### Optional Fields
+
+| Label                  | API Name                  | Data Type           | In Package          |
+|------------------------|---------------------------|---------------------|---------------------|
+| Technology             | Technology__c             | Global Picklist     | Core                |
+
+
+## Curriculum
+### API Name: Curriculum__c
+
+### Required Fields
+
+| Label            | API Name        | Data Type       | In Package      |
+|------------------|-----------------|-----------------|-----------------|
+
+### Optional Fields
+
+| Label                  | API Name                  | Data Type           | In Package          |
+|------------------------|---------------------------|---------------------|---------------------|
+| Technology             | Technology__c             | Global Picklist     | Core                |
+
 ## Technology
 ### API Name: Technology__c
 

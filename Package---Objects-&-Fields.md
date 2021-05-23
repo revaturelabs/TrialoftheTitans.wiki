@@ -195,7 +195,7 @@ Required In: Hero Hub
 | Label            | API Name        | Data Type          | In Package      |
 |------------------|-----------------|--------------------|-----------------|
 | Team             | Team__c         | Master-Detail(Team)| Hero Hub        |
-| Name             | Squad_Name__c   | Text Field         | Hero Hub        |
+| Squad Name       | Name            | Text               | Hero Hub        |
 
 ### Optional Fields
 

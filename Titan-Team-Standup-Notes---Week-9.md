@@ -1,14 +1,14 @@
 # Monday 5/24
 ### Alex
-* 
+* Completed set up of package for group to pull from
 ### Moises
-* 
+* Worked on Wireframe and  set up scratch org
 ### Dominic
-*
+*Worked on wireframe and set up scratch org 
 ### Abdulloh 
-*  
+*  worked on wireframe and set up scratch org
 ### Numair
-*
+* assisted with package creation
 # Tuesday 5/25
 ### Alex
 * 

@@ -47,12 +47,12 @@ Required In: Exam, Titan
 
 #### Optional Fields
 
-| Label                  | API Name                  | Data Type           | In Package						|
+| Label                  | API Name                  | Data Type           | In Package		  |
 |------------------------|---------------------------|---------------------|----------------------|
-| Label                  | API Name                  | Data Type           |	Exam								|
-| Titan                  | Titan__c                  | Lookup              |	Exam								|
-| Default Passing Grade  | Default_Passing_Grade__c  | Percent(3,0)        |	Exam								|
-| Default Time Limit     | Default_Time_Limit__c     | Number(18,0)        |	Exam								|
+| Label                  | API Name                  | Data Type           |	Exam		  |
+| Titan                  | Titan__c                  | Lookup              |	Exam		  |
+| Default Passing Grade  | Default_Passing_Grade__c  | Percent(3,0)        |	Exam		  |
+| Default Time Limit     | Default_Time_Limit__c     | Number(18,0)        |	Exam		  |
 
 
 ## Exam Question
@@ -112,10 +112,10 @@ Required In: Exam, Hero Hub
 
 #### Required Fields
 
-| Label            | API Name        | Data Type       						 | In Package      |
+| Label            | API Name        | Data Type       		   | In Package      |
 |------------------|-----------------|-----------------------------|-----------------|
-| Exam Question    | Exam_Question__c| Master_Detail(Exam Question)| Exam			 			 |
-| Exam Result      | Exam_Result__c  | Master-Detail(Exam Result)  | Exam      			 |
+| Exam Question    | Exam_Question__c| Master_Detail(Exam Question)| Exam	     |
+| Exam Result      | Exam_Result__c  | Master-Detail(Exam Result)  | Exam      	     |
 
 #### Optional Fields
 |------------------------|---------------------------|---------------------|---------------------|
@@ -152,13 +152,13 @@ Required In: Exam
 
 | Label            | API Name            | Data Type       | In Package           |
 |------------------|---------------------|-----------------|----------------------|
-| Question Pool    |Question_Pool_Exam__c| Master-Detail   |	Exam								|
+| Question Pool    |Question_Pool_Exam__c| Master-Detail   |	Exam		  |
 
 #### Optional Fields
 
 | Label                  | API Name                  | Data Type           |In Package            |
 |------------------------|---------------------------|---------------------|----------------------|
-| Questions to Pull      | Qeustions_to_Pull__c      |       Number        |	Exam								|
+| Questions to Pull      | Qeustions_to_Pull__c      |       Number        |	Exam		  |
 
 
 ## Skill
@@ -172,11 +172,11 @@ Required In: Hero Hub, Exam, Titan Page
 | Label            | API Name           | Data Type       | In Package      |
 |------------------|--------------------|-----------------|-----------------|
 | Titan            | Titan__c           | Master-Detail   | Core            |
-| Skill Name			 | Skill_Name__c	    | Text						| Core            |
-| Skill Breakdown  | Skill_Breakdown__C | Text area    		| Core            |
-| Assignments      | Assignments__C  		| Text            | Core            |
-| Skill Type       | Skill_Type__c   		| multiselect PL  | Core            |
-| Status					 | Status__c			 		| picklist				| Core            |
+| Skill Name	   | Skill_Name__c	| Text		  | Core            |
+| Skill Breakdown  | Skill_Breakdown__C | Text area    	  | Core            |
+| Assignments      | Assignments__C  	| Text            | Core            |
+| Skill Type       | Skill_Type__c   	| multiselect PL  | Core            |
+| Status	   | Status__c		| picklist	  | Core            |
 
 #### Optional Fields
 

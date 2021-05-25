@@ -15,7 +15,7 @@
 ### Moises
 * 
 ### Dominic
-*
+* Updated scratch org with current package version. Began developing components.
 ### Abdulloh 
 *  
 ### Numair

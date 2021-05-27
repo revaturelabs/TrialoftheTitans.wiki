@@ -11,26 +11,26 @@
 * assisted with package creation
 # Tuesday 5/25
 ### Alex
-* 
+* Completed package setup
 ### Moises
-* 
+* Began developing components
 ### Dominic
 * Updated scratch org with current package version. Began developing components.
 ### Abdulloh 
-*  
+*  Began developing components for Titan Conquest
 ### Numair
-*  
+*  Finished fleshing out fields
 # Wednesday 5/26
 ### Alex
-* 
+* Finished structure of main components, began logic
 ### Moises
-* 
+* Finished structure of main components, began logic
 ### Dominic
-*
+*Finished structure of main components, began logic
 ### Abdulloh 
-*  
+*  Continued developing messaging system
 ### Numair
-*  
+*  Finished structure of main components, began logic
 # Thursday 5/27
 ### Alex
 * 

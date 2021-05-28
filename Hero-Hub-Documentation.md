@@ -59,7 +59,7 @@ Description: Used to display chatter messages from a chatter group.
 Attributes:
 * content (Object) - A FeedItem containing the content for this component to display
 
-* Contains No Methods
+Contains No Methods
 
 ### CommunicationFeedTab
 Description: Used to create a tab containing a group the context user is a part of.
@@ -80,3 +80,20 @@ Attributes:
 
 Private Methods: 
 * SubmitMessage - Retrieves the text input, clears the text box and fires the MessageSendEvent.
+
+# Hero Hub Apex Class Documentation
+
+## CommunicationController
+Description: This class is used to interface with the server in order to retrieve and create chatter posts.
+
+Public Methods:
+* GetGroups() - Returns all the chatter groups the current context user is a part of, or an empty list if they are a part of no chatter groups.
+* GetGroupContent( String groupId ) - Returns all the chatter messages from the group id passed in, or an empty list if an invalid id is given.
+* PostMessageToGroup( String groupId, String message ) - Posts the string passed into message to the group with the id passed in groupId. It will then return a FeedItem of the created message, or null if an invalid group was specified.
+
+Private Methods:
+* GetContextUserId() - Returns the id of the current context user.
+
+- [x] Tests Written? 
+
+Code Coverage: 100%

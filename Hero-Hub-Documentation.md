@@ -1,8 +1,9 @@
 # Hero Hub Component Documentation
-## Universal Style Classes
-* user-team-color : The team colors of the current context user
-* lead-team-color : The team colors of the current leading team
-* alchemy-team-color : The team colors of Team Alchemy
-* amplifire-team-color : The team colors of Team Amplifire
-* synergy-team-color : The team colors of Team Synergy
-* vanquish-team-color : The team colors of Team Vanquish
+## Universal Style Variables
+Append -primary or -secondary to retrieve the appropriate color
+* user-team: The team colors of the current context user
+* lead-team: The team colors of the current leading team
+* alchemy : The team colors of Team Alchemy
+* amplifire : The team colors of Team Amplifire
+* synergy : The team colors of Team Synergy
+* vanquish : The team colors of Team Vanquish

@@ -8,19 +8,14 @@ Append -primary or -secondary to retrieve the appropriate color
 * --synergy : The team colors of Team Synergy
 * --vanquish : The team colors of Team Vanquish
 
-## Exam Package Components
-
-## Titan Page Components
-
-## Hero Hub Components
-### Communication Suite
-#### Events
+## Communication Suite
+### Events
 * TabSelectEvent - Used to notify the outer components that a tab has been selected.
   * tabName (String) - A string containing the name of the selected tab.
 * MessageSendEvent - Used to notify the other components that a message has been sent to the active group.
   * message (String) - A string containing the message contents.
   * activeTab (String) - A string containing the name of the active tab.
-#### Communication
+### Communication
 Description: Used to show the current context user's chatter feed and create new chatter messages.
 
 Attributes:
@@ -40,7 +35,7 @@ Helper Methods:
 * GetGroupIdFromTabName - Given a valid name for a group, returns that group's ID. Otherwise, returns an empty string.
 * RefreshFeed - Retrieves the content from the input group ID and refreshes the content view.
 
-#### CommunicationFeedControl
+### CommunicationFeedControl
 Description: Used to control the display of group tabs, message composition, and chatter messages.
 
 Attributes:
@@ -58,7 +53,7 @@ Public Methods:
 * SwapTabs - Used to swap active tabs to the selected tab.
 * AddPostedMessage - Used to add a message to the content list of the active tab. Note that this method is visual only, it will not actually post the message to the chatter group. Use the SendMessage method of the Communication component to send a message via a MessageSendEvent.
 
-#### CommunicationFeedItem
+### CommunicationFeedItem
 Description: Used to display chatter messages from a chatter group.
 
 Attributes:
@@ -66,7 +61,7 @@ Attributes:
 
 * Contains No Methods
 
-#### CommunicationFeedTab
+### CommunicationFeedTab
 Description: Used to create a tab containing a group the context user is a part of.
 
 Attributes:
@@ -77,7 +72,7 @@ Attributes:
 Private Methods:
 * TabSelected - Fires the tab selected event when a non-active tab is clicked.
 
-#### CommunicationFeedCompose
+### CommunicationFeedCompose
 Description: Used to create a text area for the user to input their desired chatter message and send that message.
 
 Attributes:

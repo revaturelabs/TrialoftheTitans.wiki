@@ -6,7 +6,7 @@ Welcome to the TrialoftheTitans wiki!
 * [Custom Objects](https://github.com/revaturelabs/TrialoftheTitans/wiki/Custom-Objects)
 * [Data Model](https://github.com/revaturelabs/TrialoftheTitans/wiki/Data-Model)
 * [Hero Hub Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Hero-Hub-Documentation)
-* Exam Team Documentation
+* [Exam Team Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Documentation)
 * [Package Information](https://github.com/revaturelabs/TrialoftheTitans/wiki/Package---Objects-&-Fields)
 * [Titans Team Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Titans-Team-Documentation)
 * Aura Components and appropriate bundle content

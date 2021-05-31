@@ -18,7 +18,6 @@ Helper Methods:
 * SplitString() - Split each question in text file into its own object and puts it in a list. Send the list along with titan and technology to ApexController.
 * SubmitClick(): Submit button handler, submit the file, clear the text and send user back to first page of wizard. Then use helper to parse questions into objects that will be sent toward ApexController.
 * SubmitQuestionList(): Takes the list of questions and titan and passes it to the Apex controller for parsing.
-* 
 
 # Exam Hub Apex Class Documentation
 

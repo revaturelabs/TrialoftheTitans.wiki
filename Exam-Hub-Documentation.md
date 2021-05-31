@@ -14,11 +14,14 @@ Helper Methods:
 
 # Exam Hub Apex Class Documentation
 
-## AuraGIFTImportController
+### AuraGIFTImportController
 Description: This class is used in the GiftImport component. Imports GIFT-formatted file, sorts questions, creates Exam_Question__c
 
 Public Methods:
 * ImportFile(List<ExamQuestion> questionList, String titan): Takes in titan and questionList from Aura controller and passes them on to other methods for parsing. Returns the number of created and updated records.
+* SortQuestions(List<ExamQuestion> examQuestionList): Sorts the questions taken in from the Aura component based on their types.
+* CreateRecords(Map<String,List<ExamQuestion>> sortedQuestions, String titan): Upserts Exam_Question__c records from sorted exam questions.
+* HandleInit(): Grabs list of titan and technology names and Ids and returns them to the GiftImport helper.
 
 Private Methods:
 None

@@ -73,9 +73,10 @@ Required In: Exam, Hero Hub
 | Skill                  | Skill__c                  | Lookup              | Exam                |
 | Answer Explanation     | Answer_Explanation__c     | Text Area (Long)    | Exam                |
 | Correct Answer(s)      | Correct_Answer_s__c       | Text(255)           | Exam                |
+| Missing Word?          | Missing_Word__c           | Checkbox            | Exam                |
 | Options                | Options__c                | Text(255)           | Exam                |
 | Question Text          | Question_Text__c          | Text Area (Long)    | Exam                |
-| Question Title         | Question_Title__c         | Text Area (Long)    | Exam                |
+| Question Title         | Name                      | Text                | Exam                |
 | Question Type          | Question_Type__c          | Picklist            | Exam                |
 
 
@@ -89,7 +90,7 @@ Required In: Hero Hub, Exam, Titan Page
 
 | Label            | API Name        | Data Type       | In Package      |
 |------------------|-----------------|-----------------|-----------------|
-|
+
 
 #### Optional Fields
 
@@ -97,7 +98,7 @@ Required In: Hero Hub, Exam, Titan Page
 |------------------------|---------------------------|---------------------|---------------------|
 | Account                | Account__c                | Lookup(Account)     | Exam                |
 | Exam                   | Exam__c                   | Lookup(Exam)        | Exam                |
-| Graded                 | Graded__c	 							 | Checkbox            | Exam                |
+| Graded                 | Graded__c	 	     | Checkbox            | Exam                |
 | Passing Grade Override | Passing_Grade_Override__c | Percent(3,0)        | Exam                |
 | Show Answer Explanations | Show_Answer_Explanations__c | Checkbox        | Exam                |
 | Status                 | Status__c                 | Picklist            | Exam                |

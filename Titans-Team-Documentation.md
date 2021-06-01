@@ -67,7 +67,7 @@ All Handler methods are referenced in the TitansLandingPage Controller as c"name
 
 ### Events
 * TitanPageLandingEvent - Used to discern which Titan we want to pul related information from.
-   * activeTitan (Titan__c) - an object containing the data of the selected Titan.
+    * activeTitan (Titan__c) - an object containing the data of the selected Titan.
 
 # ExamsLanding
 Description: This nested component should display the exams related to the Titan that the hero selects. 
@@ -79,10 +79,10 @@ Description: This nested component should display the exams related to the Titan
 ### Helper Methods
 All Handler methods are referenced in the TitansLandingPage Controller as c"name of method" (i.e. cSetExams)
 * hSetExams - a method that sets the list of queried Exams to the examsList attribute.
-* hRenderExams - 
 
 ### Events
 * ExamsLandingEvent - an event that takes the Id of the selected Titan so the ExamsLanding component can show the correct skills relating to the selected Titan.
+    * titanId (Id) - an attribute that contains the Id of the selected Titan. 
 
 # LandingSkills
 Description: This nested component should display the skills related to the Titan that the hero selects. 
@@ -93,11 +93,11 @@ Description: This nested component should display the skills related to the Tita
 
 
 ### Helper Methods
-* hRenderSkills - 
 * hSetSkills -  a method that sets the list of queried Skills to the skillsList attribute.
 
 ### Events
 * LandingSkillsEvent - an event that takes the Id of the selected Titan so the LandingSkills component can show the correct skills relating to the selected Titan.
+    * titanId (Id) - an attribute that contains the Id of the selected Titan. 
 
 # Technologies Used
 1. Apex

@@ -1,18 +1,46 @@
 Welcome to the Titans Team Documentation wiki!
 
+### TitansLandingPage
+# Attributes
+*
 
-# Features and Usage
-# Documentation
+# Handler Methods
 * 
 *
 *
+# 
+*
+### ExamsLanding
+# Attributes
+*
+
+# Handler Methods
+* 
+*
+*
+# 
+*
+### LandingSkills
+# Attributes
+*
+
+# Handler Methods
+* 
+*
+*
+# 
+*
 ## Aura Components Used
-*
-*
-*
-*
+* TitansPageLanding
+* LandingSkills
+* ExamLanding
 ## Technologies Used
+1. Apex
+2. Salesforce
+3. Visual Studio Code
+4. Figma
 ## Code
+* 
 ## Style Standards
 [Apex Style Guide](https://hackmd.io/-PO2OOr1Q3ipaWF4rLBnlg)
 <br/>

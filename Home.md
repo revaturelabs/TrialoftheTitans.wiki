@@ -9,8 +9,6 @@ Welcome to the TrialoftheTitans wiki!
 * [Hero Hub Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Hero-Hub-Documentation)
 * [Package Information](https://github.com/revaturelabs/TrialoftheTitans/wiki/Package---Objects-&-Fields)
 * [Titans Team Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Titans-Team-Documentation)
-* Aura Components and appropriate bundle content
-* Aura Apex Controllers
 * Deployment Instructions
 * Site Setup
 ## Data Model

@@ -10,21 +10,21 @@ Welcome to the Titans Team Documentation wiki!
 *
 # 
 *
-### ExamsLanding
-# Attributes
+# ExamsLanding
+### Attributes
 *
 
-# Handler Methods
+### Handler Methods
 * 
 *
 *
 # 
 *
-### LandingSkills
-# Attributes
+# LandingSkills
+### Attributes
 *
 
-# Handler Methods
+### Handler Methods
 * 
 *
 *

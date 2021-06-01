@@ -20,19 +20,19 @@ Description: Here are the custom Apex classes that were created to be able to ac
 
 ## ExamResultTriggerHandler
 ### Methods
-* mapResultstoTitans: method to create map from exam results to Titans.
+* mapResultstoTitans - method to create map from exam results to Titans.
     * Parameters: List<Exam_Result__c>
     * returns: Map<Exam_Result__c, Titan__c>
 
-* mapResultstoHeros: method to create map from exam results to Heroes.
+* mapResultstoHeros - method to create map from exam results to Heroes.
     * Parameters: List<Exam_Result__c>
     * returns: Map<Exam_Result__c, User>
 
-* mapResultstoExams: method to create map from exam results to Exams.
+* mapResultstoExams - method to create map from exam results to Exams.
     * Parameters: List<Exam_Result__c>
     * returns: Map<Exam_Result__c, Exam__c>
 
-* mapResultstoAccounts: method to create map from exam results to Accounts.
+* mapResultstoAccounts - method to create map from exam results to Accounts.
     * Parameters: List<Exam_Result__c>
     * returns: Map<Exam_Result__c, Account>
 

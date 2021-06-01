@@ -11,9 +11,7 @@ Welcome to the TrialoftheTitans wiki!
 * [Titans Team Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Titans-Team-Documentation)
 * Deployment Instructions
 * Site Setup
-## Data Model
-## Automation
-## Code
+
 ## Style Standards
 [Apex Style Guide](https://hackmd.io/-PO2OOr1Q3ipaWF4rLBnlg)
 <br/>
@@ -22,5 +20,3 @@ Welcome to the TrialoftheTitans wiki!
 [HTML/CSS Style Guide](https://hackmd.io/aP0GiMi_Q8S-zWPrl8d7EQ)
 <br/>
 [Javascript Style Guide](https://hackmd.io/8NvumSgkRA29Azga37eEeQ)
-
-# Set-up

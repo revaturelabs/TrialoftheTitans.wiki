@@ -1,7 +1,7 @@
 Welcome to the Titans Team Documentation wiki!
 
-### TitansLandingPage
-# Attributes
+# TitansLandingPage
+### Attributes
 *
 
 # Handler Methods

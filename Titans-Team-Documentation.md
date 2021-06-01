@@ -1,9 +1,9 @@
 Welcome to the Titans Team Documentation wiki, here we describe the individual bits and pieces of our whole Titans Page. The main goal of our page is to allow the logged-in Hero-User access to their respective Titans. The functionality simply allows the Hero to select any of the titans related to their Technology stack so they can view their exams and skills related to the selected titan. 
 
 # Objects Necessary 
-* Titan__c - 
-* Exam__c - 
-* Skill__c - 
+* Titan__c - This object contains all the information of the Titan that is related to the Cohort's curricula.
+* Exam__c - This object consists of the information related to the exams, each titan can have multiple related exams. The exams are used to gauge the performance of our hero user. 
+* Skill__c - This object contains data related to the skills, each titan can have multiple related skills. These skills are what the hero is expected to acquire in preparation for the exam. 
 
 # TitansLandingPage
 ### Attributes
@@ -40,7 +40,7 @@ All Handler methods are referenced in the TitansLandingPage Controller as c"name
 * hRenderExams - 
 
 ### Events
-* ExamsLandingEvent - 
+* ExamsLandingEvent - an event that takes the Id of the selected Titan so the ExamsLanding component can show the correct skills relating to the selected Titan.
 
 # LandingSkills
 ### Attributes
@@ -53,7 +53,7 @@ All Handler methods are referenced in the TitansLandingPage Controller as c"name
 * hSetSkills -  a method that sets the list of queried Skills to the skillsList attribute.
 
 ### Events
-* LandingSkillsEvent - 
+* LandingSkillsEvent - an event that takes the Id of the selected Titan so the LandingSkills component can show the correct skills relating to the selected Titan.
 
 # Aura Components Used
 * TitansPageLanding
@@ -65,9 +65,6 @@ All Handler methods are referenced in the TitansLandingPage Controller as c"name
 2. Salesforce
 3. Visual Studio Code
 4. Figma
-
-## Code
-* 
 
 # Style Standards
 [Apex Style Guide](https://hackmd.io/-PO2OOr1Q3ipaWF4rLBnlg)

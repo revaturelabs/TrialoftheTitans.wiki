@@ -1,3 +1,20 @@
+## Account
+## API Name: Account
+Dependant Package: Core
+Required In: All
+
+### Added Fields
+| Label            | API Name        | Data Type           | In Package |
+|------------------|-----------------|---------------------|------------|
+| Curriculum	   | Curriculum__c   | Lookup(Currriculum) | Core       |
+| Squad            | Squad__c	     | Lookup(Squad)	   | HeroHub    |
+| Team		   | Team__c         | Lookup(Team)	   | Titan      |
+
+### Record Types
+| Label            | API Name        | In Package |
+|------------------|-----------------|------------|
+| Hero		   | Hero            | Core	  |
+
 ## Titan
 ### API Name: Titan__c
 
@@ -171,13 +188,13 @@ Required In: Exam
 Dependent Package: Exam
 Required In: Exam
 
-#### Required Fields
+### Required Fields
 
 | Label            | API Name            | Data Type       | In Package           |
 |------------------|---------------------|-----------------|----------------------|
 
 
-#### Optional Fields
+### Optional Fields
 
 | Label                  | API Name                  | Data Type           |In Package            |
 |------------------------|---------------------------|---------------------|----------------------|
@@ -188,40 +205,53 @@ Required In: Exam
 ### API Name: Cohort__c
  
 
-| Required Fields  |                 |                 |
-|------------------|-----------------|-----------------|
-| Label            | API Name        | Data Type       |
+### Required Fields
 
-| Optional Fields        |                           |                     |
-|------------------------|---------------------------|---------------------|
+| Label            | API Name        | Data Type       |
+|------------------|-----------------|-----------------|
+
+
+### Optional Fields
+
 | Label                  | API Name                  | Data Type           |
+|------------------------|---------------------------|---------------------|
 | Curriculum             | Curriculum__c             | Lookup(Curriculum)  |
 
 
 ## Squad
 ### API Name: Squad__c
  
+### Required Fields
 
-| Required Fields  |                 |                 |
-|------------------|-----------------|-----------------|
-| Label            | API Name        | Data Type       |
+| Label            | API Name        | Data Type          |
+|------------------|-----------------|--------------------|
 | Team             | Team__c         | Master-Detail(Team)|
 
-| Optional Fields        |                           |                     |
-|------------------------|---------------------------|---------------------|
+### Optional Fields
+
 | Label                  | API Name                  | Data Type           |
+|------------------------|---------------------------|---------------------|
+| Score                  | Score__c                  | Number              |
+
+
 
 ## Team
 ### API Name: Team__c
  
+### Required Fields
 
-| Required Fields  |                 |                 |
-|------------------|-----------------|-----------------|
 | Label            | API Name        | Data Type       |
+|------------------|-----------------|-----------------|
 
-| Optional Fields        |                           |                     |
-|------------------------|---------------------------|---------------------|
-| Label                  | API Name                  | Data Type           |
+### Optional Fields
+
+| Label                  | API Name                  | Data Type                   |
+|------------------------|---------------------------|-----------------------------|
+| Primary Color          | Primary_Color__c          | Text                        |
+| Secondary Color        | Secondary_Color__c        | Text                        |
+| Slogan                 | Slogan__c                 | Text                        |
+| In Lead?               | In_Lead__c                | Checkbox                    |
+| Squad Sum              | Squad_Sum__c              | Roll-Up Summary (SUM Squad) |
 
 
 

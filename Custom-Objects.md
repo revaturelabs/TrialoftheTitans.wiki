@@ -3,8 +3,9 @@
 
 ### Required Fields
 
-| Label            | API Name        | Data Type       |
-|------------------|-----------------|-----------------|
+| Label            | API Name        | Data Type         |
+|------------------|-----------------|-------------------|
+| Technology       | Technology__c   | Global Picklist   | 
 
 
 ### Optional Fields
@@ -30,19 +31,24 @@ Required In: Core
 
 | Label                  | API Name                  | Data Type           | In Package          |
 |------------------------|---------------------------|---------------------|---------------------|
-| Technology             | Technology__c             | Global Picklist     | Core                |
+
 
 ## Skill
 ### API Name: Skill__c
 
-| Required Fields  |                 |                 |
-|------------------|-----------------|-----------------|
-| Label            | API Name        | Data Type       |
-| Titan            | Titan__c        | Master-Detail   |
+### Required Fields
 
-| Optional Fields        |                           |                     |
-|------------------------|---------------------------|---------------------|
+| Label            | API Name            | Data Type       |
+|------------------|---------------------|-----------------|
+| Titan            | Titan__c            | Master-Detail   |
+| Skill Breakdown  | Skill_Breakdown__c  | Text Area       |
+| Skill Type       | Skill_Type__c       | Picklist        |
+| Assignments      | Assignments__c      | Text            |
+
+### Optional Fields
+
 | Label                  | API Name                  | Data Type           |
+|------------------------|---------------------------|---------------------|
 
 ## Exam
 ### API Name: Exam__c

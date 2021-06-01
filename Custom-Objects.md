@@ -1,15 +1,19 @@
 ## Titan
 ### API Name: Titan__c
 
+### Required Fields
 
-| Required Fields  |                 |                 |
-|------------------|-----------------|-----------------|
 | Label            | API Name        | Data Type       |
+|------------------|-----------------|-----------------|
 
-| Optional Fields        |                           |                     |
-|------------------------|---------------------------|---------------------|
+
+### Optional Fields
+
 | Label                  | API Name                  | Data Type           |
-| Curriculum             | Curriculum__c             | Lookup              |
+|------------------------|---------------------------|---------------------|
+| Curriculum             | Curriculum__c             | Lookup(Cirriculum)  |
+| First Exam             | First_Exam__c             | Lookup(Exam)        |
+| Number of Skills       | Number_of_Skills__c       | Roll-Up Summary (COUNT Skill) |
 
 ## Curriculum
 ### API Name: Curriculum__c

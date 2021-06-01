@@ -1,12 +1,17 @@
 Welcome to the Titans Team Documentation wiki, here we describe the individual bits and pieces of our whole Titans Page. The main goal of our page is to allow the logged-in Hero-User access to their respective Titans. The functionality simply allows the Hero to select any of the titans related to their Technology stack so they can view their exams and skills related to the selected titan. 
 
+# Objects Necessary 
+* Titan__c - 
+* Exam__c - 
+* Skill__c - 
+
 # TitansLandingPage
 ### Attributes
 * TitanList (Titan__c[]) - a List of the titans pertaining to the logged in user.
 * AccountInfo(String) - a string that passes the information of the currently logged in user.
 * examsList (Exams__c[]) - a list of the Exams that relate to the specific titan that is selected.
 
-### Handler Methods
+### Helper Methods
 All Handler methods are referenced in the TitansLandingPage Controller as c"name of method" (i.e. cSetTitans)
 * hSetTitans - a method that sets the list of queried titans to the TitanList attribute.
 * hSetExams - a method that sets the list of queried Exams to the examsList attribute.
@@ -19,33 +24,36 @@ All Handler methods are referenced in the TitansLandingPage Controller as c"name
 
 # TitansLandingApexController
 ### Methods
-* fetchUser - a server side method that pulls the current user's name.
-* getTitans - a server side method that queries for all the Titans in a user context.
-* getExams - a server side method that queries for all the exams related to the selected Titan.
-* getSkills - a server side method that queries for all the skills related to the selected Titan.
+* fetchUser - a server-side method that pulls the current user's name.
+* getTitans - a server-side method that queries for all the Titans in a user context.
+* getExams - a server-side method that queries for all the exams related to the selected Titan.
+* getSkills - a server-side method that queries for all the skills related to the selected Titan.
 
 # ExamsLanding
 ### Attributes
-*
+* activeTitan (Titan__c) - this attribute contains the value of the Titan that was selected in the outermost component.
+* examsList (Exam__c[]) - a list of the Exams that relate to the specific titan that is selected.
 
-### Handler Methods
-* 
-*
-*
+### Helper Methods
+All Handler methods are referenced in the TitansLandingPage Controller as c"name of method" (i.e. cSetExams)
+* hSetExams - a method that sets the list of queried Exams to the examsList attribute.
+* hRenderExams - 
 
-# 
-*
+### Events
+* ExamsLandingEvent - 
 
 # LandingSkills
 ### Attributes
-*
+* activeTitan (Titan__c) - this attribute contains the value of the Titan that was selected in the outermost component.
+* skillsList (Skills__c[]) - a list of the Skills that relate to the specific titan that is selected.
 
-### Handler Methods
-* 
-*
-*
-# 
-*
+
+### Helper Methods
+* hRenderSkills - 
+* hSetSkills -  a method that sets the list of queried Skills to the skillsList attribute.
+
+### Events
+* LandingSkillsEvent - 
 
 # Aura Components Used
 * TitansPageLanding

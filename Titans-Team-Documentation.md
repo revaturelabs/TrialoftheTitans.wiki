@@ -8,6 +8,11 @@ Description: Here are the objects that are necessary to be able to utilize our c
 * Skill__c - This object contains data related to the skills, each titan can have multiple related skills. These skills are what the hero is expected to acquire in preparation for the exam. 
 * Curriculum__c - The Curriculum Custom object is the bridge between the Titans and the hero, through this object we can query for the data related to the hero. 
 
+# Aura Components Used
+* TitansPageLanding
+* LandingSkills
+* ExamLanding
+
 # TitansLandingPage
 Description: This is the outermost component, the ExamsLanding and LandingSkills component are nested within it. In this component, the Hero-User should be able to get a user context view of the titans related to their  cohort'scurriculum.
 
@@ -63,11 +68,6 @@ Description: This nested component should display the skills related to the Tita
 
 ### Events
 * LandingSkillsEvent - an event that takes the Id of the selected Titan so the LandingSkills component can show the correct skills relating to the selected Titan.
-
-# Aura Components Used
-* TitansPageLanding
-* LandingSkills
-* ExamLanding
 
 # Technologies Used
 1. Apex

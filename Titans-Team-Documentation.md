@@ -14,6 +14,8 @@ Description: Here are the objects that are necessary to be able to utilize our c
 * LandingSkills
 
 # Apex Classes
+Description: Here are the custom Apex classes that were created to be able to access the database and have server-side control. 
+
 ## TitanPageApexController
 ### Methods
 * fetchUser - a server-side method that pulls the current user's name.

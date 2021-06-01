@@ -4,7 +4,7 @@ Welcome to the Titans Team Documentation wiki!
 ### Attributes
 *
 
-# Handler Methods
+### Handler Methods
 * 
 *
 *

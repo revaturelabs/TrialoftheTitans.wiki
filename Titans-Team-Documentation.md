@@ -2,12 +2,20 @@ Welcome to the Titans Team Documentation wiki, here we describe the individual b
 
 # TitansLandingPage
 ### Attributes
-*
+* TitanList (Titan__c[]) - a List of the titans pertaining to the logged in user.
+* AccountInfo(String) - a string that passes the information of the currently logged in user.
+* examsList (Exams__c[]) - a list of the Exams that relate to the specific titan that is selected.
 
 ### Handler Methods
-* 
-*
-*
+All Handler methods are referenced in the TitansLandingPage Controller as c"name of method" (i.e. cSetTitans)
+* hSetTitans - a method that sets the list of queried titans to the TitanList attribute.
+* hSetExams - a method that sets the list of queried Exams to the examsList attribute.
+* hSetName - a method that grabs the logged-in user's name and sets it to the AccountInfo attribute.
+* hNavigate - a method that allows, onclick, the skills and exams to populate once a Titan is selected.
+
+### Events
+* TitanPageLandingEvent - 
+* RenderSkillsEvent - 
 
 # TitansLandingApexController
 ### Methods

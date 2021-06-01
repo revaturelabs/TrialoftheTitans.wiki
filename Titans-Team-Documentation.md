@@ -6,6 +6,8 @@ Welcome to the Titans Team Documentation wiki, here we describe the individual b
 * Skill__c - This object contains data related to the skills, each titan can have multiple related skills. These skills are what the hero is expected to acquire in preparation for the exam. 
 
 # TitansLandingPage
+Description: This is the outermost component, the ExamsLanding and LandingSkills component are nested within it. In this component, the Hero-User should be able to get a user context view of the titans related to their  cohort'scurriculum.
+
 ### Attributes
 * TitanList (Titan__c[]) - a List of the titans pertaining to the logged in user.
 * AccountInfo(String) - a string that passes the information of the currently logged in user.
@@ -30,6 +32,8 @@ All Handler methods are referenced in the TitansLandingPage Controller as c"name
 * getSkills - a server-side method that queries for all the skills related to the selected Titan.
 
 # ExamsLanding
+Description: This nested component should display the exams related to the Titan that the hero selects. 
+
 ### Attributes
 * activeTitan (Titan__c) - this attribute contains the value of the Titan that was selected in the outermost component.
 * examsList (Exam__c[]) - a list of the Exams that relate to the specific titan that is selected.
@@ -43,6 +47,8 @@ All Handler methods are referenced in the TitansLandingPage Controller as c"name
 * ExamsLandingEvent - an event that takes the Id of the selected Titan so the ExamsLanding component can show the correct skills relating to the selected Titan.
 
 # LandingSkills
+Description: This nested component should display the skills related to the Titan that the hero selects. 
+
 ### Attributes
 * activeTitan (Titan__c) - this attribute contains the value of the Titan that was selected in the outermost component.
 * skillsList (Skills__c[]) - a list of the Skills that relate to the specific titan that is selected.

@@ -56,6 +56,7 @@ Required In: Exam, Titan
 | Label                  | API Name                  | Data Type           | In Package		  |
 |------------------------|---------------------------|---------------------|----------------------|
 | Label                  | API Name                  | Data Type           |	Exam	          |
+| Next Exam              | Next_Exam__c              | Lookup(Exam)        |    Exam              |
 | Titan                  | Titan__c                  | Lookup              |	Exam		  |
 | Default Passing Grade  | Default_Passing_Grade__c  | Percent(3,0)        |	Exam		  |
 | Default Time Limit     | Default_Time_Limit__c     | Number(18,0)        |	Exam	          |

@@ -1,4 +1,4 @@
-# Exam Hub Component Documentation
+# Lightning Aura Components
 ### GIFT Import
 Description: Used to import files in GIFT format to create exam questions in the database.
 
@@ -80,9 +80,39 @@ Helper Methods:
 * getData - Get all the data base on client  to display questions table and pool list.
 * addQues2Pool - sending request to server based on questions selected to pools selected.
 
+### QuTableCmp
+Description: The components will display table of question records and will allow users to add questions to the existing pools.
+* enableToast (Boolean) : Boolean variable to display toast or not, enableToast=True should work in Lightning Experience.
+* objectApi (String) (no use) : contain name of junction object between Exam_Question__c and Question_Pool__c.
+* mydata (object) : variable to receive the question list from QuestionTableApexCotroller.
+* pools (object) : variable to receive the pool list from QuestionTableApexCotroller.
+* mycolumns (List) : List to display question list table.
+* selectedPools (List) : List of pools that are selected for adding questions to pools.
+* selectedRows (List) : List of questions that are selected for adding questions to pools.
+* searchKeyword (String) : String to send a search target to QuestionTableApexCotroller.
+* pageNumber (Integer) : specify what page in the question table.
+* pageSize (Integer) : specify how many questions are displayed in the question table.
+* isLastPage (Boolean) : Boolean variable indicate wheter the question table is on the last page.
+* dataSize (Integer) (no use)
+
+Private Methods:
+* Init() - Used to initialize the questions table and selection pool list.
+* updateSelectedRows() - update selectedRows variable when rows are selected.
+* searchQues() - sending search request to server base on searchKeyword.
+* onMultiSelectChange() - update selectedPools when pools are selected in selection pool list.
+* UpdateQuestionQuantity() - Update draftValuesMap everytime a user input a number of the question pool.
+* onSingleSelectChange () - sending request to server base on the pageSize.
+* handlePrev() - go to previous page on the question pools table.
+* handleNext() - go to next page on the question pools table.
+* addQuestion2Pool - sending request to server based on questions selected to pools selected.
+
+Helper Methods:
+* getData - Get all the data base on client  to display questions table and pool list.
+* addQues2Pool - sending request to server based on questions selected to pools selected.
 
 
-# Exam Hub Apex Class Documentation
+
+# Apex Classes
 ### AuraGIFTImportController
 Description: This class is used in the GiftImport component. Imports GIFT-formatted file, sorts questions, creates Exam_Question__c
 
@@ -98,6 +128,15 @@ None
 - [x] Tests Written? 
 
 Code Coverage: 100%
+
+### AuraGIFTImportController
+Description: This class is used in the GiftImport component. Used to hold data imported from the GiftImport Aura component.
+
+Variables:
+* qTitle: Holds the Question Title.
+* qText: Holds the Question Text.
+* qAnswer: Holds the Question Answer.
+
 
 ### ExportQuestionController
 Description: This class is used to format questions to export into GIFT format. It takes the current exam_question__c the class is being called from and formats it accordingly.
@@ -192,7 +231,7 @@ Controllers and Extensions:
 
 
 
-# Exam Hub Flow Documentation
+# Flows
 ### Question Creation Wizard
 Description: This is a screen flow designed to walk the user through the process of creating a question so that it can be proerly parsed for export, and meets the standardized format for the fields according to the question type
 Elements:
@@ -214,7 +253,7 @@ Format:
 * For numerical, a screen that allows the user to input the correct answer. 
 * Every option leads to the screen
 
-# Exam Hub Process Documentation
+# Processes
 ### AssignExams
 Description: This process is launched when an Exam_Result__c record is created or updated and automatically assigns exams to heroes.
 
@@ -226,7 +265,7 @@ Immediate Actions:
 * New Exam Assignment - Create a new Exam_Result__c record with the Account__c field equal to that of the record that triggered the process and the Exam__c field equal to the Next_Exam__c field of the Exam__c record related to the Exam_Result__c record that triggered the process, and the Status__c field equal to "Assigned".
 * Reassign Exam - Create a new Exam_Result__c record with the Account__c, Exam__c, Passing_Grade_Override__c, and Time_Limit_Override__c fields equal to that of the Exam_Result__c record that triggered the process, the Graded__c field set to false, and the Status__c field set to assigned.
 
-# Exam Hub Trigger Documentation
+# Apex Triggers
 ### ExamResultTrigger
 Description: Trigger for the Exam_Result__c object. Fires on before insert and before update.
 
@@ -235,7 +274,3 @@ Description: Handler class for the ExamResultTrigger trigger
 
 Public Methods:
 * PreventDuplicateExams - If an Exam_Result__c record that is being inserted or updated to have its Status__c field set to "Assigned", but a record corresponding to the same Exam__c record and same Account_c record already has its status set to "Assigned", set the status of the new record to "Unassigned".
-
-- [x] Tests Written? 
-
-Code Coverage: 100%

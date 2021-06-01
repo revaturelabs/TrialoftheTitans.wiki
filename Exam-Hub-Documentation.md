@@ -38,4 +38,4 @@ None
 Code Coverage: 100%
 # Exam Hub Flow Documentation
 
-# Exam Hub Component Documentation
+# Exam Hub Trigger Documentation

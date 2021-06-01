@@ -8,11 +8,6 @@ Description: Here are the objects that are necessary to be able to utilize our c
 * Skill__c - This object contains data related to the skills, each titan can have multiple related skills. These skills are what the hero is expected to acquire in preparation for the exam. 
 * Curriculum__c - The Curriculum Custom object is the bridge between the Titans and the hero, through this object we can query for the data related to the hero. 
 
-# Aura Components Used
-* TitansPageLanding
-* ExamLanding
-* LandingSkills
-
 # Apex Classes
 Description: Here are the custom Apex classes that were created to be able to access the database and have server-side control. 
 
@@ -40,6 +35,11 @@ Description: Here are the custom Apex classes that were created to be able to ac
 * mapResultstoAccounts: method to create map from exam results to Accounts.
     * Parameters: List<Exam_Result__c>
     * returns: Map<Exam_Result__c, Account>
+
+# Aura Components Used
+* TitansPageLanding
+* ExamLanding
+* LandingSkills
 
 # TitansLandingPage
 Description: This is the outermost component, the ExamsLanding and LandingSkills component are nested within it. In this component, the Hero-User should be able to get a user context view of the titans related to their  cohort'scurriculum.

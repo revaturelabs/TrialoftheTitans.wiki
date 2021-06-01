@@ -14,9 +14,18 @@ Description: Here are the custom Apex classes that were created to be able to ac
 ## TitanPageApexController
 ### Methods
 * fetchUser - a server-side method that pulls the current user's name.
+    * returns: String(User.Name)
+
 * getTitans - a server-side method that queries for all the Titans in a user context.
+    * returns: List<Titan__c>
+
 * getExams - a server-side method that queries for all the exams related to the selected Titan.
+    * Parameters: Id(titanId)
+    * returns: List<Skill__c>
+
 * getSkills - a server-side method that queries for all the skills related to the selected Titan.
+    * Parameters: Id(titanId)
+    * returns: List<Exam__c>
 
 ## ExamResultTriggerHandler
 ### Methods

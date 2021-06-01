@@ -80,36 +80,6 @@ Helper Methods:
 * getData - Get all the data base on client  to display questions table and pool list.
 * addQues2Pool - sending request to server based on questions selected to pools selected.
 
-### QuTableCmp
-Description: The components will display table of question records and will allow users to add questions to the existing pools.
-* enableToast (Boolean) : Boolean variable to display toast or not, enableToast=True should work in Lightning Experience.
-* objectApi (String) (no use) : contain name of junction object between Exam_Question__c and Question_Pool__c.
-* mydata (object) : variable to receive the question list from QuestionTableApexCotroller.
-* pools (object) : variable to receive the pool list from QuestionTableApexCotroller.
-* mycolumns (List) : List to display question list table.
-* selectedPools (List) : List of pools that are selected for adding questions to pools.
-* selectedRows (List) : List of questions that are selected for adding questions to pools.
-* searchKeyword (String) : String to send a search target to QuestionTableApexCotroller.
-* pageNumber (Integer) : specify what page in the question table.
-* pageSize (Integer) : specify how many questions are displayed in the question table.
-* isLastPage (Boolean) : Boolean variable indicate wheter the question table is on the last page.
-* dataSize (Integer) (no use)
-
-Private Methods:
-* Init() - Used to initialize the questions table and selection pool list.
-* updateSelectedRows() - update selectedRows variable when rows are selected.
-* searchQues() - sending search request to server base on searchKeyword.
-* onMultiSelectChange() - update selectedPools when pools are selected in selection pool list.
-* UpdateQuestionQuantity() - Update draftValuesMap everytime a user input a number of the question pool.
-* onSingleSelectChange () - sending request to server base on the pageSize.
-* handlePrev() - go to previous page on the question pools table.
-* handleNext() - go to next page on the question pools table.
-* addQuestion2Pool - sending request to server based on questions selected to pools selected.
-
-Helper Methods:
-* getData - Get all the data base on client  to display questions table and pool list.
-* addQues2Pool - sending request to server based on questions selected to pools selected.
-
 
 
 # Exam Hub Apex Class Documentation

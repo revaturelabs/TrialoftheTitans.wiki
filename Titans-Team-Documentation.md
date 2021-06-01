@@ -1,9 +1,12 @@
 Welcome to the Titans Team Documentation wiki, here we describe the individual bits and pieces of our whole Titans Page. The main goal of our page is to allow the logged-in Hero-User access to their respective Titans. The functionality simply allows the Hero to select any of the titans related to their Technology stack so they can view their exams and skills related to the selected titan. 
 
 # Objects Necessary 
+Description: Here are the objects that are necessary to be able to utilize our components. 
+
 * Titan__c - This object contains all the information of the Titan that is related to the Cohort's curricula.
 * Exam__c - This object consists of the information related to the exams, each titan can have multiple related exams. The exams are used to gauge the performance of our hero user. 
 * Skill__c - This object contains data related to the skills, each titan can have multiple related skills. These skills are what the hero is expected to acquire in preparation for the exam. 
+* Curriculum__c - The Curriculum Custom object is the bridge between the Titans and the hero, through this object we can query for the data related to the hero. 
 
 # TitansLandingPage
 Description: This is the outermost component, the ExamsLanding and LandingSkills component are nested within it. In this component, the Hero-User should be able to get a user context view of the titans related to their  cohort'scurriculum.

@@ -14,14 +14,15 @@ All Handler methods are referenced in the TitansLandingPage Controller as c"name
 * hNavigate - a method that allows, onclick, the skills and exams to populate once a Titan is selected.
 
 ### Events
-* TitanPageLandingEvent - 
-* RenderSkillsEvent - 
+* TitanPageLandingEvent - Used to discern which Titan we want to pul related information from.
+   * activeTitan (Titan__c) - an object containing the data of the selected Titan.
 
 # TitansLandingApexController
 ### Methods
-*
-*
-*
+* fetchUser - a server side method that pulls the current user's name.
+* getTitans - a server side method that queries for all the Titans in a user context.
+* getExams - a server side method that queries for all the exams related to the selected Titan.
+* getSkills - a server side method that queries for all the skills related to the selected Titan.
 
 # ExamsLanding
 ### Attributes

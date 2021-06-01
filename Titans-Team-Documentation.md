@@ -10,8 +10,8 @@ Description: Here are the objects that are necessary to be able to utilize our c
 
 # Aura Components Used
 * TitansPageLanding
-* LandingSkills
 * ExamLanding
+* LandingSkills
 
 # TitansLandingPage
 Description: This is the outermost component, the ExamsLanding and LandingSkills component are nested within it. In this component, the Hero-User should be able to get a user context view of the titans related to their  cohort'scurriculum.

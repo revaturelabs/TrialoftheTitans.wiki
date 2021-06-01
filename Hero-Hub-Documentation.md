@@ -1,6 +1,7 @@
 # Hero Hub Component Documentation
 ## Style Variables
-Append -primary or -secondary to retrieve the appropriate color
+Append -primary or -secondary to retrieve the appropriate color. 
+Must be within var( ) statement.
 * --user-team: The team colors of the current context user
 * --lead-team: The team colors of the current leading team
 * --alchemy : The team colors of Team Alchemy

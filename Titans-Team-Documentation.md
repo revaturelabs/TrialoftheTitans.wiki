@@ -83,5 +83,3 @@ Description: This nested component should display the skills related to the Tita
 [HTML/CSS Style Guide](https://hackmd.io/aP0GiMi_Q8S-zWPrl8d7EQ)
 <br/>
 [Javascript Style Guide](https://hackmd.io/8NvumSgkRA29Azga37eEeQ)
-
-# Set-up

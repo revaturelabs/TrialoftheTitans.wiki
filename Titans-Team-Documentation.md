@@ -38,31 +38,6 @@ Description: Here are the objects that are necessary to be able to utilize our c
 * mapResultstoAccounts: method to create map from exam results to Accounts.
     * Parameters: List<Exam_Result__c>
     * returns: Map<Exam_Result__c, Account>
-# Apex Classes
-## TitanPageApexController
-### Methods
-* fetchUser - a server-side method that pulls the current user's name.
-* getTitans - a server-side method that queries for all the Titans in a user context.
-* getExams - a server-side method that queries for all the exams related to the selected Titan.
-* getSkills - a server-side method that queries for all the skills related to the selected Titan.
-
-## ExamResultTriggerHandler
-### Methods
-* mapResultstoTitans: method to create map from exam results to Titans.
-    * Parameters: List<Exam_Result__c>
-    * returns: Map<Exam_Result__c, Titan__c>
-
-* mapResultstoHeros: method to create map from exam results to Heroes.
-    * Parameters: List<Exam_Result__c>
-    * returns: Map<Exam_Result__c, User>
-
-* mapResultstoExams: method to create map from exam results to Exams.
-    * Parameters: List<Exam_Result__c>
-    * returns: Map<Exam_Result__c, Exam__c>
-
-* mapResultstoAccounts: method to create map from exam results to Accounts.
-    * Parameters: List<Exam_Result__c>
-    * returns: Map<Exam_Result__c, Account>
 
 # TitansLandingPage
 Description: This is the outermost component, the ExamsLanding and LandingSkills component are nested within it. In this component, the Hero-User should be able to get a user context view of the titans related to their  cohort'scurriculum.

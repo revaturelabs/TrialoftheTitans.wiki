@@ -82,6 +82,8 @@ Required In: Exam, Hero Hub
 | Question Text          | Question_Text__c          | Text Area (Long)    | Exam                |
 | Question Title         | Question_Title__c         | Text Area (Long)    | Exam                |
 | Question Type          | Question_Type__c          | Picklist            | Exam                |
+| Technology             | Technology__c             | Formula             | Exam                |
+| Titan                  | Titan__c                  | Lookup(Titan__c)    | Exam                |
 
 
 ## Exam Result
@@ -94,7 +96,7 @@ Required In: Hero Hub, Exam, Titan Page
 
 | Label            | API Name        | Data Type       | In Package      |
 |------------------|-----------------|-----------------|-----------------|
-|
+
 
 #### Optional Fields
 

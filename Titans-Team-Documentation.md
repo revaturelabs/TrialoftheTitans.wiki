@@ -30,18 +30,18 @@ Welcome to the Titans Team Documentation wiki!
 *
 # 
 *
-## Aura Components Used
+# Aura Components Used
 * TitansPageLanding
 * LandingSkills
 * ExamLanding
-## Technologies Used
+# Technologies Used
 1. Apex
 2. Salesforce
 3. Visual Studio Code
 4. Figma
 ## Code
 * 
-## Style Standards
+# Style Standards
 [Apex Style Guide](https://hackmd.io/-PO2OOr1Q3ipaWF4rLBnlg)
 <br/>
 [Aura Components Style Guide](https://hackmd.io/_8Xio2EFQTCH40d6IbsCCQ)

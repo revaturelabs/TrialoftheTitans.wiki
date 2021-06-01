@@ -175,14 +175,14 @@ Required In: Exam
 
 | Label            | API Name            | Data Type       | In Package           |
 |------------------|---------------------|-----------------|----------------------|
-| Question Pool    |Question_Pool_Exam__c| Master-Detail   |	Exam		  |
+
 
 #### Optional Fields
 
 | Label                  | API Name                  | Data Type           |In Package            |
 |------------------------|---------------------------|---------------------|----------------------|
-| Questions to Pull      | Qeustions_to_Pull__c      |       Number        |	Exam		  |
-
+| Questions to Pull      | Questions_to_Pull__c      | Number              | Exam		  |
+| Question Pool Exam     | Question_Pool_Exam__c     | Lookup(Exam)        | Exam		  |
 
 ## Cohort
 ### API Name: Cohort__c

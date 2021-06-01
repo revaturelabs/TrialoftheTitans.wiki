@@ -10,10 +10,10 @@
 
 ### Optional Fields
 
-| Label                  | API Name                  | Data Type           |
-|------------------------|---------------------------|---------------------|
-| Curriculum             | Curriculum__c             | Lookup(Cirriculum)  |
-| First Exam             | First_Exam__c             | Lookup(Exam)        |
+| Label                  | API Name                  | Data Type                     |
+|------------------------|---------------------------|-------------------------------|
+| Curriculum             | Curriculum__c             | Lookup(Cirriculum)            |
+| First Exam             | First_Exam__c             | Lookup(Exam)                  |
 | Number of Skills       | Number_of_Skills__c       | Roll-Up Summary (COUNT Skill) |
 
 ## Curriculum
@@ -53,7 +53,7 @@ Required In: Core
 ## Exam
 ### API Name: Exam__c
 
-Dependant Package: Exam
+Dependent Package: Exam
 Required In: Exam, Titan
 
 #### Required Fields
@@ -66,14 +66,14 @@ Required In: Exam, Titan
 | Label                  | API Name                  | Data Type           | In Package		  |
 |------------------------|---------------------------|---------------------|----------------------|
 | Next Exam              | Next_Exam__c              | Lookup(Exam)        |    Exam              |
-| Titan                  | Titan__c                  | Lookup              |	Exam		  |
+| Titan                  | Titan__c                  | Lookup(Titan)       |	Exam		  |
 | Default Passing Grade  | Default_Passing_Grade__c  | Percent(3,0)        |	Exam		  |
 | Default Time Limit     | Default_Time_Limit__c     | Number(18,0)        |	Exam	          |
 
 ## Exam Question
 ### API Name: Exam_Question__c
 
-Dependant Package: Exam
+Dependent Package: Exam
 Required In: Exam, Hero Hub
 
 #### Required Fields
@@ -87,19 +87,20 @@ Required In: Exam, Hero Hub
 |------------------------|---------------------------|---------------------|---------------------|
 | Skill                  | Skill__c                  | Lookup              | Exam                |
 | Answer Explanation     | Answer_Explanation__c     | Text Area (Long)    | Exam                |
-| Correct Answer(s)      | Correct_Answer_s__c       | Text(255)           | Exam                |
-| Options                | Options__c                | Text(255)           | Exam                |
+| Correct Answer(s)      | Correct_Answer_s__c       | Text Area (Long)    | Exam                |
+| Missing Word?          | Missing_Word__c           | Checkbox            | Exam                |
+| Options                | Options__c                | Text Area (Long)    | Exam                |
 | Question Text          | Question_Text__c          | Text Area (Long)    | Exam                |
-| Question Title         | Question_Title__c         | Text Area (Long)    | Exam                |
+| Question Title         | Question_Title__c         | Text (80)           | Exam                |
 | Question Type          | Question_Type__c          | Picklist            | Exam                |
 | Technology             | Technology__c             | Formula             | Exam                |
-| Titan                  | Titan__c                  | Lookup(Titan__c)    | Exam                |
+| Titan                  | Titan__c                  | Lookup(Titan)       | Exam                |
 
 
 ## Exam Result
 ### API Name: Exam_Result__c
 
-Dependant Package: Exam
+Dependent Package: Exam
 Required In: Hero Hub, Exam, Titan Page
 
 #### Required Fields
@@ -110,21 +111,23 @@ Required In: Hero Hub, Exam, Titan Page
 
 #### Optional Fields
 
-| Label                  | API Name                  | Data Type           | In Package          |
-|------------------------|---------------------------|---------------------|---------------------|
-| Account                | Account__c                | Lookup(Account)     | Exam                |
-| Exam                   | Exam__c                   | Lookup(Exam)        | Exam                |
-| Graded                 | Graded__c	 	     | Checkbox            | Exam                |
-| Passing Grade Override | Passing_Grade_Override__c | Percent(3,0)        | Exam                |
-| Show Answer Explanations | Show_Answer_Explanations__c | Checkbox        | Exam                |
-| Status                 | Status__c                 | Picklist            | Exam                |
-| Time Limit Override    | Time_Limit_Override__c    | Number(18,0)        | Exam                |
+| Label                  | API Name                  | Data Type                           | In Package          |
+|------------------------|---------------------------|-------------------------------------|---------------------|
+| Account                | Account__c                | Lookup(Account)                     | Exam                |
+| Exam                   | Exam__c                   | Lookup(Exam)                        | Exam                |
+| Graded                 | Graded__c	 	     | Checkbox                            | Exam                |
+| Passing Grade Override | Passing_Grade_Override__c | Percent(3,0)                        | Exam                |
+| Show Answer Explanations | Show_Answer_Explanations__c | Checkbox                        | Exam                |
+| Status                 | Status__c                 | Picklist                            | Exam                |
+| Time Limit Override    | Time_Limit_Override__c    | Number(18,0)                        | Exam                |
+| Total Answers          | Total_Answers__c          | Roll-Up Summary (COUNT Hero Answer) | Exam                |
+| Toal Correct           | Total_Correct__c          | Roll-Up Summary (COUNT Hero Answer) | Exam                |
 
 
 ## Hero Answer
 ### API Name: Hero_Answer__c
  
-Dependant Package: Exam
+Dependent Package: Exam
 Required In: Exam, Hero Hub
 
 #### Required Fields
@@ -138,12 +141,13 @@ Required In: Exam, Hero Hub
 
 | Label                  | API Name                  | Data Type           | In Package          |
 |------------------------|---------------------------|---------------------|---------------------|
+| Correct                | Correct__c                | Checkbox            | Exam                |
 
 
 ## Question Assignment
 ### API Name: Question_Assignment__c
 
-Dependant Package: Exam
+Dependent Package: Exam
 Required In: Exam
 
 #### Required Fields
@@ -158,12 +162,13 @@ Required In: Exam
 
 | Label                  | API Name                  | Data Type           | In Package          |
 |------------------------|---------------------------|---------------------|---------------------|
+| CompoundKey            | CompoundKey__c            | Text Area           | Exam                |
 
 
 ## Question Pool
 ### API Name: Question_Pool__c
 
-Dependant Package: Exam
+Dependent Package: Exam
 Required In: Exam
 
 #### Required Fields

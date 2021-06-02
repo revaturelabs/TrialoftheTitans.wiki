@@ -82,6 +82,71 @@ Attributes:
 Private Methods: 
 * SubmitMessage - Retrieves the text input, clears the text box and fires the MessageSendEvent.
 
+## Hero Journey
+
+### Events
+- TitanClickedEvent - Used to notify the GamePath component that a tab has been clicked in order to load the appropriate exam data.
+    - titan(String) - A string containing the name of the Titan that has been clicked.
+- ExamClickedEvent - Used to notify the ExamStats component that an exam has been clicked in order to load data related to the exam.
+    - exam(ExamList) - An object containing exam relevant data, including highsore, number of questions correct, total number of questions, etc.
+
+### TitanTab
+Description: Display for the individual tab of an assigned titan
+
+Attributes:
+- name(String) - Holds the name of the Titan 
+- active(Boolean) - Holds a boolean representing whether to display the active tab styling or regular tab styling 
+
+Private Methods:
+- TitanClicked - Used to call javascript helper method to handle Titan clicked logic
+
+Helper Methods:
+- HandleClick - Handles the logic needed to fire the TitanClickedEvent and change the GamePath display accordingly
+
+### GamePath
+Description: Gamepath helps display a gamified version of the hero's progress on a particular titan div classes here can be broken down into components in a future iterations for increased markup readability displays are dependent on whether an exam has been passed, attempted but failed, assigned, or unassigned
+
+
+Attributes:
+- exams(Map) - Contains a list of all Titan exams and their respective information
+- firstExam/finalExam(Map) - Hold the first and final exam of the exams list, respectively. They are seperated this way as they have a unique path style associated with them
+- iterableExams(List<Map\>) - contains all Titan exams except for the first and final exam. Exams are iterated and have a check on whether the iteration value is even or odd to change the path display accordingly
+- contextInfo(Map) - Contains data related to the currently logged in user
+- active(String) - Helps with passing data as a parameter on exam click
+- currentExams(List) - Contains a list of all exams related to the current Titan selected
+
+Private Methods: 
+- change - Calls TitanClicked when the currentExams attribute's data is changed
+- TitanClicked - Used to call javascript helper method, HandleGameChange, to handle display change logic
+- ExamClicked - Used to call javascript helper method, HandleExamClick, when an exam is clicked
+
+Helper Methods:
+- HandleGameChange - Goes through and sets attribute with the new data available if the tab clicked is not the 'Overview' tab
+- HandleExamClick - Handles the logic needed to fire the ExamClickedEvent and change the GamePath display accordingly
+
+
+### Metrics
+Description: A component to hold together the RadialChart and ExamStats components. These component's data will change depending on the exam selected.
+
+
+### ExamStats
+Description: ExamStats helps display information on the exam depending on whether the exam has been attempted, assigned, or unavailable to take yet.
+
+Attributes:
+- exam(String) - Holds the name of the exam
+- totalAnswers(Integer) - Holds the total answers of an exam
+- correctAnswers(Integer) - Holds the correct answers of an attempted exam
+- score(Decimal) - Holds the score of the exam 
+- assigned(Boolean) - Boolean value used to show the appropriate display depending on if an exam has been assigned to a hero
+- attempted(Boolean) - Boolean value used to show the appropriate display if the exam has been attempted
+- display(Boolean) - Boolean value used to hide the ExamStats display if a exam has yet to be clicked
+
+Private Methods:
+- ExamClicked - Handles the logic for when the application event, ExamClickedEvent, is fired to display approriate exam information
+
+Helper Methods:
+- DisplayStats - Goes through and sets attributes with the data given through the event parameter
+
 # Hero Hub Apex Class Documentation
 
 ## CommunicationController
@@ -98,3 +163,4 @@ Private Methods:
 - [x] Tests Written? 
 
 Code Coverage: 100%
+

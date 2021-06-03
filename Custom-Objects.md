@@ -161,6 +161,26 @@ Required In: Exam, Hero Hub
 | Correct                | Correct__c                | Checkbox            | Exam                |
 
 
+## Exam Pool Assignment
+### API Name: Exam_Pool_Assignment__c
+ 
+Dependent Package: Exam
+Required In: Exam, Hero Hub
+
+#### Required Fields
+
+| Label            | API Name        | Data Type       		   | In Package      |
+|------------------|-----------------|-----------------------------|-----------------|
+| Question Pool    | Question_Pool__c| Master_Detail(Exam Question)| Exam	     |
+| Exam             | Exam__c         | Master-Detail(Exam Result)  | Exam      	     |
+
+#### Optional Fields
+
+| Label                  | API Name                  | Data Type           | In Package          |
+|------------------------|---------------------------|---------------------|---------------------|
+| Number To Pull         | Number_To_Pull__c         | Number              | Exam		 |
+
+
 ## Question Assignment
 ### API Name: Question_Assignment__c
 
@@ -198,8 +218,7 @@ Required In: Exam
 
 | Label                  | API Name                  | Data Type           |In Package            |
 |------------------------|---------------------------|---------------------|----------------------|
-| Questions to Pull      | Questions_to_Pull__c      | Number              | Exam		  |
-| Question Pool Exam     | Question_Pool_Exam__c     | Lookup(Exam)        | Exam		  |
+
 
 ## Cohort
 ### API Name: Cohort__c

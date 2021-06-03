@@ -9,6 +9,8 @@ Must be within var( ) statement.
 * --synergy : The team colors of Team Synergy
 * --vanquish : The team colors of Team Vanquish
 
+## Hero Hub Style changes
+![Trial of the Titans Differeing Styles](https://media.giphy.com/media/bCt0MiXilMHPQpt987/giphy.gif)
 ## Communication Suite
 ### Events
 * TabSelectEvent - Used to notify the outer components that a tab has been selected.

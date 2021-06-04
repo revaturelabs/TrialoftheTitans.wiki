@@ -128,17 +128,19 @@ Required In: Hero Hub, Exam, Titan Page
 
 #### Optional Fields
 
-| Label                  | API Name                  | Data Type                           | In Package          |
-|------------------------|---------------------------|-------------------------------------|---------------------|
-| Account                | Account__c                | Lookup(Account)                     | Exam                |
-| Exam                   | Exam__c                   | Lookup(Exam)                        | Exam                |
-| Graded                 | Graded__c	 	     | Checkbox                            | Exam                |
-| Passing Grade Override | Passing_Grade_Override__c | Percent(3,0)                        | Exam                |
-| Show Answer Explanations | Show_Answer_Explanations__c | Checkbox                        | Exam                |
-| Status                 | Status__c                 | Picklist                            | Exam                |
-| Time Limit Override    | Time_Limit_Override__c    | Number(18,0)                        | Exam                |
-| Total Answers          | Total_Answers__c          | Roll-Up Summary (COUNT Hero Answer) | Exam                |
-| Toal Correct           | Total_Correct__c          | Roll-Up Summary (COUNT Hero Answer) | Exam                |
+| Label                    | API Name                    | Data Type                           | In Package          |
+|--------------------------|-----------------------------|-------------------------------------|---------------------|
+| Account                  | Account__c                  | Lookup(Account)                     | Exam                |
+| Exam                     | Exam__c                     | Lookup(Exam)                        | Exam                |
+| Graded                   | Graded__c	 	         | Checkbox                            | Exam                |
+| Pass                     | Pass__c	 	         | Formula(Checkbox)                   | Exam                |
+| Passing Grade Override   | Passing_Grade_Override__c   | Percent(3,0)                        | Exam                |
+| Score                    | Score__c	 	         | Formula(Percent)                    | Exam                |
+| Show Answer Explanations | Show_Answer_Explanations__c | Checkbox                            | Exam                |
+| Status                   | Status__c                   | Picklist                            | Exam                |
+| Time Limit Override      | Time_Limit_Override__c      | Number(18,0)                        | Exam                |
+| Total Answers            | Total_Answers__c            | Roll-Up Summary (COUNT Hero Answer) | Exam                |
+| Toal Correct             | Total_Correct__c            | Roll-Up Summary (COUNT Hero Answer) | Exam                |
 
 
 ## Hero Answer
@@ -218,6 +220,7 @@ Required In: Exam
 
 | Label                  | API Name                  | Data Type           |In Package            |
 |------------------------|---------------------------|---------------------|----------------------|
+| Number of Questions    | Number_Of_Questions__c    | Roll-up(COUNT)      |Exam                  |
 
 
 ## Cohort

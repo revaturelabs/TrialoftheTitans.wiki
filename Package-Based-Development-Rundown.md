@@ -1,0 +1,2 @@
+In case you need a reference for Package Based Development, a fairly comprehensive breakdown can be found here:
+[Google Docs Link to Package Based Development](https://docs.google.com/document/d/1nh_T9_xULUlb5IMIECa_V2v6QleW8M7A8EoOpNAm904/edit?usp=sharing)

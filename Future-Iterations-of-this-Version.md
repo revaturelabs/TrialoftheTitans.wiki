@@ -4,6 +4,7 @@
 - Add functionality for taking exams
 - Add the ability to automatically mark hero answers right or wrong
 - Add maximum retries for exams
+- Add Exam edit table similar to pool and questions table
 
 ## Herohub
 

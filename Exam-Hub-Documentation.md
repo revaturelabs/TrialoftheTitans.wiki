@@ -228,7 +228,27 @@ None
 Nested Class: 
 * QuestionPoolWrapper - Use to send back only relevant information to the client side.
 
-- [x] Tests Written? 
+- [x] Tests Written?
+
+### MultiSelectFlowValues
+Description: This class is has one invocable method to use in the question creation flow, for parsing multiple select picklists. 
+
+Invocable Method: 
+* CheckValues(List<String> values) - In order to be invocable it has to accept a list, this takes that list an parses out a the individual values from a multi select picklist
+
+- [X] Tests Written?
+
+Code Coverage 100%
+
+### RemoveMultiselectBars
+Description: This class has one invocable method to use in the question creation flow, for removing excess bars added as a part of the multi-select process.
+
+Invocable Method:
+* RemoveBars(List<String> OneStringList) - In order to be invocable it has to except a list and that list will only contain one string, which this method will remove the ending bars in that are added as a part of the flow's process
+
+- [X] Tests Written?
+
+Code Coverage 100% 
 
 Code Coverage: 100%
 # Exam Hub Visualforce Pages Documentation

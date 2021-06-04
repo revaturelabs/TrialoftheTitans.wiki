@@ -9,6 +9,7 @@ Welcome to the TrialoftheTitans wiki!
 * [Titans Team Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Titans-Team-Documentation)
 * Deployment Instructions
 * Site Setup
+* [Known Issues](https://github.com/revaturelabs/TrialoftheTitans/wiki/Known-Issues)
 
 ## Style Standards
 [Apex Style Guide](https://hackmd.io/-PO2OOr1Q3ipaWF4rLBnlg)

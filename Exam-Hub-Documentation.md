@@ -268,7 +268,7 @@ Immediate Actions:
 ### ExamResultTrigger
 Description: Trigger for the Exam_Result__c object. Fires on before insert and before update.
 
-### ExamResultTriggerHandler
+#### ExamResultTriggerHandler
 Description: Handler class for the ExamResultTrigger trigger
 
 Public Methods:

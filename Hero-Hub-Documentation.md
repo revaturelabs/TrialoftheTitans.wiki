@@ -64,6 +64,15 @@ Attributes:
 
 Contains No Methods
 
+### RadialChart
+Description: Used to display Radial chart using d3.js
+
+Attributes:
+* titans (data) - contains data used from user context to generate chart. 
+
+Methods: 
+* SetUpChart will clean data and group according to data points needed in graph. 
+
 ### CommunicationFeedTab
 Description: Used to create a tab containing a group the context user is a part of.
 

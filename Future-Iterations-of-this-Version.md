@@ -1,6 +1,9 @@
 # Future Iterations of Version 1
 
 ## ExamHub
+- Add functionality for taking exams
+- Add the ability to automatically mark hero answers right or wrong
+- Add maximum retries for exams
 
 ## Herohub
 

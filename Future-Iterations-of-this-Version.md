@@ -5,6 +5,6 @@
 ## Herohub
 
 ## Titan Page
-### Progress bar to display Titan progress
-### Dynamic styling to reflect user
-### Include skills data/sub-skills to reflect skills more accurately
+- Progress bar to display Titan progress
+- Dynamic styling to reflect user
+- Include skills data/sub-skills to reflect skills more accurately

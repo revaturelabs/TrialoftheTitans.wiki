@@ -5,6 +5,7 @@ The delimiter for Options__c, Correct_Answer_s__c, and Answer_Explanation__c is 
 * Question_Text__c: The sky is...
 * Options__c: Green||Blue||Purple||Yellow
 * Answer_Explanation__c: No||Correct!||If only...||Definitely not
+
 In this case, 'No' is the answer explanation for Green, 'Correct' is the answer explanation for Blue, etc.
 
 # Lightning Aura Components

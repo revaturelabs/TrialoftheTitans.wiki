@@ -4,6 +4,7 @@
 The delimiter for Options__c, Correct_Answer_s__c, and Answer_Explanation__c is '||'. This allows a trainer to add as many/as few options as they wish without the need for 30+ different feelds (Option_1__c, Option_2__c, etc.). This is done automatically by the Question Creation Flow and the GIFT Import parser and the Question Export controllers. The explanations go in order of the options, i.e.:
 * Question_Text__c: The sky is...
 * Options__c: Green||Blue||Purple||Yellow
+* Correct_Answer_s__c: Blue
 * Answer_Explanation__c: No||Correct!||If only...||Definitely not
 
 In this case, 'No' is the answer explanation for Green, 'Correct' is the answer explanation for Blue, etc.

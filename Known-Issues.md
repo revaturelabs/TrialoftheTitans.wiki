@@ -11,7 +11,7 @@
 
 ### Hero Hub Controller
   - Testing not to 100%;
-  - Issues with Exception catching, need to text against more edge cases. 
+  - Issues with Exception catching, need to test against more edge cases. 
   - Returned an error if exams didn't have answers or exam results. 
 
 ### Titan Slayer

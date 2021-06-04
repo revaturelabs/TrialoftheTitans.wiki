@@ -230,6 +230,8 @@ Nested Class:
 
 - [x] Tests Written?
 
+Code Coverage: 100%
+
 ### MultiSelectFlowValues
 Description: This class is has one invocable method to use in the question creation flow, for parsing multiple select picklists. 
 
@@ -249,8 +251,6 @@ Invocable Method:
 - [X] Tests Written?
 
 Code Coverage 100% 
-
-Code Coverage: 100%
 # Exam Hub Visualforce Pages Documentation
 ### ExportQuestions.vfp
 *Displays a message when the question has been exported and calls the createFile() action to create the 

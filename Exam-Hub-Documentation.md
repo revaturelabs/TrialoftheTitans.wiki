@@ -1,3 +1,8 @@
+# Special Considerations
+## Exam_Question__c
+### Use the parser or the question creation flow:
+The delimiter for Options__c, Correct_Answer_s__c, and Answer_Explanation__c is '||'. This allows a trainer to add as many/as few options as they wish without the need for 30+ different feelds (Option_1__c, Option_2__c, etc.).
+
 # Lightning Aura Components
 ### GIFT Import
 Description: Used to import files in GIFT format to create exam questions in the database.

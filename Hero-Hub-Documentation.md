@@ -126,6 +126,21 @@ Helper Methods:
 - HandleGameChange - Goes through and sets attribute with the new data available if the tab clicked is not the 'Overview' tab
 - HandleExamClick - Handles the logic needed to fire the ExamClickedEvent and change the GamePath display accordingly
 
+### Progress Chart
+Description: This radial bar chart presents the progress towards completing each titan. Visual it is similar to a pie chart that fills in slices as progress is made. 
+
+Attributes:
+- contextInfo(Map) - Contains data related to the currently logged in user. Passed in from Hero Journey component.
+- scriptsLoaded(Bool) - Default: False, set to True when d3.js is loaded from static components.
+- currentChart(string) - Stores the name of the chart currently in focus for use in the section header.
+
+Private Methods:
+- GenerateCircleBar - Delays the generation of the progress chart until scriptsLoaded and contextInfo are not null
+- ScriptsLoaded - Sets scriptsLoaded to True when d3.js is successfully loaded
+- HandleCLick - Toggles css class on the progress chart, sets the value of currentChart, and fires changeChart event with the value of currentChart
+
+Helper Methods:
+- ProgressChart - Generates a radial bar chart svg using d3.js
 
 ### Metrics
 Description: A component to hold together the RadialChart and ExamStats components. These component's data will change depending on the exam selected.

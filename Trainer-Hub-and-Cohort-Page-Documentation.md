@@ -1,9 +1,9 @@
 # Objects
-     ## Assessment__c : Object for 1on1, Project, and misc. Assessments
+## Assessment__c : Object for 1on1, Project, and misc. Assessments
           Name : Text field for name of Assessment
           Type__c : Picklist field for type of Assessment (1on1, Project, Misc)
           Description__c : Description of Assessment
-     ## HeroAssessment__c : Junction object for Hero (Account) and Assessment objects
+## HeroAssessment__c : Junction object for Hero (Account) and Assessment objects
           Assessment__c : MasterDetail Relationship to Assessment object
           Account : MasterDetail Relationship to the Account or Hero object
           Name : Autonumber Name of HeroAssessment

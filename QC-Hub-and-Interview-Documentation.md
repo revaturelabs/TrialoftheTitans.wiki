@@ -10,9 +10,18 @@ adding objects/fields to the Custom Objects wiki doc
 
 ### QC Hub Overview
 
+* 
 
 ### Interview
 
+* 
+
+### Inactive Components
+
+* 
+
+***
+guys, moved these into appropriate headers ^^^ after adding description
 
 * CohortButtons
 * CohortStatistics

@@ -15,7 +15,6 @@ adding objects/fields to the Custom Objects wiki doc
 
 
 * CohortButtons
-- Description
 * CohortStatistics
 * InterviewHeroEvent
 * LaunchInterviewEvent

@@ -5,7 +5,7 @@ Object for 1on1, Project, and misc. Assessments
 * Name : Text field for name of Assessment
 * Type__c : Picklist field for type of Assessment (1on1, Project, Misc)
 * Description__c : Description of Assessment
-## HeroAssessment__c
+## Hero_Assessment__c
 Junction object for Hero (Account) and Assessment objects
 ### Fields
 * Assessment__c : MasterDetail Relationship to Assessment object
@@ -13,6 +13,8 @@ Junction object for Hero (Account) and Assessment objects
 * Name : Autonumber Name of HeroAssessment
 * Overall_Score__c : Overall Score Hero receives on Assessment
 * Notes__c : Notes about score received
+# Changes to Existing Objects
+Added picklist values Python and Data to the Technology field on the Curriculum object
 # Aura Components
 ## AssessmentCreation
      Component with form to create an Assessment record
@@ -20,17 +22,31 @@ Junction object for Hero (Account) and Assessment objects
      Component with a list of Hero Assessment records
 ## AssessmentList
      Component with a list of Assessment records
+## CohortPageContainer
+     Component that contains the other components for the Cohort Page
 ## CohortPageEditRecord
      Component that displays and edits information about the selected Assessment record
 ## CohortPageHeroAssessmentEditRecord
      Component that displays and edits information about the selected Hero Assessment record
+## CurrentCohortAverage
+     Component that employs d3.js to display the current Cohort's average exam scores
 ## ExamList
      Component with a list of Exam records
+## FlaggedHeroList
+     Component that displays Hero records that have been flagged by QC
 ## HeroAssessmentCreation
      Component with form to create a Hero Assessment record
+## QCInterview
+     Component that displays a list of QC Interview records
+## TrainerHubAndCohortsPage
+     Component that contains Trainer Hub and Cohort Page components
+## TrainerHubPastCohortsTable
+     Component that displays a list of previous cohorts with a button to navigate to a page with attributes set by the selected cohorts Id
+## TrainerHubTransferActiveCohortPage
+     Component featuring a button to transfer to the active cohort page
 # Apex Classes
 ## AssessmentListController
-Controller for Assessment List Component to be able to disply data from org on the component about each Assessment
+Controller for Assessment List Component to be able to display data from org on the component about each Assessment
 ### Methods
 * AssessmentList() : Returns a List of all Assessment records
 ## AssessmentSetup
@@ -39,13 +55,32 @@ Apex Class used to setup dummy data; it is best to run UserAccountSetup.UserSetu
 * Setup() : Creates Assessment and Hero Assessment records
 * associateCohort() : Creates a Cohort record and links it to Account records
 * QCSetup() : Creates QC Interview and QC Question Answer records
+## CurrentCohortController
+Controller used to grab data for QC Scores, Exams, and Hero Assessments; it only grabs the active cohort of the running user/trainer
+### Methods
+* getData() : Returns a list of Pair objects (object in OOP sense)
+### Subclasses
+* Pair : Holds a String for name and a Decimal for value and has a constructor that takes a String and a Decimal to set name and value
 ## ExamListController
 Controller for Exam List Component to be able to display data from org on the component about Exam Results from each hero
 ### Methods
 * ExamList() : Returns a List of all Exam Result records
 * SearchExamList(String searchKey) : Returns a list of Exam Result records that match the search key
+## FlaggedHeroController
+Controller for Flagged Hero List Component to be able to display data from org on the component
+### Methods
+HeroList() : Returns a List of QC Flag records
 ## HeroAssessmentListController
 Controller for Hero Assessment List Component to be able to display data from org on the component
 ### Methods
 * HeroList() : Returns a List of Hero Assessment records
 * SearchHeroList(String searchKey) : Returns a List of Hero Assessment records that match the search key
+## QCInterviewController
+Controller for QC Interview Component to be able to display data from org on the component
+### Methods
+* HeroList() : Returns a List of QC Interview records
+## TrainerHubPastCohortsTableAuraController
+Controller for Trainer Hub Past Cohorts Table component
+### Methods
+* fetchPastCohorts() : Returns a List of Cohort records that are related to the current User
+* fetchActiveCohort() : Returns the Id of the Cohort record that is currently active for the current User

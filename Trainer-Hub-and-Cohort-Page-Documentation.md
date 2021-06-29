@@ -15,6 +15,7 @@ Junction object for Hero (Account) and Assessment objects
 * Notes__c : Notes about score received
 # Changes to Existing Objects
 Added picklist values Python and Data to the Technology field on the Curriculum object
+
 # Aura Components
 ## AssessmentCreation
      Component with form to create an Assessment record
@@ -36,6 +37,10 @@ Added picklist values Python and Data to the Technology field on the Curriculum 
      Component that displays Hero records that have been flagged by QC
 ## HeroAssessmentCreation
      Component with form to create a Hero Assessment record
+## HeroGroupchart
+     Component that displays a grouped-bar graph for Cohort averages
+## HeroList
+     Component that displays a list of Hero records
 ## QCInterview
      Component that displays a list of QC Interview records
 ## TrainerHubAndCohortsPage
@@ -44,6 +49,7 @@ Added picklist values Python and Data to the Technology field on the Curriculum 
      Component that displays a list of previous cohorts with a button to navigate to a page with attributes set by the selected cohorts Id
 ## TrainerHubTransferActiveCohortPage
      Component featuring a button to transfer to the active cohort page
+
 # Apex Classes
 ## AssessmentListController
 Controller for Assessment List Component to be able to display data from org on the component about each Assessment
@@ -61,6 +67,11 @@ Controller used to grab data for QC Scores, Exams, and Hero Assessments; it only
 * getData() : Returns a list of Pair objects (object in OOP sense)
 ### Subclasses
 * Pair : Holds a String for name and a Decimal for value and has a constructor that takes a String and a Decimal to set name and value
+## D3GrpChartController
+### Methods
+* getDataMap() : Returns a Map with Strings as keys and Lists of grpBarChart objects (object in OOP sense) as values
+### Subclasses
+* grpBarChart : Holds a String for grpName and a Decimal for grpValue and has a constructor that takes a String and a Deciaml to set grpName and grpValue
 ## ExamListController
 Controller for Exam List Component to be able to display data from org on the component about Exam Results from each hero
 ### Methods
@@ -71,10 +82,14 @@ Controller for Flagged Hero List Component to be able to display data from org o
 ### Methods
 HeroList() : Returns a List of QC Flag records
 ## HeroAssessmentListController
-Controller for Hero Assessment List Component to be able to display data from org on the component
+Controller for Hero Assessment List component to be able to display data from org on the component
 ### Methods
 * HeroList() : Returns a List of Hero Assessment records
 * SearchHeroList(String searchKey) : Returns a List of Hero Assessment records that match the search key
+## HeroListController
+Controller for Hero List component to be able to display data from org on the component
+### Methods
+* HeroList(String cohort) : Returns a List of Accounts where the Account is a Hero type and is in the Cohort that the Id (String argument) provided indicates
 ## QCInterviewController
 Controller for QC Interview Component to be able to display data from org on the component
 ### Methods
@@ -84,3 +99,17 @@ Controller for Trainer Hub Past Cohorts Table component
 ### Methods
 * fetchPastCohorts() : Returns a List of Cohort records that are related to the current User
 * fetchActiveCohort() : Returns the Id of the Cohort record that is currently active for the current User
+
+# Apex Test Classes
+* AssessmentSetupTest
+* CurrentCohortControllerTest
+* D3GrpChartControllerTest
+* HeroAssessmentListControllerTest
+* HeroListControllerTest
+* TrainHubPastCohortsTable_Test
+
+# Flexipages
+## Previous Cohorts
+Page that displays previous Cohorts in Trainer Hub with links to their Cohort Pages and has a button to display current Cohort's Cohort Page
+## TrainerHub Home
+Home Page for Trainer Hub: displays current cohort averages, flagged heroes, items to approve, and all cohort averages

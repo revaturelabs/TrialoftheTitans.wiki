@@ -4,14 +4,14 @@ if any
 
 adding objects/fields to the Custom Objects wiki doc 
 
-### Lightning Aura Components
+## Lightning Aura Components
 
 ***
 
-# QC Hub
+### QC Hub Overview
 
 
-# Interview
+### Interview
 
 
 * CohortButtons

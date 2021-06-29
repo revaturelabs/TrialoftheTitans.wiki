@@ -13,6 +13,7 @@ Junction object for Hero (Account) and Assessment objects
 * Name : Autonumber Name of HeroAssessment
 * Overall_Score__c : Overall Score Hero receives on Assessment
 * Notes__c : Notes about score received
+
 # Changes to Existing Objects
 Added picklist values Python and Data to the Technology field on the Curriculum object
 

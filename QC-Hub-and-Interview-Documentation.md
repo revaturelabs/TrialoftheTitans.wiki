@@ -5,6 +5,9 @@ if any
 adding objects/fields to the Custom Objects wiki doc 
 
 ### Lightning Aura Components
+
+***
+
 # QC Hub
 
 
@@ -12,6 +15,7 @@ adding objects/fields to the Custom Objects wiki doc
 
 
 * CohortButtons
+* * 
 * CohortStatistics
 * InterviewHeroEvent
 * LaunchInterviewEvent
@@ -42,18 +46,23 @@ adding objects/fields to the Custom Objects wiki doc
 ### Apex Classes
 
 
+* QCCohortWrapper
+* QCHeroWrapper
+* QCHubController
+* QCHubDataFactory
+* QCHubHomeAuraController
+* QCInterviewAuraController
+* QCInterviewCohortSelectionAuraController
+* QCInterviewHeroReviewAuraController
+* QCInterviewQAAuraController
+* QCInterviewWrapper
+* QCSquadWrapper
 * 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
+
+### Apex Test Classes
+* Test_QCHubHomeAuraController
+* Test_QCICohortSelectionAuraController
+* Test_QCInterviewHeroReviewAuraController
+* Test_QCInterviewQAAuraController
+
+

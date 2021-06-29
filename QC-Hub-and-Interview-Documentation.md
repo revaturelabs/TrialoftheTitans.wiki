@@ -42,6 +42,13 @@ adding objects/fields to the Custom Objects wiki doc
 * UpdateStageEvent
 
 
+## Lightning Web Component - d3 Utilization (inactive)
+
+***
+
+* d3ChartTest
+* data.js
+
 ## Apex Classes
 
 ***

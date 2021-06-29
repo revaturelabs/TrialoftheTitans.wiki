@@ -42,7 +42,9 @@ adding objects/fields to the Custom Objects wiki doc
 * UpdateStageEvent
 
 
-### Apex Classes
+## Apex Classes
+
+***
 
 
 * QCCohortWrapper

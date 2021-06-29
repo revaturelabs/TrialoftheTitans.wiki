@@ -21,7 +21,7 @@ adding objects/fields to the Custom Objects wiki doc
 * 
 
 ***
-guys, moved these into appropriate headers ^^^ after adding description
+guys, please move these into appropriate headers ^^^ after adding description
 
 * CohortButtons
 * CohortStatistics

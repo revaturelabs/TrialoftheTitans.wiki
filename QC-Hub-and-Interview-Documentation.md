@@ -14,6 +14,7 @@ adding objects/fields to the Custom Objects wiki doc
 * QCHubHome - Main component for the QCHub home page - contains CohortButtons and CohortStatistics, and manages and distributes data accordingly
 * CohortButtons - Provides a list of buttons for each Cohort which, when pressed, will set the active cohort. Should ultimately be used to display d3 charts for each active cohort (will need to add QC_Interview__c to the list of data that is queried by QCHubHomeAuraController through the server call in QCHubHome's LoadCohortData helper function, this can be done directly via parent-to-child query on the cohort object)
 * CohortStatistics - Component that contains the button for launching an interview with the selected Cohort, and should ultimately be used to house separate d3 charts when a specific cohort is selected (see note on CohortButtons above)
+* UpdateCohortEvent - Launched from CohortButtons, to communicate the selected cohort to QCHubHome. QCHubHome's handler then initiates a server call that will set the designated cohort in its SelectedCohort attribute.
 * LaunchInterviewEvent - Fired by QCHubHome to start an interview with a particular Cohort. This is what triggers page navigation using the page reference in QCHubHome's JS helper, which then stores the relevant QCCohortWrapper in sessionStorage.
 
 ### Interview

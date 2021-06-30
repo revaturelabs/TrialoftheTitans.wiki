@@ -1,12 +1,34 @@
+# Custom Objects
+### Alphabetical List of Custom Objects and Standard Object with Custom Fields 
+
+***
+
+## Assessment
+### API Name: Assessment__c
+
+### Required Fields
+
+| Label | API Name | Data Type | In Package |
+|-|-|-|-|
+|N/A|
+
+### Optional Fields
+
+| Label | API Name | Data Type | In Package |
+|-|-|-|-|
+| Description | Description__c | Long Text Area | TrainerHub |
+| Type | Type__c | Picklist | TrainerHub |
+
+
 ## Account
-## API Name: Account
-Dependant Package: Core
+### API Name: Account
+Dependent Package: Core
 Required In: All
 
 ### Added Fields
 | Label            | API Name        | Data Type           | In Package |
 |------------------|-----------------|---------------------|------------|
-| Curriculum	   | Curriculum__c   | Lookup(Currriculum) | Core       |
+| Curriculum	   | Curriculum__c   | Lookup(Curriculum)  | Core       |
 | Squad            | Squad__c	     | Lookup(Squad)	   | HeroHub    |
 | Team		   | Team__c         | Lookup(Team)	   | Titan      |
 
@@ -15,57 +37,45 @@ Required In: All
 |------------------|-----------------|------------|
 | Hero		   | Hero            | Core	  |
 
-## Titan
-### API Name: Titan__c
+
+## Cohort
+### API Name: Cohort__c
 
 ### Required Fields
 
-| Label            | API Name        | Data Type         |
-|------------------|-----------------|-------------------|
-| Technology       | Technology__c   | Global Picklist   | 
-
+|Label|API Name|Data Type|In Package|
+|-|-|-|-|
+|N/A|
 
 ### Optional Fields
 
-| Label                  | API Name                  | Data Type                     |
-|------------------------|---------------------------|-------------------------------|
-| Curriculum             | Curriculum__c             | Lookup(Cirriculum)            |
-| First Exam             | First_Exam__c             | Lookup(Exam)                  |
-| Number of Skills       | Number_of_Skills__c       | Roll-Up Summary (COUNT Skill) |
+| Label              | API Name              | Data Type           | In Package  |
+|--------------------|-----------------------|---------------------|-------------|
+| Curriculum         | Curriculum__c         | Lookup(Curriculum)  | Core        |
+| Active | Active__c | Checkbox| QCHub |
+| Average Score | Average_Score__c | Number | QCHub |
+| QC Interview Count | QC_Interview_Count__c | Roll-up Summary| QCHub |
+| QC Interview Sum | QC_Interview_Sum__c | Roll-up Summary | QCHub |
+
 
 ## Curriculum
 ### API Name: Curriculum__c
 
-Dependant Package: Core
+Dependent Package: Core
 Required In: Core
 
 ### Required Fields
 
-| Label            | API Name        | Data Type       | In Package      |
-|------------------|-----------------|-----------------|-----------------|
+|Label|API Name|Data Type|In Package|
+|-|-|-|-|
+|N/A|
 
 ### Optional Fields
 
-| Label                  | API Name                  | Data Type           | In Package          |
-|------------------------|---------------------------|---------------------|---------------------|
+|Label|API Name|Data Type|In Package|
+|-|-|-|-|
+|N/A|
 
-
-## Skill
-### API Name: Skill__c
-
-### Required Fields
-
-| Label            | API Name            | Data Type       |
-|------------------|---------------------|-----------------|
-| Titan            | Titan__c            | Master-Detail   |
-| Skill Breakdown  | Skill_Breakdown__c  | Text Area       |
-| Skill Type       | Skill_Type__c       | Picklist        |
-| Assignments      | Assignments__c      | Text            |
-
-### Optional Fields
-
-| Label                  | API Name                  | Data Type           |
-|------------------------|---------------------------|---------------------|
 
 ## Exam
 ### API Name: Exam__c
@@ -75,17 +85,39 @@ Required In: Exam, Titan
 
 #### Required Fields
 
-| Label            | API Name        | Data Type       |
-|------------------|-----------------|-----------------|
+|Label|API Name|Data Type|In Package|
+|-|-|-|-|
+|N/A|
 
 #### Optional Fields
 
-| Label                  | API Name                  | Data Type           | In Package		  |
-|------------------------|---------------------------|---------------------|----------------------|
-| Next Exam              | Next_Exam__c              | Lookup(Exam)        |    Exam              |
-| Titan                  | Titan__c                  | Lookup(Titan)       |	Exam		  |
-| Default Passing Grade  | Default_Passing_Grade__c  | Percent(3,0)        |	Exam		  |
-| Default Time Limit     | Default_Time_Limit__c     | Number(18,0)        |	Exam	          |
+| Label                  | API Name                  | Data Type           | In Package	  |
+|------------------------|---------------------------|---------------------|--------------|
+| Next Exam              | Next_Exam__c              | Lookup(Exam)        | Exam         |
+| Titan                  | Titan__c                  | Lookup(Titan)       | Exam         |
+| Default Passing Grade  | Default_Passing_Grade__c  | Percent(3,0)        | Exam	  |
+| Default Time Limit     | Default_Time_Limit__c     | Number(18,0)        | Exam         |
+
+
+## Exam Pool Assignment
+### API Name: Exam_Pool_Assignment__c
+ 
+Dependent Package: Exam
+Required In: Exam, Hero Hub
+
+#### Required Fields
+
+| Label            | API Name        | Data Type       		   | In Package      |
+|------------------|-----------------|-----------------------------|-----------------|
+| Question Pool    | Question_Pool__c| Master_Detail(Exam Question)| Exam	     |
+| Exam             | Exam__c         | Master-Detail(Exam Result)  | Exam      	     |
+
+#### Optional Fields
+
+| Label                  | API Name                  | Data Type           | In Package          |
+|------------------------|---------------------------|---------------------|---------------------|
+| Number To Pull         | Number_To_Pull__c         | Number              | Exam		 |
+
 
 ## Exam Question
 ### API Name: Exam_Question__c
@@ -95,8 +127,9 @@ Required In: Exam, Hero Hub
 
 #### Required Fields
 
-| Label            | API Name            | Data Type       |In Package            |
-|------------------|---------------------|-----------------|----------------------|
+|Label|API Name|Data Type|In Package|
+|-|-|-|-|
+|N/A|
 
 #### Optional Fields
 
@@ -122,9 +155,9 @@ Required In: Hero Hub, Exam, Titan Page
 
 #### Required Fields
 
-| Label            | API Name        | Data Type       | In Package      |
-|------------------|-----------------|-----------------|-----------------|
-
+|Label|API Name|Data Type|In Package|
+|-|-|-|-|
+|N/A|
 
 #### Optional Fields
 
@@ -140,7 +173,7 @@ Required In: Hero Hub, Exam, Titan Page
 | Status                   | Status__c                   | Picklist                            | Exam                |
 | Time Limit Override      | Time_Limit_Override__c      | Number(18,0)                        | Exam                |
 | Total Answers            | Total_Answers__c            | Roll-Up Summary (COUNT Hero Answer) | Exam                |
-| Toal Correct             | Total_Correct__c            | Roll-Up Summary (COUNT Hero Answer) | Exam                |
+| Total Correct            | Total_Correct__c            | Roll-Up Summary (COUNT Hero Answer) | Exam                |
 
 
 ## Hero Answer
@@ -153,7 +186,7 @@ Required In: Exam, Hero Hub
 
 | Label            | API Name        | Data Type       		   | In Package      |
 |------------------|-----------------|-----------------------------|-----------------|
-| Exam Question    | Exam_Question__c| Master_Detail(Exam Question)| Exam	     |
+| Exam Question    | Exam_Question__c| Master-Detail(Exam Question)| Exam	     |
 | Exam Result      | Exam_Result__c  | Master-Detail(Exam Result)  | Exam      	     |
 
 #### Optional Fields
@@ -163,24 +196,116 @@ Required In: Exam, Hero Hub
 | Correct                | Correct__c                | Checkbox            | Exam                |
 
 
-## Exam Pool Assignment
-### API Name: Exam_Pool_Assignment__c
- 
-Dependent Package: Exam
-Required In: Exam, Hero Hub
+## Hero Assessment
+### API Name: Hero_Assessment__c
 
-#### Required Fields
+### Required Fields
 
-| Label            | API Name        | Data Type       		   | In Package      |
-|------------------|-----------------|-----------------------------|-----------------|
-| Question Pool    | Question_Pool__c| Master_Detail(Exam Question)| Exam	     |
-| Exam             | Exam__c         | Master-Detail(Exam Result)  | Exam      	     |
+|Label|API Name|Data Type|In Package|
+|-|-|-|-|
+|N/A|
 
-#### Optional Fields
+### Optional Fields
 
-| Label                  | API Name                  | Data Type           | In Package          |
-|------------------------|---------------------------|---------------------|---------------------|
-| Number To Pull         | Number_To_Pull__c         | Number              | Exam		 |
+| Label | API Name | Data Type | In Package |
+|-|-|-|-|
+| Assessment | Assessment__c | Master-Detail | TrainerHub  |
+| Hero | Hero__c | Master-Detail | TrainerHub  |
+| Notes | Notes__c | HTML | TrainerHub  |
+| Overall Score | Overall_Score__c | Percent | TrainerHub  |
+
+
+## QC Flag
+### API Name: QC_Flag__c
+
+### Required Fields
+
+|Label|API Name|Data Type|In Package|
+|-|-|-|-|
+|N/A|
+
+### Optional Fields
+
+| Label | API Name | Data Type | In Package |
+|-|-|-|-|
+| Account | Account__c | Lookup (Account) | QCHub |
+| Description | Description__c | Long Text Area | QCHub |
+| QC Interview | QC_Interview__c | Lookup (QC Interview)| QCHub |
+| Type | Type__c | Picklist | QCHub |
+
+
+## QC Interview
+### API Name: QC_Interview__c
+
+### Required Fields
+
+|Label|API Name|Data Type|In Package|
+|-|-|-|-|
+|N/A|
+
+### Optional Fields
+
+| Label | API Name | Data Type | In Package |
+|-|-|-|-|
+| Account | Account__c | Lookup (Account) | QCHub |
+| Cohort | Cohort__c | Lookup (Cohort) | QCHub |
+| Finalized | Finalized__c | Checkbox | QCHub |
+| QC Score | QC_Score__c | Number | QCHub |
+| Week | Week__c | Global Picklist | QCHub |
+
+
+## QC Question Answer
+### API Name: QC_Question_Answer__c
+
+### Required Fields
+
+| Label | API Name | Data Type | In Package |
+|-|-|-|-|
+| Score | Score__c | Number | QCHub |
+
+### Optional Fields
+
+| Label | API Name | Data Type | In Package |
+|-|-|-|-|
+| Expected Answer | Expected_Answer__c | Long Text Area | QCHub |
+| Hero Answer | Hero_Answer__c | Long Text Area | QCHub |
+| QC Interview | QC_Interview__c | Lookup (QC Interview)| QCHub |
+| Question | Question__c | Text Area | QCHub |
+| Week | Week__c | Global Picklist | QCHub |
+
+
+## QC Question Deck
+### API Name: QC_Question_Deck__c
+
+### Required Fields
+
+|Label|API Name|Data Type|In Package|
+|-|-|-|-|
+|N/A|
+
+### Optional Fields
+
+| Label | API Name | Data Type | In Package |
+|-|-|-|-|
+| Week__c | Week__c | Global Picklist | QCHub |
+
+
+## QC Question
+### API Name: QC_Question__c
+
+### Required Fields
+
+|Label|API Name|Data Type|In Package|
+|-|-|-|-|
+|N/A|
+
+### Optional Fields
+
+| Label | API Name | Data Type | In Package |
+|-|-|-|-|
+| Expected Answer | Expected_Answer__c  | Long Text Area | QCHub |
+| QC Question Deck | QC_Question_Deck__c | Lookup (QC Question Deck)| QCHub |
+| Question Body | Question_Body__c | Long Text Area | QCHub |
 
 
 ## Question Assignment
@@ -212,8 +337,9 @@ Required In: Exam
 
 ### Required Fields
 
-| Label            | API Name            | Data Type       | In Package           |
-|------------------|---------------------|-----------------|----------------------|
+|Label|API Name|Data Type|In Package|
+|-|-|-|-|
+|N/A|
 
 
 ### Optional Fields
@@ -223,21 +349,24 @@ Required In: Exam
 | Number of Questions    | Number_Of_Questions__c    | Roll-up(COUNT)      |Exam                  |
 
 
-## Cohort
-### API Name: Cohort__c
- 
+
+## Skill
+### API Name: Skill__c
 
 ### Required Fields
 
-| Label            | API Name        | Data Type       |
-|------------------|-----------------|-----------------|
-
+| Label            | API Name            | Data Type       |
+|------------------|---------------------|-----------------|
+| Titan            | Titan__c            | Master-Detail   |
+| Skill Breakdown  | Skill_Breakdown__c  | Text Area       |
+| Skill Type       | Skill_Type__c       | Picklist        |
+| Assignments      | Assignments__c      | Text            |
 
 ### Optional Fields
 
-| Label                  | API Name                  | Data Type           |
-|------------------------|---------------------------|---------------------|
-| Curriculum             | Curriculum__c             | Lookup(Curriculum)  |
+|Label|API Name|Data Type|In Package|
+|-|-|-|-|
+|N/A|
 
 
 ## Squad
@@ -256,14 +385,14 @@ Required In: Exam
 | Score                  | Score__c                  | Number              |
 
 
-
 ## Team
 ### API Name: Team__c
  
 ### Required Fields
 
-| Label            | API Name        | Data Type       |
-|------------------|-----------------|-----------------|
+|Label|API Name|Data Type|In Package|
+|-|-|-|-|
+|N/A|
 
 ### Optional Fields
 
@@ -276,6 +405,22 @@ Required In: Exam
 | Squad Sum              | Squad_Sum__c              | Roll-Up Summary (SUM Squad) |
 
 
+## Titan
+### API Name: Titan__c
 
+### Required Fields
+
+| Label            | API Name        | Data Type         |
+|------------------|-----------------|-------------------|
+| Technology       | Technology__c   | Global Picklist   | 
+
+
+### Optional Fields
+
+| Label                  | API Name                  | Data Type                     |
+|------------------------|---------------------------|-------------------------------|
+| Curriculum             | Curriculum__c             | Lookup(Curriculum)            |
+| First Exam             | First_Exam__c             | Lookup(Exam)                  |
+| Number of Skills       | Number_of_Skills__c       | Roll-Up Summary (COUNT Skill) |
 
 

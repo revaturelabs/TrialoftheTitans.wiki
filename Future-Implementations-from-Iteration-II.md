@@ -26,6 +26,9 @@
 * Add auto-calculation of her interview score based on individual question answers
 * Finish implementing functionality that allows Hero Review page to override calculated hero score, and require description if changed
 
+### D3 Expansion
+* Further implement D3 to display more personalized statistics and analytics on the QC Hub home page
+
 ## Titans Page
 
 * No Current Content

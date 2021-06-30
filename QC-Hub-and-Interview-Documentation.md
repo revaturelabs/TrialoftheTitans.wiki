@@ -17,13 +17,13 @@ adding objects/fields to the Custom Objects wiki doc
 
 ### Interview
 
-* Components
+Components
 * QCInterview - Main container component for the QCInterview mini-app: stores, manages, and distributes relevant Cohort, Hero, and Interview data that is received via events from its child components (QCInterviewStartView, QCInterviewQA, QCInterviewEnd). Manages logic for which component is to be displayed and interacted with by the user based on its Stage attribute - updated via UpdateStageEvent.
 * QCInterviewStartView - Child component of QCInterview. Contains QCInterviewCohortSelection. 
 * QCInterviewCohortSelection - Child component of QCInterviewStartView, contains markup and code for the table that displays a list of heroes with an 'Interview' button next to each one.
 
 
-* Events
+Events
 * UpdateStageEvent - launched from a child component of QCInterview when a button that should go to the next step of the process is pressed. QCInterview then updates its 'Stage' attribute, which affects which heading is highlighted and which component is displayed.
 * SetWeekEvent - launched from QCInterviewCohortSelection, handled by QCInterview to set the week the current interview will be conducted for
 

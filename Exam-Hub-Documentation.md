@@ -122,7 +122,7 @@ Helper Methods:
 * getPools - Get all pool list to select.
 * delQuesPool - sending request to server to REMOVE selected questions to pools selected.
 
-# Exam Interview
+### Exam Interview
 Description: Allows the Hero to take the Exam. Holder component for each type of Question
 
 Attributes:
@@ -151,7 +151,7 @@ Helper Methods:
 * navigateToPrevQuestion : On prev button click, goes to the questions before the question the Hero is on
 * submitExam : On button click, refreshes page on click. _**Added functionality needed.**_ Explained in Future Iterations
 
-# MatchingQuestionType
+### MatchingQuestionType
 
 Description: Component for Matching Type of Question on Exams
 
@@ -167,7 +167,7 @@ Controller Methods:
 Helper Methods:
 * loadHelper : Loads the Matching Component with the answers and sets the relevant attributes for the questions.
 
-# NumericalQuestionType
+### NumericalQuestionType
 
 Description: Component for Numerical Type of Question on Exams
 Attributes:

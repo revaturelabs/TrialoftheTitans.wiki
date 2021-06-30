@@ -174,7 +174,7 @@ Attributes:
 * question(Exam_Question__c) - Holds the question object received from the Exam Interview component
 * answer(String) - Holds the correct answer for the question
 * questionPrompt(String) - Holds the question text related to the question that is sent to component
-* heroAnswer(Hero_Answer__c) - Holds the Hero’s answer to the question being answered. More functionality needed. Explained in the Future Iterations.
+* heroAnswer(Hero_Answer__c) - Holds the Hero’s answer to the question being answered. More functionality needed. _**Explained in the Future Iterations**_.
 
 
 # Apex Classes
@@ -297,7 +297,7 @@ Invocable Method:
 
 Code Coverage 100%
 
-### RemoveMultiselectBars
+### ### RemoveMultiselectBars
 Description: This class has one invocable method to use in the question creation flow, for removing excess bars added as a part of the multi-select process.
 
 Invocable Method:
@@ -306,6 +306,17 @@ Invocable Method:
 - [X] Tests Written?
 
 Code Coverage 100% 
+
+### ExamInterviewApexController
+Description: Pulls the Questions for the Exam Interview Component. Currently just pulls from questions Exam_Questions_c based on whether the Titan__c is null. Further implementation needed. _**Explained in Future Iterations.**_
+
+@AuraEnabled
+examFinder(String examId) - Finds all the questions for the exam that will be taken by the Hero. Further implementation needed. _**Explained in Future Iterations.**_
+
+- [X] Tests Written?
+
+Code Coverage 100% 
+
 # Exam Hub Visualforce Pages Documentation
 ### ExportQuestions.vfp
 *Displays a message when the question has been exported and calls the createFile() action to create the 

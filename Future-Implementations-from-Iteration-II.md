@@ -16,7 +16,15 @@
 
 ## QC Hub / Cohort Page
 
-* No Current Content
+### Add Flag Capabilities
+* Finish flag functionality on the Hero Review page, to add flag(s) to an interview
+
+### Refactoring Server Calls for Questions
+* Modify functionality to cause individual questions to save to the server, for data retention purposes in case of client-side failure during interviews
+
+### Improve Hero Review page
+* Add auto-calculation of her interview score based on individual question answers
+* Finish implementing functionality that allows Hero Review page to override calculated hero score, and require description if changed
 
 ## Titans Page
 

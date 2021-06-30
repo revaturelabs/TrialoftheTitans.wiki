@@ -30,7 +30,7 @@
 
 ### Package Supplemental
 
-- [Package Object + Fields](https://github.com/revaturelabs/TrialoftheTitans/wiki/Package---Objects-&-Fields)
+
 * [Package-Based Development Rundown](https://github.com/revaturelabs/TrialoftheTitans/wiki/Package-Based-Development-Rundown)
 
 ***
@@ -45,9 +45,13 @@
 
 ### Iteration I - Archives
 
-* [Future Iterations of this Version](https://github.com/revaturelabs/TrialoftheTitans/wiki/Future-Iterations-of-this-Version)
+* [Future Implementations from Iteration I](https://github.com/revaturelabs/TrialoftheTitans/wiki/Future-Implementations-from-Iteration-I)
 * [Titan Team Standup Notes](https://github.com/revaturelabs/TrialoftheTitans/wiki/Titan-Team-Standup-Notes---Week-9)
+* [Package Object + Fields](https://github.com/revaturelabs/TrialoftheTitans/wiki/Package---Objects-&-Fields)
+<br />
+Note: Package Object + Fields page was not updated in Iteration II, but seems to be included in the Custom Object page.
 
 ### Iteration II - Archives
 
-* [Future Implementations - Iteration II](https://github.com/revaturelabs/TrialoftheTitans/wiki/Future-Implementations---Iteration-II)
+* [Future Implementations from Iteration II](https://github.com/revaturelabs/TrialoftheTitans/wiki/Future-Implementations---Iteration-II)
+* [D3 Reference](https://github.com/revaturelabs/TrialoftheTitans/wiki/D3-Reference)

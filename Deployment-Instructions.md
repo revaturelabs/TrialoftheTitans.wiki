@@ -16,3 +16,5 @@ Step 3:  Back in VS Code, run the following commands in this order:
 - `sfdx force:package:install --package "QCHubPackage@1.0.0-1"`
 
 - `sfdx force:package:install --package "TrainerHubPackage@0.1.0-2"`
+
+- `sfdx force:source:deploy -p .\CorePackage\main\default\profiles\`

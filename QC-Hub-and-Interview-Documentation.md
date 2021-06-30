@@ -14,18 +14,30 @@ adding objects/fields to the Custom Objects wiki doc
 * QCHubHome - Main component for the QCHub home page - contains CohortButtons and CohortStatistics, and manages and distributes data accordingly
 * CohortButtons - Provides a list of buttons for each Cohort which, when pressed, will set the active cohort. Should ultimately be used to display d3 charts for each active cohort (will need to add QC_Interview__c to the list of data that is queried by QCHubHomeAuraController through the server call in QCHubHome's LoadCohortData helper function, this can be done directly via parent-to-child query on the cohort object)
 * CohortStatistics - Component that contains the button for launching an interview with the selected Cohort, and should ultimately be used to house separate d3 charts when a specific cohort is selected (see note on CohortButtons above)
+* LaunchInterviewEvent - Fired by QCHubHome to start an interview with a particular Cohort. This is what triggers page navigation using the page reference in QCHubHome's JS helper, which then stores the relevant QCCohortWrapper in sessionStorage.
 
 ### Interview
 
 Components
-* QCInterview - Main container component for the QCInterview mini-app: stores, manages, and distributes relevant Cohort, Hero, and Interview data that is received via events from its child components (QCInterviewStartView, QCInterviewQA, QCInterviewEnd). Manages logic for which component is to be displayed and interacted with by the user based on its Stage attribute - updated via UpdateStageEvent.
-* QCInterviewStartView - Child component of QCInterview. Contains QCInterviewCohortSelection. 
+* QCInterview - Main container component for the QCInterview mini-app: stores, manages, and distributes relevant Cohort, Hero, and Interview data that is received via events from its child components (QCInterviewStartView, QCInterviewQA, QCInterviewEnd). Manages logic for which component is to be displayed and interacted with by the user based on its Stage attribute - updated via UpdateStageEvent. 3 stages of the QC Interview process - Start, Interview, and End
+* QCInterviewStartView - Child component of QCInterview. Container component for all 'Start' stage-related components and functionality. Contains QCInterviewCohortSelection. 
 * QCInterviewCohortSelection - Child component of QCInterviewStartView, contains markup and code for the table that displays a list of heroes with an 'Interview' button next to each one.
+* QCInterviewQA - Child component of QCInterview. Component related to all 'Interview' (QA) stage-related components and functionality (currently no child components). Contains question text area, hero answer text area, and score box, as well as displaying the week and current hero. Responsible for question deck-related logic (JS controller and helper). 'Next' button iterates through questions, whereas 'Finish' button finishes the QA session and uses UpdateStageEvent to set the current stage to 'End'
+* QCInterviewEnd - Child component of QCInterview. Container component for all 'End' stage-related components and functionality. Contains QCInterviewHeroReview.
+* QCInterviewHeroReview - Child component of QCInterviewEnd. Currently displays information about flags and hero answers, as well as having the button that submits the interview?
 
 
 Events
 * UpdateStageEvent - launched from a child component of QCInterview when a button that should go to the next step of the process is pressed. QCInterview then updates its 'Stage' attribute, which affects which heading is highlighted and which component is displayed.
 * SetWeekEvent - launched from QCInterviewCohortSelection, handled by QCInterview to set the week the current interview will be conducted for
+* InterviewHeroEvent - This is fired from QCInterviewCohortSelection, and is handled by its parent component - QCInterviewStartView - when a hero is selected, passing that information to QCInterviewStartView. QCInterviewStartView then uses StartInterviewEvent to send the selected hero and week to QCInterview (note: this process can be optimized and improved - see notes at the bottom of this page)
+* StartInterviewEvent - Launched from QCInterviewStartView when InterviewHeroEvent is launched from QCInterviewCohortSelection, sending the record of the selected hero to QCInterview
+
+
+* Flag-related events for QCInterviewHeroReview - Flag functionality is not fully implemented:
+** QCInterviewHeroReviewAddRowEvent
+** QCInterviewHeroReviewDeleteRowEvent
+** QCInterviewHeroReviewFlagRow
 
 ### Inactive Components
 
@@ -40,29 +52,12 @@ Events
 guys, please move these into appropriate headers ^^^ after adding description
 
 
-
-* InterviewHeroEvent
-* LaunchInterviewEvent
-
-
-
-* QCInterviewEnd
 * QCInterviewFinalized
-
-* QCInterviewHeroReview
-* QCInterviewHeroReviewAddRowEvent
-* QCInterviewHeroReviewDeleteRowEvent
-* QCInterviewHeroReviewFlagRow
-* QCInterviewQA
-
-
-
-
 
 
 /// Dropdown component that picks 1 week out of the 12 weeks the programs last
 * SquadButtons
-* StartInterviewEvent
+
 * UpdateCohortEvent
 * UpdateQCListEvent
 
@@ -107,3 +102,4 @@ End-of-Project Ideas, Thoughts, and Notes on Future Development:
 Further note: Previous versions of QCCohortWrapper used a sub-wrapper class called QCSquadWrapper to store a squad and list of heroes in that squad, but this might make it difficult to iterate over when it comes to lightning aura tables. Maps are probably the best option.
 * sessionStorage is currently used to pass cohort data from QCHubHome to QCInterview when the interview is launched. This may or may not be reliable for large data sets, and it *may* prove better to pass an ID and retrieve cohort data via an additional server call. On the other hand, this increases server calls - somewhat unnecessarily
 * Given enough experience with d3, some very fantastic, useful, and informative visual displays could be created on QCHubHome. The backend for retrieving, storing, and working with this data is (mostly) there - <aura:if> could be used to display/hide CohortStatistics, depending on whether or not a cohort has been selected, and display overall data instead. Since the selection made by CohortButtons determines which specific set of records is retrieved from the server (but the type of records is the same), d3 method(s) can be written that will display data from those records in charts
+* QCInterviewCohortSelection could simply launch InterviewHeroEvent, causing handlers on QCInterviewStartView to fire UpdateStageEvent and SetWeekEvent, and then propagate to QCInterview to set the hero there instead of the current process (CohortSelection launches InterviewHeroEvent and UpdateStageEvent, then StartView launches SetWeekEvent and StartInterviewEvent, somewhat redundantly)

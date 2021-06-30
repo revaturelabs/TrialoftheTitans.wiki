@@ -44,7 +44,7 @@ guys, please move these into appropriate headers ^^^ after adding description
 * QCInterviewStart
 * QCInterviewStartView
 * SetWeekEvent
-** Dropdown Component that picks 1 week out of the 12 weeks the programs last
+## Dropdown Component that picks 1 week out of the 12 weeks the programs last
 * SquadButtons
 * StartInterviewEvent
 * UpdateCohortEvent

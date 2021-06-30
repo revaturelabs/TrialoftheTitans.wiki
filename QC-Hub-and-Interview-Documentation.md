@@ -14,10 +14,13 @@ adding objects/fields to the Custom Objects wiki doc
 
 ### Interview
 
-* 
+* Components
+* QCInterview - Main container component for the QCInterview mini-app; stores relevant Cohort, Hero, and Interview data that it received via events from its child components (QCInterviewStartView, QCInterviewQA, QCInterviewEnd) 
+* Events
 
 ### Inactive Components
 
+* QCInterviewQCNavButtons - Deprecated. Navigation buttons for QCInterviewQA. Reason for deprecation: nav buttons were moved to QCInterviewQA component
 * 
 
 ***
@@ -28,7 +31,7 @@ guys, please move these into appropriate headers ^^^ after adding description
 * InterviewHeroEvent
 * LaunchInterviewEvent
 * QCHubHome
-* QCInterview
+
 * QCInterviewCohortSelection
 * QCInterviewEnd
 * QCInterviewFinalized
@@ -39,7 +42,7 @@ guys, please move these into appropriate headers ^^^ after adding description
 * QCInterviewHeroReviewFlagRow
 * QCInterviewQA
 * QCInterviewQCDisplayWeek
-* QCInterviewQCNavButtons
+
 * QCInterviewScoreComp
 * QCInterviewStart
 * QCInterviewStartView

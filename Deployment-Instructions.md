@@ -1,7 +1,7 @@
 Step 1: Clone the repository by entering command below into your terminal, then open TrialoftheTitans in VS Code
 - `git clone https://github.com/revaturelabs/TrialoftheTitans` 
 
-Step 2: Follow the instructions in  the [Package Based Development](https://docs.google.com/document/d/1nh_T9_xULUlb5IMIECa_V2v6QleW8M7A8EoOpNAm904/edit) link to setup your DevHub and create a scratch org
+Step 2: Follow the instructions in [Package Based Development](https://docs.google.com/document/d/1nh_T9_xULUlb5IMIECa_V2v6QleW8M7A8EoOpNAm904/edit) to setup your DevHub and create a scratch org
 
 Step 3:  Back in VS Code, run the following commands in this order:
 

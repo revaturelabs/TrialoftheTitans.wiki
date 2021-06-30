@@ -14,7 +14,7 @@
 
 * No Current Content
 
-## QC Hub/Cohort Page
+## QC Hub / Cohort Page
 
 * No Current Content
 

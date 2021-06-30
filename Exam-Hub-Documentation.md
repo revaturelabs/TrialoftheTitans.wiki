@@ -122,6 +122,61 @@ Helper Methods:
 * getPools - Get all pool list to select.
 * delQuesPool - sending request to server to REMOVE selected questions to pools selected.
 
+# Exam Interview
+Description: Allows the Hero to take the Exam. Holder component for each type of Question
+
+Attributes:
+* exam(Exam__c) - Holds the Exam Object based on the exam that is clicked
+* titan(Titan__c) - Holds the Titan Object based on Titan related to the Exam
+* titanName(String) - Name of Titan related to the exam
+* prevQuestions(Exam_Question[]) - Holds previous questions (Can be deprecated in next iteration. Not currently being used)
+* examQuestions(Exam_Question[]) - Holds all questions for the exam
+* questionNumber(Integer) - the questionNumber the Hero is on
+* questionAmount(Integer) - the question amount in the exam
+* questionsLoaded(Boolean) - holds the true/false value based on if the exam questions are loaded
+* examId(String) - holds Id of the Exam that is being taken
+
+Controller Methods:
+* assignExam: Makes a call to the AssignExamHelper. Handles the TakeExxamClickedEvent
+* loadExamQuestions: On a init, makes a call to the loadExamHelper
+* nextClick: On next button click, navigates to the question after questionNumber
+* prevClick: On prev button click, navigates to the question before questionNumber
+* submitClick: on submit click, submit the exam._** Currently doesn’t send info to the org, extra functionality**_
+* setTItan: Not being used can be deleted in the next iteration
+
+Helper Methods:
+* assignExamHelper: Gets this information from the TakeExamClickedEvent, which holds the Exam that will be taken, assigns the correct Exam that will be taken by the Hero
+* loadExamHelper: Loads the exam questions after pulling the questions from the controller
+* navigateToNextQuestion : On next button click, goes to the question after the question the Hero is on
+* navigateToPrevQuestion : On prev button click, goes to the questions before the question the Hero is on
+* submitExam : On button click, refreshes page on click. _**Added functionality needed.**_ Explained in Future Iterations
+
+# MatchingQuestionType
+
+Description: Component for Matching Type of Question on Exams
+
+Attributes:
+* question(Exam_Question__c) - Holds the question object received from the Exam Interview component
+* options(String[]) - Holds all of the options to match against to the answers
+* answers(String[]) - Holds each of the answers to match with the options
+* questionPrompt(String) - Holds the question text related to the question that is sent to component
+* heroAnswer(Hero_Answer__c) - Holds the Hero’s answer to the question being answered. More functionality needed. _**Explained in the Future Iterations**_.
+
+Controller Methods:
+* loadOptions : Loads the Matching Component when initialized
+Helper Methods:
+* loadHelper : Loads the Matching Component with the answers and sets the relevant attributes for the questions.
+
+# NumericalQuestionType
+
+Description: Component for Numerical Type of Question on Exams
+Attributes:
+* question(Exam_Question__c) - Holds the question object received from the Exam Interview component
+* answer(String) - Holds the correct answer for the question
+* questionPrompt(String) - Holds the question text related to the question that is sent to component
+* heroAnswer(Hero_Answer__c) - Holds the Hero’s answer to the question being answered. More functionality needed. Explained in the Future Iterations.
+
+
 # Apex Classes
 ### AuraGIFTImportController
 Description: This class is used in the GiftImport component. Imports GIFT-formatted file, sorts questions, creates Exam_Question__c

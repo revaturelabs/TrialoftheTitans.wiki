@@ -20,8 +20,10 @@ adding objects/fields to the Custom Objects wiki doc
 
 ### Inactive Components
 
-* QCInterviewQCNavButtons - Deprecated. Navigation buttons for QCInterviewQA. Reason for deprecation: nav buttons were moved to QCInterviewQA component
 * 
+* QCInterviewQCNavButtons - Deprecated. Navigation buttons for QCInterviewQA. Reason for deprecation: nav buttons were moved to QCInterviewQA component
+* QCInterviewScoreComp - Deprecated. Allows inputting a score for QCInterviewQA. Reason for deprecation: moved to QCInterviewQA
+* QCInterviewQCDisplayWeek - Deprecated. Displays week for which the interview is being conducted. Reason for deprecation: moved to QCInterviewQA (too small to be a separate component)
 
 ***
 guys, please move these into appropriate headers ^^^ after adding description
@@ -41,9 +43,9 @@ guys, please move these into appropriate headers ^^^ after adding description
 * QCInterviewHeroReviewDeleteRowEvent
 * QCInterviewHeroReviewFlagRow
 * QCInterviewQA
-* QCInterviewQCDisplayWeek
 
-* QCInterviewScoreComp
+
+
 * QCInterviewStart
 * QCInterviewStartView
 * SetWeekEvent

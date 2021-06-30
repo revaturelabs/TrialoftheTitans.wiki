@@ -8,7 +8,7 @@
 
 ### SOQL Query Enhancement
 * Modify Exam Questions query to reference ExamId and Exam-related pool
-* Pull a certain amount of questions from that pool, based on a field on the Exam Questions object
+* Pull a certain amount of questions from that pool, based on a field on the Exam_Pool_Assignment__c object
 
 ## Hero Hub
 

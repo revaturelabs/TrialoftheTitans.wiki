@@ -7,7 +7,7 @@ Welcome to the TrialoftheTitans wiki!
 * [Hero Hub Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Hero-Hub-Documentation)
 * [Package Information](https://github.com/revaturelabs/TrialoftheTitans/wiki/Package---Objects-&-Fields)
 * [Titans Team Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Titans-Team-Documentation)
-* Deployment Instructions
+* [Deployment Instructions](https://github.com/revaturelabs/TrialoftheTitans/wiki/Deployment-Instructions)
 * Site Setup
 * [Known Issues](https://github.com/revaturelabs/TrialoftheTitans/wiki/Known-Issues)
 

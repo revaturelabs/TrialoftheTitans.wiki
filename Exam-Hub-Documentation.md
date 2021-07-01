@@ -229,7 +229,7 @@ Controller Method:
 Helper Method:
 * fetchTrueFalse : Loads the True-False Component with the answers and sets the relevant attributes for the questions.
 
-### Short Answer Question
+### ShortAnswerTypeQuestion
 
 Description: Component for Short Answer Type of Question on Exams
 
@@ -238,7 +238,7 @@ Attributes:
 * ShortQuestion(String) - Holds the question text related to the question that is sent to component
 * ShortAnswer(String) - Holds the correct answer for the question
 
-### Essay Answer Question
+### EssayAnswerTypeQuestion
 Description: Component for Essay Answer Type of Question on Exams
 
 Attributes:

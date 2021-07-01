@@ -445,7 +445,10 @@ Public Methods:
 Private Methods:
 None
 
- 
+- [X] Tests Written?
+
+Code Coverage 100%
+
 
 # Exam Hub Visualforce Pages Documentation
 ### ExportQuestions.vfp

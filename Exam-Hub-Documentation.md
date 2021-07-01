@@ -188,6 +188,7 @@ Attributes:
 
 Controller Methods:
 * fetchMultiChoices : Loads the Multiple Choice with Multiple Answers Component when initialized
+
 Helper Methods:
 * fetchMultiChoices : Loads the Multiple Choice with Multiple Answers Component with the answers and sets the relevant attributes for the questions.
 
@@ -203,6 +204,7 @@ Attributes:
 
 Controller Methods:
 * fetchMultiChoice : Loads the Multiple Choice Component when initialized
+
 Helper Methods:
 * fetchMultiChoice : Loads the Multiple Choice Component with the answers and sets the relevant attributes for the questions.
 
@@ -218,6 +220,7 @@ Attributes:
 
 Controller Methods:
 * fetchTrueFalse : Loads the True-False Component when initialized
+
 Helper Methods:
 * fetchTrueFalse : Loads the True-False Component with the answers and sets the relevant attributes for the questions.
 

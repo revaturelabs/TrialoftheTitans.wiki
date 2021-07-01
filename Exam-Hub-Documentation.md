@@ -171,6 +171,7 @@ Helper Method:
 ### NumericalQuestionType
 
 Description: Component for Numerical Type of Question on Exams
+
 Attributes:
 * question(Exam_Question__c) - Holds the question object received from the Exam Interview component
 * answer(String) - Holds the correct answer for the question
@@ -180,6 +181,7 @@ Attributes:
 ### MultiMultipleChoicesQuestion
 
 Description: Component for Multiple Choice with Multiple Answers Type of Question on Exams
+
 Attributes:
 * question(Exam_Question__c) - Holds the question object received from the Exam Interview component
 * questionPrompt(String) - Holds the question text related to the question that is sent to component
@@ -196,6 +198,7 @@ Helper Method:
 ### MultipleChoicesQuestion
 
 Description: Component for Multiple Choice with Multiple Answers Type of Question on Exams
+
 Attributes:
 * question(Exam_Question__c) - Holds the question object received from the Exam Interview component
 * questionPrompt(String) - Holds the question text related to the question that is sent to component
@@ -212,6 +215,7 @@ Helper Method:
 ### TrueFalseQuestion
 
 Description: Component for True-False Type of Question on Exams
+
 Attributes:
 * question(Exam_Question__c) - Holds the question object received from the Exam Interview component
 * questionPrompt(String) - Holds the question text related to the question that is sent to component

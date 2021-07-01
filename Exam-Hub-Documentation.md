@@ -279,6 +279,22 @@ Attributes:
 * EssayQuestion(String) - Holds the question text related to the question that is sent to component
 * EssayAnswer(String) - Holds the correct answer for the question
 
+### ExamResultsPoolPage
+Description: This component calculates the percentage of questions answered correctly for each question pool from the exam results.
+
+Attributes:
+
+* ExamResultPoolQuestions(Map) - Stores Info to display Pool Name and Percentages
+* ExamResultId(String) - Holds Results Id from Exam Results page.
+
+Private Methods:
+
+* DoInit() - retrieves two string lists for future calculations.
+
+Helper Methods:
+
+* CalculatePoolPercentage() - Converts the two list to objects then calculates pool percentage by comparing the objects and updating the value to a new object which is then mapped and stored in the map attribute.
+
 # Apex Classes
 ### AuraGIFTImportController
 Description: This class is used in the GiftImport component. Imports GIFT-formatted file, sorts questions, creates Exam_Question__c

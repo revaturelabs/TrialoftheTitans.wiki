@@ -14,7 +14,7 @@
 ### Technical Jargon
 * [Deployment Instructions](https://github.com/revaturelabs/TrialoftheTitans/wiki/Deployment-Instructions)
 * [Known Issues](https://github.com/revaturelabs/TrialoftheTitans/wiki/Known-Issues)
-* Site Setup
+* [Site Setup](https://github.com/revaturelabs/TrialoftheTitans/wiki/Site-Setup)
 
 ***
 

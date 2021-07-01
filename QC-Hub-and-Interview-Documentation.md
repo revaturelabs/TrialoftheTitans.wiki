@@ -43,6 +43,7 @@ Events
 ### Inactive Components
 
 * 
+
 * QCInterviewQCNavButtons - Deprecated. Navigation buttons for QCInterviewQA. Reason for deprecation: nav buttons were moved to QCInterviewQA component
 * QCInterviewScoreComp - Deprecated. Allows inputting a score for QCInterviewQA. Reason for deprecation: moved score markup and code to QCInterviewQA (simple event-based communication requires firing an event each time '+' or '-' is pressed. Another option could be Lightning Aura's data binding feature.)
 * QCInterviewQCDisplayWeek - Deprecated. Displays week for which the interview is being conducted. Reason for deprecation: moved to QCInterviewQA (too small to be a separate component)
@@ -74,17 +75,20 @@ guys, please move these into appropriate headers ^^^ after adding description
 ***
 
 
-* QCCohortWrapper
-* QCHeroWrapper
-* QCHubController
-* QCHubDataFactory
-* QCHubHomeAuraController
-* QCInterviewAuraController
+* QCCohortWrapper - Main data structure for retrieving cohort data. Contains cohort (Cohort__c sObject), squadMap (Map<String, List<Account>> - maps squad names to the list of heroes in each squad), and heroList (List<Account>).
+
+
+* QCHubDataFactory - Test data factory class. Used in test classes, and can also be used to add data to the org to work with. Creates a single cohort, with a specified name, 20 heroes for that cohort (based on the prefix provided), adds 1 interview for each hero, and creates 5 QC_Question_Answer__c's for each interview. Current limitations: 1) Does not add a score to QC_Interview__c, 2) Does not account for squads or teams.
+* QCHubHomeAuraController - Responsible for retrieving a Cohort list (on init) and a QCCohortWrapper (on Cohort selection in CohortButtons) for displaying analytics and conducting interviews. Note: QC_Interview__c records will need to be queried in the LoadCohortData method in order to display detailed analytics per-cohort.
+
 * QCInterviewCohortSelectionAuraController
 * QCInterviewHeroReviewAuraController
 * QCInterviewQAAuraController
-* QCInterviewWrapper
-* QCSquadWrapper
+* QCInterviewAuraController - Deprecated.
+* QCHubController - Deprecated. Previous Apex controller for QCHubHome. Replaced with QCHubHomeAuraController.
+* QCSquadWrapper - Deprecated. Contains squad (Squad__c), and heroes (List<Account>) - originally intended to store a list of heroes with the squad that they are in (Account is not currently mapped to Squad__c). Could be revived, if desired.
+* QCInterviewWrapper - Deprecated. Contains qcInt (QC_Interview__c) and interviewQA (List<QC_Question_Answer__c>). Originally intended to serve as part of a massive CohortWrapper class that could store all possible data about a cohort, a list of which would be retrieved on init in QCHubHome to display QC statistics and analytics across all cohorts - removed in favor of using roll-up summary fields on Cohort__c, changing QC_Interview__c's lookup relationship to Cohort__c to a master-detail, and retrieving individual cohort data when a cohort is selected.
+* QCHeroWrapper - Deprecated.
 * 
 
 ### Apex Test Classes

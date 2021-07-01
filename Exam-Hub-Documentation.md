@@ -162,9 +162,10 @@ Attributes:
 * questionPrompt(String) - Holds the question text related to the question that is sent to component
 * heroAnswer(Hero_Answer__c) - Holds the Hero’s answer to the question being answered. More functionality needed. _**Explained in the Future Iterations**_.
 
-Controller Methods:
+Controller Method:
 * loadOptions : Loads the Matching Component when initialized
-Helper Methods:
+
+Helper Method:
 * loadHelper : Loads the Matching Component with the answers and sets the relevant attributes for the questions.
 
 ### NumericalQuestionType
@@ -186,10 +187,10 @@ Attributes:
 * checkGroupOptions(String[]) - Holds the values for the choices for the question
 * answerChoices(String[]) - Holds the selected choices from the exam taker for the question
 
-Controller Methods:
+Controller Method:
 * fetchMultiChoices : Loads the Multiple Choice with Multiple Answers Component when initialized
 
-Helper Methods:
+Helper Method:
 * fetchMultiChoices : Loads the Multiple Choice with Multiple Answers Component with the answers and sets the relevant attributes for the questions.
 
 ### MultipleChoicesQuestion
@@ -202,10 +203,10 @@ Attributes:
 * radioGroupOptions(String[]) - Holds the values for the choices for the question
 * answerChoices(String[]) - Holds the selected choices from the exam taker for the question
 
-Controller Methods:
+Controller Method:
 * fetchMultiChoice : Loads the Multiple Choice Component when initialized
 
-Helper Methods:
+Helper Method:
 * fetchMultiChoice : Loads the Multiple Choice Component with the answers and sets the relevant attributes for the questions.
 
 ### TrueFalseQuestion
@@ -218,10 +219,10 @@ Attributes:
 * options(List) - Holds the choices for the question
 * value(String) - Holds the select choice from the exam taker for the question
 
-Controller Methods:
+Controller Method:
 * fetchTrueFalse : Loads the True-False Component when initialized
 
-Helper Methods:
+Helper Method:
 * fetchTrueFalse : Loads the True-False Component with the answers and sets the relevant attributes for the questions.
 
 # Apex Classes

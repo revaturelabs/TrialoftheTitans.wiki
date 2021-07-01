@@ -122,6 +122,39 @@ Helper Methods:
 * getPools - Get all pool list to select.
 * delQuesPool - sending request to server to REMOVE selected questions to pools selected.
 
+
+### ExamRecordsPage 
+Description: Wrapper component for the `HeroResults` and `ExamResultsPoolPage` bundles. It will also retrieve titans and associated exams related to a user.
+
+Attributes:
+* examListPanel(Aura.Component[]) - attribute to be used with `createComponents`. Components will be appended to the corresponding markup in `HeroRecordsPage.cmp`.
+* titanTabPanel(Aura.Component[]) - attribute to be used with `createComponents`. Components will be appended to the corresponding markup in `HeroRecordsPage.cmp`.
+* resultList(List) - Attribute to hold exam results list.
+* examResultId(String) - Attribute to hold exam result Id of interest.
+* currentPage(String) - Attribute to hold name of current titan selected.
+* examClicked(Boolean(false)) - Attribute to hold boolean value that turns true when an exam result is clicked.
+* pbpClicked(Boolean(false)) - Attribute to hold boolean value that turns true when a `Pool-by-Pool` button is clicked.
+* titanIdList(List) - Attribute to hold list of Titan Ids related to user.
+
+Controller Methods:
+* onInit - calls `helper.init()`
+* onExamClick - calls `helper.fireExamIdEvent()`
+* onTitanClick - calls `helper.helper.filterExamList()` and `helper.markActiveTab()`
+* onBackBtnClick - calls `helper.navBackToExams()`
+* onBackDetailBtnClick - calls `helper.navBackToSingleExam()`
+* onPbpClick - calls `helper.showPbp()`
+
+Helper Methods:
+* init 
+1. Invokes `getResultList` and `getTitanList` from the Apex controller, hold `resultList` in `resultList(List)`, and `titanId`s in `titanIdList(List)`.
+2. Dynamically `createComponents` for individual titans and exam results.
+* fireExamIdEvent - Does NOT fire event. Get `ExamId` from click, and sets the `examResultId`, and `examClicked = true`
+* filterExamList - Logic for filtering the titans using DOM elements.
+* markActiveTab - Logic for marking the active titan tab using DOM elements.
+* navBackToExams - Setting the Attributes to show/hide `heroResultsPage` components and `heroResults` component. 
+* navBackToSingleExam - Setting the Attributes to show/hide `exam results` components and `Pool-by-Pool` page.
+* showPbp - Setting the attribute to show/hide `Pool-by-Pool`.
+
 ### Exam Interview
 Description: Allows the Hero to take the Exam. Holder component for each type of Question
 

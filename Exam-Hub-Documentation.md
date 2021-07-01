@@ -123,7 +123,7 @@ Helper Methods:
 * delQuesPool - sending request to server to REMOVE selected questions to pools selected.
 
 
-### ExamRecordsPage 
+### HeroResultPage 
 Description: Wrapper component for the `HeroResults` and `ExamResultsPoolPage` bundles. It will also retrieve titans and associated exams related to a user.
 
 Attributes:
@@ -154,6 +154,16 @@ Helper Methods:
 * navBackToExams - Setting the Attributes to show/hide `heroResultsPage` components and `heroResults` component. 
 * navBackToSingleExam - Setting the Attributes to show/hide `exam results` components and `Pool-by-Pool` page.
 * showPbp - Setting the attribute to show/hide `Pool-by-Pool`.
+
+### HeroResultPageController
+Description: Apex Controller for HeroResultPage.
+
+Methods:
+* getResultList - Returns `List<Exam_Result__c>` related to the user. *Account__r.Name is hardcoded*
+* getTitanList - Returns `List<String>` of titan id's related to the user. *Account__r.Name is hardcoded*
+
+- [x] Tests Written? 
+Code Coverage: 100%
 
 ### Exam Interview
 Description: Allows the Hero to take the Exam. Holder component for each type of Question

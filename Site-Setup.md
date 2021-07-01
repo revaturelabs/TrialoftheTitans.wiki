@@ -2,12 +2,32 @@ Step 1:
 
 - Follow directions is [Deployment Instructions](https://github.com/revaturelabs/TrialoftheTitans/wiki/Deployment-Instructions)
 
-Step 2:
+Step 2: (Giving yourself appropriate permissions)
 
 - Assign `Core Admin Permissions`, `Hero - Admin Permissions`, `SystemAdmin - Exam Page Permissions`, and `SystemAdmin - TrainerHub` Permission sets to the system administrator.
 
-Step 3:
+Step 3: (Set up a Hero user)
 
-- Create a contact related to an account
+- Change role for system administrator to the man
 
-- Create user based on that contract
+- Create a contact related to an account.
+
+- Top right drop down enable customer user.
+
+- Create the user
+
+Step 4: (Setting up the site)
+
+- Create digital experience site.
+
+- Select create your own lightning app.
+
+- In site builder
+  - In settings on left
+  - Go to Theme.
+  - Configure.
+  - Add new Theme Layout. 
+  - Choose any name and select 'PageContainer'.
+- In page that will have the hub click gear at the top of the page.
+  - Under Layout select Override default theme layout for this page.
+  - Select theme layout name from above.

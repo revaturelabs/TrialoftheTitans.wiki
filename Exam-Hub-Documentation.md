@@ -280,7 +280,7 @@ Attributes:
 * EssayAnswer(String) - Holds the correct answer for the question
 
 ### ExamResultsPoolPage
-Description: This component calculates the percentage of questions answered correctly for each question pool from the exam results.
+Description: This component calculates the percentage of questions answered correctly for each question pool from the exam results and displays it.
 
 Attributes:
 
@@ -433,7 +433,19 @@ examFinder(String examId) - Finds all the questions for the exam that will be ta
 
 - [X] Tests Written?
 
-Code Coverage 100% 
+Code Coverage 100%
+
+### ExamResultsPoolPageAuraController
+Description: SOQL query methods to retrieve required data to calculate pool percentages. 
+
+Public Methods: 
+* GetAllExamResultPoolQuestions(String examResultId)- Retrieves all questions and the pool name they are in from the current exam results. 
+* GetCorrectExamResultPoolQuestions(String examResultId)- Retrieves all questions answered correctly and the pool name they are in from the current exam results.
+
+Private Methods:
+None
+
+ 
 
 # Exam Hub Visualforce Pages Documentation
 ### ExportQuestions.vfp

@@ -58,8 +58,6 @@ guys, please move these into appropriate headers ^^^ after adding description
 
 /// Dropdown component that picks 1 week out of the 12 weeks the programs last
 * SquadButtons
-
-* UpdateCohortEvent
 * UpdateQCListEvent
 
 

@@ -176,6 +176,50 @@ Attributes:
 * questionPrompt(String) - Holds the question text related to the question that is sent to component
 * heroAnswer(Hero_Answer__c) - Holds the Hero’s answer to the question being answered. More functionality needed. _**Explained in the Future Iterations**_.
 
+### MultiMultipleChoicesQuestion
+
+Description: Component for Multiple Choice with Multiple Answers Type of Question on Exams
+Attributes:
+* question(Exam_Question__c) - Holds the question object received from the Exam Interview component
+* questionPrompt(String) - Holds the question text related to the question that is sent to component
+* correctAnswer(String[]) - Holds the correct answer for the question
+* checkGroupOptions(String[]) - Holds the values for the choices for the question
+* answerChoices(String[]) - Holds the selected choices from the exam taker for the question
+
+Controller Methods:
+* fetchMultiChoices : Loads the Multiple Choice with Multiple Answers Component when initialized
+Helper Methods:
+* fetchMultiChoices : Loads the Multiple Choice with Multiple Answers Component with the answers and sets the relevant attributes for the questions.
+
+### MultipleChoicesQuestion
+
+Description: Component for Multiple Choice with Multiple Answers Type of Question on Exams
+Attributes:
+* question(Exam_Question__c) - Holds the question object received from the Exam Interview component
+* questionPrompt(String) - Holds the question text related to the question that is sent to component
+* correctAnswer(String[]) - Holds the correct answer for the question
+* radioGroupOptions(String[]) - Holds the values for the choices for the question
+* answerChoices(String[]) - Holds the selected choices from the exam taker for the question
+
+Controller Methods:
+* fetchMultiChoice : Loads the Multiple Choice Component when initialized
+Helper Methods:
+* fetchMultiChoice : Loads the Multiple Choice Component with the answers and sets the relevant attributes for the questions.
+
+### TrueFalseQuestion
+
+Description: Component for True-False Type of Question on Exams
+Attributes:
+* question(Exam_Question__c) - Holds the question object received from the Exam Interview component
+* questionPrompt(String) - Holds the question text related to the question that is sent to component
+* correctAnswer(String[]) - Holds the correct answer for the question
+* options(List) - Holds the choices for the question
+* value(String) - Holds the select choice from the exam taker for the question
+
+Controller Methods:
+* fetchTrueFalse : Loads the True-False Component when initialized
+Helper Methods:
+* fetchTrueFalse : Loads the True-False Component with the answers and sets the relevant attributes for the questions.
 
 # Apex Classes
 ### AuraGIFTImportController

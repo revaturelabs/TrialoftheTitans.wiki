@@ -62,6 +62,16 @@ Step 5: (Enabling community users to log into the site)
 
    - Check email associated with hero contact for log in details
 
+- (Optional) Setting up a titan ( to view in user hub)
+  - Create a Curriculum
+  - Create a Titan assigned to the curriculum
+  - Create a series of exams and assign to the titan
+- If desired to show as completed create 
+  - Create exam questions assigned to the titan
+  - Create exam pool assignment 
+  - Create Exam results assigned to the user
+  - Create Hero answers
+
 - (Optional) Add account `Gladius Maximus` (This is who it defaults to if logged in user isn't a hero)
   - Add squad to `Gladius Maximus` (with one of the 4 team names?)
   - Add Cohort to `Gladius Maximus`

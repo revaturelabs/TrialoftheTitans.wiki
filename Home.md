@@ -58,4 +58,4 @@ Note: Package Object + Fields page was not updated in Iteration II, but seems to
 
 ### Iteration III - Archives
 
-* [Stand-Up Notes]
+* [Stand-Up Notes](https://github.com/revaturelabs/TrialoftheTitans/wiki/Iteration-III---Stand-Up-Notes)

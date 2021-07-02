@@ -29,7 +29,14 @@ Step 4: (Setting up the site)
   - Go to Theme.
   - Configure.
   - Add new Theme Layout. 
-  - Choose any name and select 'PageContainer'.
+  - Choose any name and select `PageContainer`.
 - In page that will have the hub click gear at the top of the page.
   - Under Layout select Override default theme layout for this page.
   - Select theme layout name from above.
+
+- Add account `Gladius Maximus` (This is who it defaults to if logged in user isn't a hero)
+  - Add squad to `Gladius Maximus` (with one of the 4 team names?)
+  - Add Cohort to `Gladius Maximus`
+  - Add Team to `Gladius Maximus`
+  - Add Curriculum to `Gladius Maximus`
+  - Add exam results to `Gladius Maximus` (could be more things required to be added, but that is last one I added that made it work)

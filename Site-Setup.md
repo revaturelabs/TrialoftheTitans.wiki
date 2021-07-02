@@ -1,6 +1,6 @@
 Step 1:
 
-- Follow directions is [Deployment Instructions](https://github.com/revaturelabs/TrialoftheTitans/wiki/Deployment-Instructions)
+- Follow directions in [Deployment Instructions](https://github.com/revaturelabs/TrialoftheTitans/wiki/Deployment-Instructions)
 
 Step 2: (Giving yourself appropriate permissions)
 

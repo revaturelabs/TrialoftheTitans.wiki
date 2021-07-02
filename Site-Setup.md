@@ -19,8 +19,7 @@ Step 3: (Set up a Hero user)
 - Top right drop down enable customer user.
 
 - Create the user
-
-- Give the Customer Community License
+  - Give the Customer Community License
 
 - Assign permission sets
 

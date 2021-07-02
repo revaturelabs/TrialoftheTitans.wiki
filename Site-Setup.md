@@ -31,7 +31,7 @@ Step 3: (Set up a Hero user)
 
   - `Hero - Titans Page Permissions`
 
-  - Add exam results
+  - Add Exam Results
 
 Step 4: (Setting up the site)
 

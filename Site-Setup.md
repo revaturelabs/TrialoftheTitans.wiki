@@ -18,6 +18,18 @@ Step 3: (Set up a Hero user)
 
 - Create the user
 
+- Assign permission sets
+
+  - `Core Hero Permissions`
+
+  - `Hero - Exam Page Permissions`
+
+  - `Hero - Hero Hub Permissions`
+
+  - `Hero - Titans Page Permissions`
+
+  - Add exam results
+
 Step 4: (Setting up the site)
 
 - Create digital experience site.
@@ -40,3 +52,5 @@ Step 4: (Setting up the site)
   - Add Team to `Gladius Maximus`
   - Add Curriculum to `Gladius Maximus`
   - Add exam results to `Gladius Maximus` (could be more things required to be added, but that is last one I added that made it work)
+
+

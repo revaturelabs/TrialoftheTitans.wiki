@@ -6,6 +6,8 @@ Step 2: (Giving yourself appropriate permissions)
 
 - Assign `Core Admin Permissions`, `Hero - Admin Permissions`, `SystemAdmin - Exam Page Permissions`, and `SystemAdmin - TrainerHub` Permission sets to the system administrator.
 
+- Be sure to check page layouts to make sure the needed custom fields are added. The Accounts Page Layout is an example fo one in need of adjustment.
+
 Step 3: (Set up a Hero user)
 
 - Change role for system administrator to the man

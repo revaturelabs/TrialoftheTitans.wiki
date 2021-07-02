@@ -15,7 +15,7 @@ Step 2: Setup your DevHub and create a scratch org
 
 - In command pallet type: `SFDX: Create a Default Scratch Org`
 
-- To start new package type in terminal `SFDX force:package:create -n [Good Name Here] -t Unlocked -r [Same Good Name] -d "[Good Description Here]"`
+- To start new package type in terminal `SFDX force:package:create -n Good_Name_Here -t Unlocked -r Same_Good_Name -d "Good Description Here"`
 
 For additional information refer to: [Package Based Development](https://docs.google.com/document/d/1nh_T9_xULUlb5IMIECa_V2v6QleW8M7A8EoOpNAm904/edit)
 

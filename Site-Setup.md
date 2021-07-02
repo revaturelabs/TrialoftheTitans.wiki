@@ -12,7 +12,9 @@ Step 3: (Set up a Hero user)
 
 - Change role for system administrator to the man
 
-- Create a contact related to an account.
+- Create an account (with valid email just in case).
+
+- Create a contact with email that you can receive mail at
 
 - Top right drop down enable customer user.
 
@@ -46,7 +48,21 @@ Step 4: (Setting up the site)
   - Under Layout select Override default theme layout for this page.
   - Select theme layout name from above.
 
-- Add account `Gladius Maximus` (This is who it defaults to if logged in user isn't a hero)
+Step 5: (Enabling community users to log into the site)
+
+- In site administration
+
+  - In members
+  
+    - Select all
+
+    - Add hero
+
+    - Click save
+
+   - Check email associated with hero contact for log in details
+
+- (Optional) Add account `Gladius Maximus` (This is who it defaults to if logged in user isn't a hero)
   - Add squad to `Gladius Maximus` (with one of the 4 team names?)
   - Add Cohort to `Gladius Maximus`
   - Add Team to `Gladius Maximus`

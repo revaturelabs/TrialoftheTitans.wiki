@@ -51,7 +51,7 @@ Step 4: (Setting up the site)
 
 Step 5: (Enabling community users to log into the site)
 
-- In site administration
+- In digital experience site, site administration.
 
   - In members
   

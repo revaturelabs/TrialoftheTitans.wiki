@@ -1,83 +1,92 @@
-Step 1:
+General site setup (done every time if you want access to all features)
 
-- Follow directions in [Deployment Instructions](https://github.com/revaturelabs/TrialoftheTitans/wiki/Deployment-Instructions)
+  Step 1:
 
-Step 2: (Giving yourself appropriate permissions)
+  - Follow directions in [Deployment Instructions](https://github.com/revaturelabs/TrialoftheTitans/wiki/Deployment-Instructions)
 
-- Assign `Core Admin Permissions`, `Hero - Admin Permissions`, `SystemAdmin - Exam Page Permissions`, and `SystemAdmin - TrainerHub` Permission sets to the system administrator.
+  Step 2: (Giving yourself appropriate permissions)
 
-- Be sure to check page layouts to make sure the needed custom fields are added. By needed, meaning fields that are needed in order for certain aura components. The Accounts Page Layout is an example of one in need of adjustment (record type, curriculum, cohort).
+  - Assign `Core Admin Permissions`, `Hero - Admin Permissions`, `SystemAdmin - Exam Page Permissions`, and `SystemAdmin - TrainerHub` Permission sets to the system administrator.
 
-Step 3: (Set up a Hero user)
+  - Be sure to check page layouts to make sure the needed custom fields are added. By needed, meaning fields that are needed in order for certain aura components. The Accounts Page Layout is an example of one in need of adjustment (record type, curriculum, cohort).
 
-- Change role for system administrator to the man
+  Step 3: (Set up a Hero user)
 
-- Create an account (with valid email just in case).
+  - Change role for System Administrator to the man.
 
-- Create a contact with email that you can receive mail at
+  - In account page layout add `squad`, `Cohort`, `Team`, and `Curriculum`.
 
-- Top right drop down enable customer user.
+  - Create an account (with valid email just in case) and the above 4 fields filled out.
 
-- Create the user
+  - Create a contact with email that you can receive mail at
+
+  - Top right drop down enable customer user.
+
+  - Create the user
   - Give the Customer Community License
 
-- Assign permission sets
+  - Assign permission sets
 
-  - `Core Hero Permissions`
+    - `Core Hero Permissions`
 
-  - `Hero - Exam Page Permissions`
+    - `Hero - Exam Page Permissions`
 
-  - `Hero - Hero Hub Permissions`
+    - `Hero - Hero Hub Permissions`
 
-  - `Hero - Titans Page Permissions`
+    - `Hero - Titans Page Permissions`
 
-  - Add Exam Results
+    - Add Exam Results
 
-Step 4: (Setting up the site)
+Setting up the hero hub
 
-- Create digital experience site.
+  - Create digital experience site.
 
-- Select create your own lightning app.
+  - Select create your own lightning app.
 
-- In site builder
-  - In settings on left
-  - Go to Theme.
-  - Configure.
-  - Add new Theme Layout. 
-  - Choose any name and select `PageContainer`.
-- In page that will have the hub click gear at the top of the page.
-  - Under Layout select Override default theme layout for this page.
-  - Select theme layout name from above.
+  - In site builder
+    - In settings on left
+    - Go to Theme.
+    - Configure.
+    - Add new Theme Layout. 
+    - Choose any name and select `PageContainer`.
+  - In page that will have the hub click gear at the top of the page.
+    - Under Layout select Override default theme layout for this page.
+    - Select theme layout name from above.
 
 Step 5: (Enabling community users to log into the site)
 
 - In digital experience site, site administration.
 
   - In members
-  
     - Select all
-
     - Add hero
-
     - Click save
+    - Check email associated with hero contact for log in details
 
-   - Check email associated with hero contact for log in details
+  Step 6: Setting up a titan ( to view in user hub)
+    - Create a Curriculum
+    - Create a Titan assigned to the curriculum
+    - Create a series of exams and assign to the titan
+  - If desired to show as completed create 
+    - Create exam questions assigned to the titan
+    - Create exam pool assignment 
+    - Create Exam results assigned to the user
+    - Create Hero answers
 
-- (Optional) Setting up a titan ( to view in user hub)
-  - Create a Curriculum
-  - Create a Titan assigned to the curriculum
-  - Create a series of exams and assign to the titan
-- If desired to show as completed create 
-  - Create exam questions assigned to the titan
-  - Create exam pool assignment 
-  - Create Exam results assigned to the user
-  - Create Hero answers
+Setting up the Trainer hub
 
-- (Optional) Add account `Gladius Maximus` (This is who it defaults to if logged in user isn't a hero)
-  - Add squad to `Gladius Maximus` (with one of the 4 team names?)
-  - Add Cohort to `Gladius Maximus`
-  - Add Team to `Gladius Maximus`
-  - Add Curriculum to `Gladius Maximus`
-  - Add exam results to `Gladius Maximus` (could be more things required to be added, but that is last one I added that made it work)
+    - Add `active` to the cohort page layout
+    - Create a Cohort
+    - Assign Hero users to that Cohort (see step 1 to 3 of initial set up steps)
+    - Add Assessments first. (called general assessments in trainer hub)
+    - Then create Hero Assessments biased on those general assessments.
+    - Create QC interview 
+
+  - (Optional) Add account `Gladius Maximus` (This is who it defaults to if logged in user isn't a hero)
+    - Add squad to `Gladius Maximus` (With one of the 4 team names!)
+    - Add Cohort to `Gladius Maximus`
+    - Add Team to `Gladius Maximus`
+    - Add Curriculum to `Gladius Maximus`
+    - Add exam results to `Gladius Maximus` (could be more things required to be added, but that is last one I added that made it work)
 
 

@@ -6,7 +6,7 @@ Step 2: (Giving yourself appropriate permissions)
 
 - Assign `Core Admin Permissions`, `Hero - Admin Permissions`, `SystemAdmin - Exam Page Permissions`, and `SystemAdmin - TrainerHub` Permission sets to the system administrator.
 
-- Be sure to check page layouts to make sure the needed custom fields are added. The Accounts Page Layout is an example fo one in need of adjustment.
+- Be sure to check page layouts to make sure the needed custom fields are added. By needed, meaning fields that are needed in order for certain aura components. The Accounts Page Layout is an example of one in need of adjustment (record type, curriculum, cohort).
 
 Step 3: (Set up a Hero user)
 

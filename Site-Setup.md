@@ -79,7 +79,9 @@ Setting up the Trainer hub
     - Create a Cohort
     - Assign Hero users to that Cohort (see step 1 to 3 of initial set up steps)
     - Add Assessments first. (called general assessments in trainer hub)
-    - Then create Hero Assessments biased on those general assessments.
+    - Then create Hero Assessments based on those general assessments.
+    - For each Exam Result, there must be a Hero Answer
+    - If there is even one Exam Result without a Hero Answer, the Current Cohort Average bar-graph will not appear.
     - Create QC interview 
 
   - (Optional) Add account `Gladius Maximus` (This is who it defaults to if logged in user isn't a hero)

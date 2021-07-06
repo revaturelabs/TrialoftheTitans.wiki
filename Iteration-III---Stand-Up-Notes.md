@@ -22,7 +22,7 @@
   1. Will try to make a package
 * Team Google
   1. Know how to deal with packages, but are on hold
-  1. Not sure what does into a test class and class stub - vague to them.
+  1. Not sure what goes into a test class and class stub - vague to them.
 * Team 3
   1. Wire frame put together for project creation
   1. Will start implementing today

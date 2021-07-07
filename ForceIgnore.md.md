@@ -1,60 +1,45 @@
-`**/appMenu/**`
+```
+# .forceignore v2
+# List files or directories below to ignore them when running force:source:push, force:source:pull, and force:source:status
+# More information: https://developer.salesforce.com/docs/atlas.en-us.sfdx_dev.meta/sfdx_dev/sfdx_dev_exclude_source.htm
+#
 
-`**/appSwitcher/**`
+# Standard metadata
+package.xml
+**/appMenu/**
+**/appSwitcher/**
+**/objectTranslations/**
+**/profiles/**
+**/settings/**
 
-`**/objectTranslations/**`
+# LWC configuration files
+**/jsconfig.json
+**/.eslintrc.json
 
-`**/profiles/**`
+# LWC Jest
+**/__tests__/**
 
-`**/settings/**`
-
-`**/jsconfig.json`
-
-`**/.eslintrc.json`
-
-`**/__tests__/**`
-
-
-`**/profiles`
-
-`**/layouts`
-
-`**/applications`
-
-`**/aura`
-
-`**/flows`
-
-`**/permissionsets`
-
-`**/triggers`
-
-`**/workflows`
-
-`**/quickActions`
-
-`**/matchingRules`
-
-`**/flexipages`
-
-`**/staticresources`
-
-`**/appMenus`
-
-`**/aura`
-
-`**/components`
-
-`**/experiences`
-
-`**/sites`
-
-`**/navigationMenus`
-
-`**/networks`
-
-`**/networkBranding`
-
-`**/reportTypes`
-
-`**/pages`
+# added ignores
+**/profiles
+**/layouts
+**/applications
+**/aura
+**/flows
+**/permissionsets
+**/triggers
+**/workflows
+**/quickActions
+**/matchingRules
+**/flexipages
+**/staticresources
+**/appMenus
+**/aura
+**/components
+**/experiences
+**/sites
+**/navigationMenus
+**/networks
+**/networkBranding
+**/reportTypes
+**/pages
+```

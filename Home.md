@@ -15,6 +15,7 @@
 * [Deployment Instructions](https://github.com/revaturelabs/TrialoftheTitans/wiki/Deployment-Instructions)
 * [Known Issues](https://github.com/revaturelabs/TrialoftheTitans/wiki/Known-Issues)
 * [Site Setup](https://github.com/revaturelabs/TrialoftheTitans/wiki/Site-Setup)
+* [Force Ignore](https://github.com/revaturelabs/TrialoftheTitans/wiki/Force-Ignore)
 
 ***
 

@@ -27,3 +27,26 @@
   1. Wire frame put together for project creation
   1. Will start implementing today
   1. Broke up original task into more components - two separate objects for the Project
+
+6/7/2021
+* Team 1
+  1. 3 Custom Objects that are put in a package for other people, ran into some trouble.
+  1. Did get all objects into the org, but pulled redundant info.
+  1. Wire frames still being worked on for components, ready to be fleshed out.
+  1. Able to version package, pushed to GitHub, used old syntax for force ignore.
+  1. Once meta data grabbed, cannot delete it, so be sure to use new syntax and only grab what you need.
+* Team Google
+  1. Running test classes may be in Apex used Queueable, cannot return values to depend on, hard to get the id for the results.
+  1. Callouts working using OAuth Password Flow, can send results to Scratch Org. 
+  1. May look into a new way to authorize, or a better UI for user to put in credentials.
+  1. Need to wrap everything into an unmanaged package.
+* Team 3
+  1. Finished documentation and wire frames, split up tasks.
+  1. Many components rendering through Aura If's and will be put together in the end.
+  1. Steve has functionality, just needs styling and Tests.
+  1. Laurent complete, has been keeping up with documentation.
+  1. Jonathon has planned out, needs to implement.
+* Scrum Masters
+  1. Cleaning up old code that caused the project initially to not render and function properly.
+  1. Creating buttons to create necessary mock data that the project needs to function.
+  1. Still working out issues with package based development.

@@ -83,7 +83,7 @@ guys, please move these into appropriate headers ^^^ after adding description
 
 * QCInterviewCohortSelectionAuraController
 * QCInterviewHeroReviewAuraController
-* QCInterviewQAAuraController
+* QCInterviewQAAuraController - The method for getting decks relies on the Week of the deck. By choosing the week that the hero is being interviewed, you will get a conglomeration of the questions for that week from the various decks questions created for that week.
 * QCInterviewAuraController - Deprecated.
 * QCHubController - Deprecated. Previous Apex controller for QCHubHome. Replaced with QCHubHomeAuraController.
 * QCSquadWrapper - Deprecated. Contains squad (Squad__c), and heroes (List<Account>) - originally intended to store a list of heroes with the squad that they are in (Account is not currently mapped to Squad__c). Could be revived, if desired.

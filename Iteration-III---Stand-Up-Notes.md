@@ -50,3 +50,22 @@
   1. Cleaning up old code that caused the project initially to not render and function properly.
   1. Creating buttons to create necessary mock data that the project needs to function.
   1. Still working out issues with package based development.
+
+6/8/2021
+* Team 1
+  1. Final wire frames submitted.
+  1. Pseudo code and utility class created to view and test components.
+  1. Created aura component to grab random questions to be recorded, JS controller being built.
+  1. Package Based Development main components that need to be force ignored.
+  1. Created own package, doesn't have any dependencies.
+  1. Will be working on video implementation - looked at App Exchange.
+* Team Google
+  1. Trying to build components for communication and storing test results.
+  1. Figuring out which test results go where.
+  1. Issues adding classes to the unmanaged package.
+  1. Made Custom Object for test results, maybe filled with a Trigger.
+* Team 3
+  1. Project Creation and Assignment almost complete, most done already.
+  1. Everything uploaded to Git.
+  1. Should be able to move on to the portfolio portion today.
+  

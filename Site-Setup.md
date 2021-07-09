@@ -52,6 +52,7 @@ Setting up the hero hub
   - In `Home` page click gear at the top of the page.
     - Under Layout select Override default theme layout for this page.
     - Select theme layout name from above.
+  - Publish the site
 
 Step 5: (Enabling community users to log into the site)
 

@@ -41,7 +41,7 @@ Setting up the hero hub
 
   - Create digital experience site.
 
-  - Select create your own lightning app.
+  - Select create `Build Your Own` (Not the LWR one).
 
   - In site builder
     - In settings on left

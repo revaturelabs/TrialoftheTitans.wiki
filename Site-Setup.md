@@ -55,7 +55,7 @@ Setting up the hero hub
 
 Step 5: (Enabling community users to log into the site)
 
-- In digital experience site, site administration.
+- In `Experience Builder`, go to `Administration`. (Click top top left of any page to reveal)
 
   - In members
     - Select all

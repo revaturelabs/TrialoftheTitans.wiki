@@ -49,7 +49,7 @@ Setting up the hero hub
     - Configure.
     - Add new Theme Layout. 
     - Choose any name and select `PageContainer`.
-  - In page that will have the hub click gear at the top of the page.
+  - In `Home` page click gear at the top of the page.
     - Under Layout select Override default theme layout for this page.
     - Select theme layout name from above.
 

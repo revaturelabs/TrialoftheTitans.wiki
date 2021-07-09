@@ -1,9 +1,9 @@
-6/1/2021
+7/1/2021
  Questions about D3
  More waiting on understanding of documentation and understanding how the org   works..
 (Eric, Josh, Saief, Connor) - Took Team A, the Assessment group of issues.
 
-6/2/2021
+7/2/2021
  * Team 1
   1. Still playing in org to get familiar, building organization ideas.
   1. Dealing with dependencies.
@@ -15,7 +15,7 @@
   1. Setting up scratch org
   1. Will be starting on project creation
 
-6/6/2021
+7/6/2021
 
 * Team 1
   1. Doing final drafting for new customs objects, make it work with original, start implementing the drafts
@@ -28,7 +28,7 @@
   1. Will start implementing today
   1. Broke up original task into more components - two separate objects for the Project
 
-6/7/2021
+7/7/2021
 * Team 1
   1. 3 Custom Objects that are put in a package for other people, ran into some trouble.
   1. Did get all objects into the org, but pulled redundant info.
@@ -51,7 +51,7 @@
   1. Creating buttons to create necessary mock data that the project needs to function.
   1. Still working out issues with package based development.
 
-6/8/2021
+7/8/2021
 * Team 1
   1. Final wire frames submitted.
   1. Pseudo code and utility class created to view and test components.
@@ -69,7 +69,7 @@
   1. Everything uploaded to Git.
   1. Should be able to move on to the portfolio portion today.
 
-6/9/2021
+7/9/2021
 * Team 1
   1. Worked on logic for pulling aggregate scores for feedback for Hero and Cohort for trainer results
   1. More components for feedback and submitting feedback.

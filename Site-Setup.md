@@ -58,7 +58,7 @@ Step 5: (Enabling community users to log into the site)
 - In `Experience Builder`, go to `Administration`. (Click top top left of any page to reveal)
 
   - In members
-    - Select all
+    - Select to search for `All`
     - Add hero
     - Click save
     - Check email associated with hero contact for log in details

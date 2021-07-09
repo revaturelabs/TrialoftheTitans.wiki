@@ -68,4 +68,19 @@
   1. Project Creation and Assignment almost complete, most done already.
   1. Everything uploaded to Git.
   1. Should be able to move on to the portfolio portion today.
-  
+
+6/9/2021
+* Team 1
+  1. Worked on logic for pulling aggregate scores for feedback for Hero and Cohort for trainer results
+  1. More components for feedback and submitting feedback.
+  1. Video Integration - conflict with JS controller, but mark-up looking good.
+  1. Lower API to use video inside of browser, but Salesforce community says this may not work.
+  1. Stick with App Exchange(30 sec video), create video object, when recorded associated with Mock Interview object.
+* Team Google
+  1. Eric working on downloadable package.
+  1. Issues authenticating community user, may need to store info in another way.
+  1. Will add a custom object to grab test results and display in a table.
+  1. Need to get all the info into one branch.
+* Team 3
+  1. All development done for Project Creation and Assignment, a little styling left.
+  1. Not quite started on Portfolio section.

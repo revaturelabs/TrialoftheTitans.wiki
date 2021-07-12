@@ -84,3 +84,16 @@
 * Team 3
   1. All development done for Project Creation and Assignment, a little styling left.
   1. Not quite started on Portfolio section.
+
+7/12/2021
+* Team 1
+  1. Video implementation has some limitations, but can be downloaded and accessed.
+  1. Most components work well with components, need to be added to one more.
+* Team 2/Google
+  1. Portion of project done.
+  1. Tab and component added to Trainer Hub, package ready for download.
+  1. Still need to do testing.
+* Team 3
+  1. Components having some difficulty being blended and styled.
+  1. Need to finish the styling on some components.
+  1. Will be creating skeleton of portfolio portion. 

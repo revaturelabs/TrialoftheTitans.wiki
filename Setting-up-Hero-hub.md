@@ -38,3 +38,17 @@ Step 4: Setting up a titan ( to view in hero hub)
     - Create exam pool assignment 
     - Create Exam results assigned to the user
     - Create Hero answers
+
+Step 5: Setting up teams that must be used for displaying correctly
+  - Add `team primary color`, `team secondary color`, and `in lead` to page layout
+  - Create the 4 team `Vanquish`, `Amplifire`, `Alchemy`, and `Synergy`
+  - Note for colors used in styles and should be added as colors when creating the teams
+    - vanquish-primary: #7aa7e9;
+    - vanquish-secondary: #5f70b0;
+    - amplifire-primary: #ef6363;
+    - amplifire-secondary: #c24747;
+    - alchemy-primary: #84b059;
+    - alchemy-secondary: #539951;
+    - synergy-primary: #ffdd00;
+    - synergy-secondary: #fbb034;
+  - Choose any one team as team lead

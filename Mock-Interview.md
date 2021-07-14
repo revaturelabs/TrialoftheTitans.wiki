@@ -1,3 +1,4 @@
+**Objects**<br/>
 Object: Mock_Interview_Self__c<br/>
 Description: storing  data for each mock interview that user-created<br/>
 Fields:
@@ -28,3 +29,13 @@ Fields:
 7. Type__c: decide who is making this feedback
 <br/>
 
+**Aura Components:**<br/>
+interviewQuestionComponent<br/>
+Description: displaying the question information on the selfInterviewComponent<br/>
+
+selfInterviewComponent:<br/>
+Description: handling the process of creating the Mock_Interview_Self__c record, uploading the video and linked it to the record, and doing self feedback (create a Feedback__c record) <br/>
+by interacting with interviewQuestionClass controller
+
+**Classes:**<br/>
+interviewQuestionClass: controller for selfInterviewComponent<br/>****

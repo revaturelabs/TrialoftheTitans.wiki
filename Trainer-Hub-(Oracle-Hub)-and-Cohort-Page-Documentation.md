@@ -13,6 +13,18 @@ Junction object for Hero (Account) and Assessment objects
 * Name : Autonumber Name of HeroAssessment
 * Overall_Score__c : Overall Score Hero receives on Assessment
 * Notes__c : Notes about score received
+## Project__c
+Object to represent Projects that an Oracle assigns to Heroes and Cohorts
+### Fields
+* Description__c : Brief overview of the project
+* Name : Text name of the project
+## Equivalency__c
+Junction Object between Skill__c and Project__c -- How Oracles add relevant skill equivalencies to a project
+### Fields
+* Skill__c : Master-detail relation to a skill object
+* Project__c : Master-detail relation to a project object
+* Name : Auto Number
+* Skill_Equivalency__c : Number representing the months of equivalent experience of a skill
 
 # Changes to Existing Objects
 Added picklist values Python and Data to the Technology field on the Curriculum object

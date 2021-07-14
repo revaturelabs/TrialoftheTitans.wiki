@@ -2,7 +2,6 @@ Step 1:
 
  - Follow directions in [Site setup](https://github.com/revaturelabs/TrialoftheTitans/wiki/Site-Setup)
 
-
 Step 2:
 
 - Add `active` to the cohort page layout

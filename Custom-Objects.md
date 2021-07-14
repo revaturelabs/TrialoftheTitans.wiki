@@ -437,6 +437,25 @@ Required In: Trainer
 |Name|Name|Text|Trainer|
 |Description|Description__c|Text Area(long)|Trainer
 
+## Curriculum
+### API Name: Curriculum__c
+
+Dependent Package: Core
+Required In: Core
+
+### Required Fields
+
+|Label|API Name|Data Type|In Package|
+|-|-|-|-|
+|N/A|
+
+### Optional Fields
+
+|Label|API Name|Data Type|In Package|
+|-|-|-|-|
+|N/A|
+
+
 
 
 

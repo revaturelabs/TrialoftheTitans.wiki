@@ -40,6 +40,8 @@ by interacting with interviewQuestionClass controller
 **Classes:**<br/>
 interviewQuestionClass: controller for selfInterviewComponent<br/>****
 
+<hr>
+
 ### MockInterviewVideoDisplay<br/>
 Description: This component displays the associated video to a mock interview<br/>
 

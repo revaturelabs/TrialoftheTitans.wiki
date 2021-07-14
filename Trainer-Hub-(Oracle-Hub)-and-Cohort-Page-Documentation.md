@@ -85,12 +85,11 @@ Apex Class used to setup dummy data; it is best to run UserAccountSetup.UserSetu
 * associateCohort() : Creates a Cohort record and links it to Account records
 * QCSetup() : Creates QC Interview and QC Question Answer records
 ## AssignProjectController
-Apex Class used to ___
+Apex Class used to handle loading of Accounts (Heroes) and Cohorts; handle inserting of values into Project__c field of Account and Cohort
 ### Methods
-* ___() : ___
-* ___() : ___
-* ___() : ___
-## CurrentCohortController
+* getAccounts() : return a list of Accounts to potentially assign projects to
+* getCohorts() : return a list of Cohorts to potentially assign projects to
+* assignProject(String grouping, String[] namesToAssign, String projectIdToAssign) : Edit project field for each entity in 'namesToAssign' list
 ## CurrentCohortController
 Controller used to grab data for QC Scores, Exams, and Hero Assessments; it only grabs the active cohort of the running user/trainer
 ### Methods
@@ -133,6 +132,7 @@ Controller for Trainer Hub Past Cohorts Table component
 # Apex Test Classes
 * AssessmentListControllerTest
 * AssessmentSetupTest
+* AssignProjectControllerTest
 * CurrentCohortControllerTest
 * D3GrpChartControllerTest
 * FlaggedHeroControllerTest

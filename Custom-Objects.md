@@ -31,6 +31,7 @@ Required In: All
 | Curriculum	   | Curriculum__c   | Lookup(Curriculum)  | Core       |
 | Squad            | Squad__c	     | Lookup(Squad)	   | HeroHub    |
 | Team		   | Team__c         | Lookup(Team)	   | Titan      |
+| Project          | Project__c      | Lookup(Project)     | Trainer    |
 
 ### Record Types
 | Label            | API Name        | In Package |

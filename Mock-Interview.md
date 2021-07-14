@@ -30,12 +30,24 @@ Fields:
 <br/>
 
 # Aura Components:<br/>
-interviewQuestionComponent<br/>
+### interviewQuestionComponent<br/>
 Description: displaying the question information on the selfInterviewComponent<br/>
 
-selfInterviewComponent:<br/>
+### selfInterviewComponent:<br/>
 Description: handling the process of creating the Mock_Interview_Self__c record, uploading the video and linked it to the record, and doing self feedback (create a Feedback__c record) <br/>
 by interacting with interviewQuestionClass controller
 
 **Classes:**<br/>
 interviewQuestionClass: controller for selfInterviewComponent<br/>****
+
+### MockInterviewVideoDisplay<br/>
+Description: This component displays the associated video to a mock interview<br/>
+
+### videoUploaderComponent<br/>
+Description: This component adds an upload file feature, which uploads a file to the standard Files object<br/>
+
+**Classes:**<br/>
+MockInterviewData: a controller for the MockInterviewVideoDisplay component that gets the associated data to display a video<br/>
+
+
+

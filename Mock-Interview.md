@@ -1,5 +1,5 @@
 # Objects<br/>
-Object: Mock_Interview_Self__c<br/>
+## Object: Mock_Interview_Self__c<br/>
 Description: storing  data for each mock interview that user-created<br/>
 Fields:
 1. Account__c: lookup field for Account to indicate the user who is referenced
@@ -9,7 +9,7 @@ Fields:
 5. Public__c: checkbox to indicate that the video is public for other people to see
 <br/>
 
-Object: MI_Question_Pool__c<br/>
+## Object: MI_Question_Pool__c<br/>
 Description: store data for all question that will be used for the mock interview, need to create at least one for each type to run the application<br/>
 Fields:
 1. Type: the type of the current question record
@@ -17,7 +17,7 @@ Fields:
 3. Suggested_Answer__c: some notes to help the viewer to judge and give feedback for the answer in the mock interview
 <br/>
 
-Object: Feedback__c<br/>
+## Object: Feedback__c<br/>
 Description: store data for the feedback of the public mock interviews<br/>
 Fields:
 1. Mock_Interview_Self__c: a lookup field to link the current feedback to a mock interview
@@ -29,7 +29,7 @@ Fields:
 7. Type__c: decide who is making this feedback
 <br/>
 
-**Aura Components:**<br/>
+# Aura Components:<br/>
 interviewQuestionComponent<br/>
 Description: displaying the question information on the selfInterviewComponent<br/>
 

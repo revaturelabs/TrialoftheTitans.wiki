@@ -27,7 +27,9 @@ Junction Object between Skill__c and Project__c -- How Oracles add relevant skil
 * Skill_Equivalency__c : Number representing the months of equivalent experience of a skill
 
 # Changes to Existing Objects
-Added picklist values Python and Data to the Technology field on the Curriculum object
+## Curriculum__c 
+### Fields
+* Technology__c : Added picklist values 'Python' and 'Data'
 ## Account
 ### Fields
 * Project__c : a lookup relationship to a Project object -- represents a Hero's currently assigned project

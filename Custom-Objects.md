@@ -424,4 +424,20 @@ Required In: Exam
 | First Exam             | First_Exam__c             | Lookup(Exam)                  |
 | Number of Skills       | Number_of_Skills__c       | Roll-Up Summary (COUNT Skill) |
 
+## Project
+### API Name: Project__c
+
+Dependent Package: Trainer
+Required In: Trainer
+
+### Required Fields
+
+|Label|API Name|Data Type|In Package|
+|Project Id|Project_Id__c|Id|Trainer|
+|Name|Name|Text|Trainer|
+|Description|Description__c|Text Area(long)|Trainer
+
+
+
+
 

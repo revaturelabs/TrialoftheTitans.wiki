@@ -459,52 +459,51 @@ Required In: Trainer
 ## Mock Interview Self
 ### API Name: Mock_Interview_Self__c
 
-Dependent Package: Hero
-Required In: Hero
+Dependent Package: Trainer
+Required In: MockInterviewPackage
 
 ### Fields
 
 |Label|API Name|Data Type|In Package|
 |-|-|-|-|
-|Mock Interview Self| Mock_Interview_Self__c | Id | Hero|
-|Account| Account__c | Lookup(Account) | Hero|
-|Question| Question__c | Lookup(Question) | Hero|
-|Video| Video__c | Text Area | Hero|
+|Mock Interview Self| Mock_Interview_Self__c | Id | MockInterviewPackage |
+|Account| Account__c | Lookup(Account) | MockInterviewPackage |
+|Question| Question__c | Lookup(Question) | MockInterviewPackage |
+|Video| Video__c | Text Area | MockInterviewPackage |
 
 ## Feedback
 ### Feedback__c
 
-Dependent Package: Hero
-Required In: Hero
+Dependent Package: Trainer
+Required In: MockInterviewPackage
 
 ### Fields
 
 |Label|API Name|Data Type|In Package|
 |-|-|-|-|
 |Id | Id | Id | Hero |
-|Mock Interview Self| Mock_Interview_Self__c | Master-Detail(Account) | Hero|
-|Type| Type__c | Picklist | Hero|
-|Fluency| Fluency__c | Number | Hero|
-|Confidence| Confidence__c | Number | Hero|
-|Body Language| Body_Language__c | Number | Hero|
-|Eye Contact| Eye_Contact__c | Number | Hero|
-|Comments| Comments__c | Text Area | Hero|
+|Mock Interview Self| Mock_Interview_Self__c | Master-Detail(Account) | MockInterviewPackage |
+|Type| Type__c | Picklist | MockInterviewPackage |
+|Fluency| Fluency__c | Number | MockInterviewPackage |
+|Confidence| Confidence__c | Number | MockInterviewPackage |
+|Body Language| Body_Language__c | Number | MockInterviewPackage |
+|Eye Contact| Eye_Contact__c | Number | MockInterviewPackage |
+|Comments| Comments__c | Text Area | MockInterviewPackage |
 
 ## MI Question Pool
 ### MI_Question_Pool__c
 
 Dependent Package: Trainer
-Required In: Trainer
-
+Required In: MockInterviewPackage
 ### Fields
 
 |Label|API Name|Data Type|In Package|
 |-|-|-|-|
 |Id | Id | Id | Hero |
-|Mock Interview Self| Mock_Interview_Self__c | Master-Detail(Account) | Trainer|
-|Type| Type__c | Picklist | Trainer |
-|Question | Question__c | Text | Trainer |
-|Suggested Answer | Suggested_Answer__c | Text Area | Trainer
+|Mock Interview Self| Mock_Interview_Self__c | Master-Detail(Account) | MockInterviewPackage|
+|Type| Type__c | Picklist | MockInterviewPackage |
+|Question | Question__c | Text | MockInterviewPackage |
+|Suggested Answer | Suggested_Answer__c | Text Area | MockInterviewPackage|
 
 ## Hero Assessment
 ### Hero_Assessment__c

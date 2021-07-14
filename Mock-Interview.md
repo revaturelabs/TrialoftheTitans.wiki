@@ -69,3 +69,39 @@ Description: This is the one for the Oracle hub. It contains a lightning:recordF
 PublicVideosAuraController: controller for the PublicVideos and OraclePublicVideos components<br/>
 
 <hr>
+
+### TrainerResults Component<br/>
+Main Purpose: Serve as a page for Oracles to visit and monitor overall Mock Interview performance of Heroes and the Cohort they belong to.
+
+####  Setup: 
+1. Make sure there are records for Cohort, Account, Mock Interview Self, MI Question Pool and Feedback. Most are entered by the main Salesforce interface. Mock Interview Self and Feedback can be entered in optionally through the selfInterviewComponent.
+
+2. Can view this component through our harness app or through the Oracle Hub.
+
+3. Click on each Accordion Section and they should expand and collapse. Clicking view will either display data or a message saying no Feedback available.
+
+#### TrainerResultsAccordion Bundle:
+TrainerResultsAccordion.cmp - Main component displaying accordion for Heroes and Cohorts <br/>
+TrainerResultsAccordionController.js - interacts with apex controller's grabHeroes() and grabCohorts() methods <br/>
+TrainerResultsAccordion.css - styling for Buttons, Accordion Sections and spacing 
+
+#### TrainerResultsHeroes Bundle:
+TrainerResultsHeroes.cmp - contains display for Hero aggregate scores and list all feedback pertaining to the Hero, nested within TrainerResultsAccordion <br/>
+TrainerResultsHeroesController.js - interacts with apex controller's grabAggHero() method
+
+#### TrainerResultsCohort Bundle:
+TrainerResultsCohort.cmp - contains display for Cohort aggregate scores, nested within TrainerResultsAccordion <br/>
+TrainerResultsCohortController.js - interacts with apex controller's grabAggCohort() method <br/>
+
+#### Apex Classes:
+TrainerResultsAccController.apxc - server side controller, contains several methods involving Relational SOQL Queries and Aggregate Functions <br/>
+TrainerResultsTest.apxc - Testing Apex controller, contains mainly positive testing, 100% lines covered
+
+#### Other:
+TrainerResultsApp.app - Harness app
+
+#### Notes/Future Iteration Ideas:
+Styling was cut down from original idea when merging with entire project. Feel free to experiment with colors and sizing of the tables. <br/>
+Being able to visualize the aggregate results in a bar graph or pie chart would help user experience <br/>
+Tables showcasing list of Hero feedback need more restructuring. Adding the Type of feedback to the table as another column would be a good start. <br/>
+

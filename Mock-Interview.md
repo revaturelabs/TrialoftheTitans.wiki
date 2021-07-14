@@ -1,0 +1,28 @@
+Object: Mock_Interview_Self__c
+Description: storing  data for each mock interview that user-created
+Fields:
+1. Account__c: lookup field for Account to indicate the user who is referenced
+2. MI_Question_Pool_Soft_Skill__c: a lookup field for the question with soft skill type
+3. MI_Question_Pool_Tech_Skill__c: a lookup field for the question with technical skill type
+4. MI_Question_Pool_Other__c: a lookup field for the question with other type
+5. Public__c: checkbox to indicate that the video is public for other people to see
+
+Object: MI_Question_Pool__c
+Description: store data for all question that will be used for the mock interview, need to create at least one for each type to run the application
+Fields:
+1. Type: the type of the current question record
+2. Question: the actual question
+3. Suggested_Answer__c: some notes to help the viewer to judge and give feedback for the answer in the mock interview
+
+Object: Feedback__c
+Description: store data for the feedback of the public mock interviews
+Fields:
+1. Mock_Interview_Self__c: a lookup field to link the current feedback to a mock interview
+2. Body_Language__c: give the score for the performance of the current mock interview from 1-5
+3. Confidence__c: give the score for the performance of the current mock interview from 1-5
+4. Eye_Contact__c: give the score for the performance of the current mock interview from 1-5
+5. Fluency__c: give the score for the performance of the current mock interview from 1-5
+6. Comments__c: additional comment for the interview
+7. Type__c: decide who is making this feedback
+
+

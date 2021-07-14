@@ -35,10 +35,11 @@ Events
 * StartInterviewEvent - Launched from QCInterviewStartView when InterviewHeroEvent is launched from QCInterviewCohortSelection, sending the record of the selected hero to QCInterview
 
 
-* Flag-related events for QCInterviewHeroReview - Flag functionality is not fully implemented:
+* Flag-related events for QCInterviewHeroReview - Flags created during QC Interview
 ** QCInterviewHeroReviewAddRowEvent
 ** QCInterviewHeroReviewDeleteRowEvent
 ** QCInterviewHeroReviewFlagRow
+** CreateFlag
 
 ### Inactive Components
 

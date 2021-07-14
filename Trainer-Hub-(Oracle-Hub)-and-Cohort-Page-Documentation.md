@@ -145,11 +145,13 @@ Controller for Trainer Hub Past Cohorts Table component
 * fetchActiveCohort() : Returns the Id of the Cohort record that is currently active for the current User
 
 # Apex Test Classes
+* AddEquivalencyComponentTest
 * AssessmentListControllerTest
 * AssessmentSetupTest
 * AssignProjectControllerTest
 * CurrentCohortControllerTest
 * D3GrpChartControllerTest
+* DynamicRowAuraControllerTest
 * FlaggedHeroControllerTest
 * HeroAssessmentListControllerTest
 * HeroListControllerTest

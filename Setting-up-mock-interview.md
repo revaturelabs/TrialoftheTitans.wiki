@@ -14,8 +14,10 @@ Step 2:
  (Basically Contact account and username must all be the same and easiest way to do it is use Gladius Maximus)
 
 Example harness app that would contain all 3
-  <aura:application extends='force:slds'>
-      <c:selfInterviewComponent />
-      <c:publicVideos />
-      <c:TrainerResultsAccordion />
-  </aura:application>
+```
+<aura:application extends='force:slds'>
+  <c:selfInterviewComponent />
+  <c:publicVideos />
+  <c:TrainerResultsAccordion />
+</aura:application>
+```

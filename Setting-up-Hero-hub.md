@@ -29,7 +29,7 @@ Step 3: (Enabling community users to log into the site)
     - Click save
     - Check email associated with hero contact for log in details
 
-Step 4: Setting up a titan ( to view in user hub)
+Step 4: Setting up a titan ( to view in hero hub)
   - Create a Curriculum
   - Create a Titan assigned to the curriculum
   - Create a series of exams and assign to the titan

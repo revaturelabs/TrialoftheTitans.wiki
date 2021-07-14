@@ -5,7 +5,7 @@
 Mock Interview Additions
 ![Mock Interview ERD](https://media.discordapp.net/attachments/847979445285158943/864878767122153502/unknown.png)
 
-Project Additions
-![Project ERD](P3_Team3_Project_ERD.pdf)
+Project Additions - All relationships are Lookup relationships
+![Project ERD](https://media.discordapp.net/attachments/864177677514702848/864932688363651112/P3_Team3_Project_ERD.png)
 
 

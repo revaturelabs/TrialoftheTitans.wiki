@@ -83,7 +83,7 @@ Junction Object between Skill__c and Project__c -- How Oracles add relevant skil
 ## AddEquivalencyComponentAuraController
 Apex class used by addEquivalencyComponent component
 ### Methods
-* getSkills() : Gets all skills listed in database and returns them in a list
+* getSkills() : Gets all skills listed in database and returns them in a list of object type Skill__c
 ## AssessmentListController
 Controller for Assessment List Component to be able to display data from org on the component about each Assessment
 ### Methods

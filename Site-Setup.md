@@ -1,43 +1,10 @@
-General site setup (done every time if you want access to all features)
+Step 1:
+  - Setup [basic site setup](https://github.com/revaturelabs/TrialoftheTitans/wiki/Setting-up-the-required-setup) (must be done before any other setup)
 
-  Step 1:
-
-  - Follow directions in [Deployment Instructions](https://github.com/revaturelabs/TrialoftheTitans/wiki/Deployment-Instructions)
-
-  Step 2: (Giving yourself appropriate permissions)
-
-  - Assign `Core Admin Permissions`, `Hero - Admin Permissions`, `SystemAdmin - Exam Page Permissions`, and `SystemAdmin - TrainerHub` Permission sets to the system administrator.
-
-  - Be sure to check page layouts to make sure the needed custom fields are added. By needed, meaning fields that are needed in order for certain aura components. The Accounts Page Layout is an example of one in need of adjustment (Record type, Squad, Cohort, Team, Curriculum, Cohort).
-
-  Step 3: (Set up a Hero user)
-
-  - Change role for System Administrator to the man.
-
-  - In account page layout add `squad`, `Cohort`, `Team`, and `Curriculum`.
-
-  - Create an account (with valid email just in case) and the above 4 fields filled out.
-
-  - Create a contact with email that you can receive mail at
-
-  - Top right drop down enable customer user.
-
-  - Create the user
-  - Give the Customer Community License
-
-  - Assign permission sets
-
-    - `Core Hero Permissions`
-
-    - `Hero - Exam Page Permissions`
-
-    - `Hero - Hero Hub Permissions`
-
-    - `Hero - Titans Page Permissions`
-
-    - Add Exam Results
-
-
-
-
-
+Step 2: (Maybe done in any order and any can be skipped, though all must be done for fully functional site)
+ - Setup [Hero hub](https://github.com/revaturelabs/TrialoftheTitans/wiki/Setting-up-Hero-hub)
+ - Setup [Hero hub admin user](https://github.com/revaturelabs/TrialoftheTitans/wiki/Setting-up-default-user-for-experience-cloud-site)
+ - Setup [Oracle hub](https://github.com/revaturelabs/TrialoftheTitans/wiki/Setting-up-Trainer-hub)
+ - Setup [Mock Interviews](https://github.com/revaturelabs/TrialoftheTitans/wiki/Setting-up-mock-interview)
+ - Setup [Code Assesments](https://github.com/revaturelabs/TrialoftheTitans/wiki/Setting-up-code-assessment)
+ - 

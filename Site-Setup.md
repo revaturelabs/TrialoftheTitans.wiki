@@ -37,53 +37,6 @@ General site setup (done every time if you want access to all features)
 
     - Add Exam Results
 
-Setting up the hero hub
-
-  - Create digital experience site.
-
-  - Select create `Build Your Own` (Not the LWR one).
-
-  - In site builder
-    - In settings on left
-    - Go to Theme.
-    - Configure.
-    - Add new Theme Layout. 
-    - Choose any name and select `PageContainer`.
-  - In `Home` page click gear at the top of the page.
-    - Under Layout select Override default theme layout for this page.
-    - Select theme layout name from above.
-  - Publish the site
-
-Step 5: (Enabling community users to log into the site)
-
-- In `Experience Builder`, go to `Administration`. (Click top top left of any page to reveal)
-
-  - In members
-    - Select to search for `All`
-    - Add hero
-    - Click save
-    - Check email associated with hero contact for log in details
-
-  Step 6: Setting up a titan ( to view in user hub)
-    - Create a Curriculum
-    - Create a Titan assigned to the curriculum
-    - Create a series of exams and assign to the titan
-  - If desired to show as completed create 
-    - Create exam questions assigned to the titan
-    - Create exam pool assignment 
-    - Create Exam results assigned to the user
-    - Create Hero answers
-
-Setting up the Trainer hub
-
-    - Add `active` to the cohort page layout
-    - Create a Cohort
-    - Assign Hero users to that Cohort (see step 1 to 3 of initial set up steps)
-    - Add Assessments first. (called general assessments in trainer hub)
-    - Then create Hero Assessments based on those general assessments.
-    - For each Exam Result, there must be a Hero Answer
-    - If there is even one Exam Result without a Hero Answer, the Current Cohort Average bar-graph will not appear.
-    - Create QC interview 
 
 (Optional) Setting up the default account (This is who is logged in when system administrator is logged in instead).
   

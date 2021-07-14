@@ -194,7 +194,7 @@ Code Coverage: 100%
 ## Portfolio Feature
 Description: Portfolios have seven(7) sections to them. The design idea is to create a component for each section, and have a 
 parent component that 'houses' them all.
-We managed to make components that provide a skeleton/visual outline for 6 of the 7 sections. Each component represent one section.
+We managed to make components that provide a skeleton/visual outline for 6 of the 7 sections. Each component represent one section and has the order they should appear in on the Portfolio/parent component. The only missing one that you will need to create a component for is the skill matrix section (5 of 7).
 
 * PortfolioHeader - 1 of 7. Name, job title, potential certification logos.
 * PortfolioIndustryEquivs - 2 of 7 - Five of the following: Visual icon, skill name, skill equivalency in months.

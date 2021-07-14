@@ -28,6 +28,12 @@ Junction Object between Skill__c and Project__c -- How Oracles add relevant skil
 
 # Changes to Existing Objects
 Added picklist values Python and Data to the Technology field on the Curriculum object
+## Account
+### Fields
+* Project__c : a lookup relationship to a Project object -- represents a Hero's currently assigned project
+## Cohort__c
+### Fields
+* Project__c : a lookup relationship to a Project object -- represents a Cohort's currently assigned project
 
 # Aura Components
 ## AssessmentCreation

@@ -51,5 +51,21 @@ Description: This component adds an upload file feature, which uploads a file to
 **Classes:**<br/>
 MockInterviewData: a controller for the MockInterviewVideoDisplay component that gets the associated data to display a video<br/>
 
+<hr>
 
+### publicVideos<br/>
+Description: This is the one for the Hero hub. It contains the filter menu as well as the card that holds each mock interview record (the singleVideo component). This component uses the PublicVideosAuraController apex controller.<br/>
 
+### singleVideo<br/>
+Description: This is the one for the Hero hub. It contains a lightning:recordForm which create a record on the Feedback__c object when submitted. It also contains the MockInterviewVideoDisplay component to show mock interviews that have been uploaded and made public.<br/>
+
+### OraclePublicVideos<br/>
+Description: This is the one for the Oracle hub. It contains the filter menu as well as the card that holds each mock interview record (the OracleSingleVideo component). This component uses the PublicVideosAuraController apex controller.<br/>
+
+### OracleSingleVideo<br/>
+Description: This is the one for the Oracle hub. It contains a lightning:recordForm which create a record on the Feedback__c object when submitted. It also contains the MockInterviewVideoDisplay component to show Hero mock interviews that have been uploaded and made public.<br/>
+
+**Classes:**<br/>
+PublicVideosAuraController: controller for the PublicVideos and OraclePublicVideos components<br/>****
+
+<hr>

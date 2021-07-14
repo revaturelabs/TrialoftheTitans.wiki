@@ -44,6 +44,8 @@ Junction Object between Skill__c and Project__c -- How Oracles add relevant skil
      Component with a list of Hero Assessment records
 ## AssessmentList
      Component with a list of Assessment records
+## AssignProject
+     Component for adding to/editing the Account(s) and Cohort(s) Project__c field
 ## CohortPageContainer
      Component that contains the other components for the Cohort Page
 ## CohortPageEditRecord
@@ -82,6 +84,13 @@ Apex Class used to setup dummy data; it is best to run UserAccountSetup.UserSetu
 * Setup() : Creates Assessment and Hero Assessment records
 * associateCohort() : Creates a Cohort record and links it to Account records
 * QCSetup() : Creates QC Interview and QC Question Answer records
+## AssignProjectController
+Apex Class used to ___
+### Methods
+* ___() : ___
+* ___() : ___
+* ___() : ___
+## CurrentCohortController
 ## CurrentCohortController
 Controller used to grab data for QC Scores, Exams, and Hero Assessments; it only grabs the active cohort of the running user/trainer
 ### Methods

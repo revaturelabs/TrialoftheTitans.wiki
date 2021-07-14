@@ -64,6 +64,8 @@ Junction Object between Skill__c and Project__c -- How Oracles add relevant skil
      Component that displays a grouped-bar graph for Cohort averages
 ## HeroList
      Component that displays a list of Hero records
+## NewProjectCreation
+     Component that allows Trainers to create new projects
 ## QCInterview
      Component that displays a list of QC Interview records
 ## TrainerHubAndCohortsPage

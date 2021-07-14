@@ -506,6 +506,54 @@ Required In: Trainer
 |Question | Question__c | Text | Trainer |
 |Suggested Answer | Suggested_Answer__c | Text Area | Trainer
 
+## Hero Assessment
+### Hero_Assessment__c
+
+Dependent Package: Trainer
+Required In: Trainer
+
+### Fields
+
+|Label|API Name|Data Type|In Package|
+|-|-|-|-|
+|Assessment | Assessment__c | Master-Detail(Assessment) | Trainer |
+|Mock Interview Self| Mock_Interview_Self__c | Master-Detail(Account) | Trainer|
+|Hero| Hero__c | Lookup(Hero) | Trainer |
+|Notes | Notes__c | Text | Trainer |
+|Overall Score | Overall_Score__c | Percent | Trainer |
+
+## Coding Assessment
+### Coding_Assessment__c
+
+Dependent Package: Trainer
+Required In: Trainer
+
+### Fields
+
+|Label|API Name|Data Type|In Package|
+|-|-|-|-|
+|Passed | Passed__c | Summary | Trainer |
+|Failed | Failed__c | Summary | Trainer |
+|Percent Passed | Percent_Passed__c | Percent | Trainer |
+|Titan | Titan__c | Lookup(Titan) | Trainer |
+
+## Hero Apex Test Results
+### Hero_Apex_Test_Results__c
+
+Dependent Package: Trainer
+Required In: Trainer
+
+### Fields
+
+|Label|API Name|Data Type|In Package|
+|-|-|-|-|
+|Coding Assessment | Coding_Assessment__c | Master-Detail(Coding Assessment) | Trainer |
+|Method Name | Method_Name__c | Text | Trainer |
+|Passed | Passed__c | Checkbox | Trainer |
+
+
+
+
 
 
 

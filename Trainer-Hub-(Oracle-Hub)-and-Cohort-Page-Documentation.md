@@ -111,6 +111,11 @@ Controller used to grab data for QC Scores, Exams, and Hero Assessments; it only
 * getDataMap() : Returns a Map with Strings as keys and Lists of grpBarChart objects (object in OOP sense) as values
 ### Subclasses
 * grpBarChart : Holds a String for grpName and a Decimal for grpValue and has a constructor that takes a String and a Deciaml to set grpName and grpValue
+## DynamicRowAuraController
+Controller used by dynamicRow component
+### Methods
+* saveEquivalency(List<Equivalency__c> equivList) : Takes a list of object type Equivalency__c and inserts to the database
+* retrieveCurrentEquivalencies(String projectId) : Takes the provided project id and gets any skills that have been linked to the project and returns a list of object type Equivalency__c
 ## ExamListController
 Controller for Exam List Component to be able to display data from org on the component about Exam Results from each hero
 ### Methods

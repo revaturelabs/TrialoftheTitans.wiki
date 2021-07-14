@@ -38,6 +38,8 @@ Junction Object between Skill__c and Project__c -- How Oracles add relevant skil
 * Project__c : Added a lookup relationship to a Project object -- represents a Cohort's currently assigned project
 
 # Aura Components
+## AddEquivalencyComponent
+     Component that handles the assignment of fields to new equivalency objects
 ## AssessmentCreation
      Component with form to create an Assessment record
 ## AssessmentHeroList
@@ -54,6 +56,8 @@ Junction Object between Skill__c and Project__c -- How Oracles add relevant skil
      Component that displays and edits information about the selected Hero Assessment record
 ## CurrentCohortAverage
      Component that employs d3.js to display the current Cohort's average exam scores
+## DynamicRow
+     Component that houses the addEquivalencyComponent and handles initial loading of data and dynamic addition/deletion of rows
 ## ExamList
      Component with a list of Exam records
 ## FlaggedHeroList

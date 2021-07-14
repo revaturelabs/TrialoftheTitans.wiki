@@ -7,4 +7,3 @@ Step 2: (Maybe done in any order and any can be skipped, though all must be done
  - Setup [Oracle hub](https://github.com/revaturelabs/TrialoftheTitans/wiki/Setting-up-Trainer-hub)
  - Setup [Mock Interviews](https://github.com/revaturelabs/TrialoftheTitans/wiki/Setting-up-mock-interview)
  - Setup [Code Assesments](https://github.com/revaturelabs/TrialoftheTitans/wiki/Setting-up-code-assessment)
- - 

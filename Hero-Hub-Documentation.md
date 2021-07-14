@@ -189,3 +189,17 @@ Private Methods:
 
 Code Coverage: 100%
 
+# Hero Hub Aura Component Documentation
+
+## Portfolio Feature
+Description: Portfolios have seven(7) sections to them. The design idea is to create a component for each section, and have a 
+parent component that 'houses' them all.
+We managed to make components that provide a skeleton/visual outline for 6 of the 7 sections. Each component represent one section.
+
+* PortfolioHeader - 1 of 7. Name, job title, potential certification logos.
+* PortfolioIndustryEquivs - 2 of 7 - Five of the following: Visual icon, skill name, skill equivalency in months.
+* AboutMe - 3 of 7 - Large text area for describing yourself. NOTE: Does not properly render.
+* PortfolioEduCert - 4 of 7 - College degrees, certifications, any relevant dates, logos, and URLs.
+* PortfolioProjects - 6 of 7 - Description of Project work. Some data should be accessed via the appropriate Project__c object (Heading/description, and Environment/technologies). The rest is to be entered by the user (roles and responsibilities, and github link).
+* PortfolioOtherExperiences - 7 of 7 - Other work experience. Company name, job title, start date, end date.
+

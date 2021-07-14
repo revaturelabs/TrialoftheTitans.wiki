@@ -80,6 +80,9 @@ Junction Object between Skill__c and Project__c -- How Oracles add relevant skil
      Component featuring a button to transfer to the active cohort page
 
 # Apex Classes
+## AddEquivalencyComponentAuraController
+Apex class used by addEquivalencyComponent component
+*getSkills() : Gets all skills listed in database and returns them in a list
 ## AssessmentListController
 Controller for Assessment List Component to be able to display data from org on the component about each Assessment
 ### Methods

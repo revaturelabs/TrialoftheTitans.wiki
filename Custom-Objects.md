@@ -32,6 +32,8 @@ Required In: All
 | Squad            | Squad__c	     | Lookup(Squad)	   | HeroHub    |
 | Team		   | Team__c         | Lookup(Team)	   | Titan      |
 | Project          | Project__c      | Lookup(Project)     | Trainer    |
+| Mock Interview Self Id| Mock_Intervew__Self_Id__c      | Lookup(Mock Interview Self)     | Hero    |
+
 
 ### Record Types
 | Label            | API Name        | In Package |
@@ -57,6 +59,7 @@ Required In: All
 | Average Score | Average_Score__c | Number | QCHub |
 | QC Interview Count | QC_Interview_Count__c | Roll-up Summary| QCHub |
 | QC Interview Sum | QC_Interview_Sum__c | Roll-up Summary | QCHub |
+|Project| Project__c | Lookup(Project) | TrainerHub
 
 
 ## Curriculum
@@ -438,23 +441,74 @@ Required In: Trainer
 |Name|Name|Text|Trainer|
 |Description|Description__c|Text Area(long)|Trainer
 
-## Curriculum
-### API Name: Curriculum__c
+## Equivalency
+### API Name: Equivalency__c
 
-Dependent Package: Core
-Required In: Core
+Dependent Package: Trainer
+Required In: Trainer
 
-### Required Fields
-
-|Label|API Name|Data Type|In Package|
-|-|-|-|-|
-|N/A|
-
-### Optional Fields
+### Fields
 
 |Label|API Name|Data Type|In Package|
 |-|-|-|-|
-|N/A|
+|Skill| Skill__c | Lookup(Skill) | Trainer|
+|Project| Project__c | Lookup(Project) | Trainer|
+|Name| Name | Auto-Number | Trainer|
+|Skill Equivalency| Skill_Equivalency__c | Number | Trainer|
+
+## Mock Interview Self
+### API Name: Mock_Interview_Self__c
+
+Dependent Package: Hero
+Required In: Hero
+
+### Fields
+
+|Label|API Name|Data Type|In Package|
+|-|-|-|-|
+|Mock Interview Self| Mock_Interview_Self__c | Id | Hero|
+|Account| Account__c | Lookup(Account) | Hero|
+|Question| Question__c | Lookup(Question) | Hero|
+|Video| Video__c | Text Area | Hero|
+
+## Feedback
+### Feedback__c
+
+Dependent Package: Hero
+Required In: Hero
+
+### Fields
+
+|Label|API Name|Data Type|In Package|
+|-|-|-|-|
+|Id | Id | Id | Hero |
+|Mock Interview Self| Mock_Interview_Self__c | Master-Detail(Account) | Hero|
+|Type| Type__c | Picklist | Hero|
+|Fluency| Fluency__c | Number | Hero|
+|Confidence| Confidence__c | Number | Hero|
+|Body Language| Body_Language__c | Number | Hero|
+|Eye Contact| Eye_Contact__c | Number | Hero|
+|Comments| Comments__c | Text Area | Hero|
+
+## MI Question Pool
+### MI_Question_Pool__c
+
+Dependent Package: Trainer
+Required In: Trainer
+
+### Fields
+
+|Label|API Name|Data Type|In Package|
+|-|-|-|-|
+|Id | Id | Id | Hero |
+|Mock Interview Self| Mock_Interview_Self__c | Master-Detail(Account) | Trainer|
+|Type| Type__c | Picklist | Trainer |
+|Question | Question__c | Text | Trainer |
+|Suggested Answer | Suggested_Answer__c | Text Area | Trainer
+
+
+
+
 
 
 

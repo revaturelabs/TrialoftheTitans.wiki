@@ -54,18 +54,18 @@ MockInterviewData: a controller for the MockInterviewVideoDisplay component that
 <hr>
 
 ### publicVideos<br/>
-Description: This is the one for the Hero hub. It contains the filter menu as well as the card that holds each mock interview record (the singleVideo component). This component uses the PublicVideosAuraController apex controller.<br/>
+Description: This is the main component for the Hero hub Mock Interviews Feedback section. It contains the filter menu as well as the card that holds each mock interview record (the singleVideo component). This component uses the PublicVideosAuraController apex controller.<br/>
 
 ### singleVideo<br/>
-Description: This is the one for the Hero hub. It contains a lightning:recordForm which create a record on the Feedback__c object when submitted. It also contains the MockInterviewVideoDisplay component to show mock interviews that have been uploaded and made public.<br/>
+Description: This is also only for the Hero hub. It contains a lightning:recordForm which creates a record on the Feedback__c object when submitted. It also contains the MockInterviewVideoDisplay component to show mock interviews that have been uploaded and made public.<br/>
 
 ### OraclePublicVideos<br/>
-Description: This is the one for the Oracle hub. It contains the filter menu as well as the card that holds each mock interview record (the OracleSingleVideo component). This component uses the PublicVideosAuraController apex controller.<br/>
+Description: This is the main component for the Oracle hub Mock Interviews Feedback tab. It contains the filter menu as well as the card that holds each mock interview record (the OracleSingleVideo component). This component uses the PublicVideosAuraController apex controller.<br/>
 
 ### OracleSingleVideo<br/>
-Description: This is the one for the Oracle hub. It contains a lightning:recordForm which create a record on the Feedback__c object when submitted. It also contains the MockInterviewVideoDisplay component to show Hero mock interviews that have been uploaded and made public.<br/>
+Description: This is the one for the Oracle hub. It contains a lightning:recordForm which creates a record on the Feedback__c object when submitted. It also contains the MockInterviewVideoDisplay component to show Hero mock interviews that have been uploaded and made public.<br/>
 
 **Classes:**<br/>
-PublicVideosAuraController: controller for the PublicVideos and OraclePublicVideos components<br/>****
+PublicVideosAuraController: controller for the PublicVideos and OraclePublicVideos components<br/>
 
 <hr>

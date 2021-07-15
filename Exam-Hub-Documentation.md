@@ -134,6 +134,7 @@ Attributes:
 * currentPage(String) - Attribute to hold name of current titan selected.
 * examClicked(Boolean(false)) - Attribute to hold boolean value that turns true when an exam result is clicked.
 * pbpClicked(Boolean(false)) - Attribute to hold boolean value that turns true when a `Pool-by-Pool` button is clicked.
+* caClicked (Boolean(false)) - Attribute to hold boolean value that turns true when 'Code Assessment Results" button is clicked.
 * titanIdList(List) - Attribute to hold list of Titan Ids related to user.
 
 Controller Methods:
@@ -143,6 +144,7 @@ Controller Methods:
 * onBackBtnClick - calls `helper.navBackToExams()`
 * onBackDetailBtnClick - calls `helper.navBackToSingleExam()`
 * onPbpClick - calls `helper.showPbp()`
+* onCAClick - calls `helper.start()`
 
 Helper Methods:
 * init 
@@ -154,7 +156,8 @@ Helper Methods:
 * navBackToExams - Setting the Attributes to show/hide `heroResultsPage` components and `heroResults` component. 
 * navBackToSingleExam - Setting the Attributes to show/hide `exam results` components and `Pool-by-Pool` page.
 * showPbp - Setting the attribute to show/hide `Pool-by-Pool`.
-
+3. Code Assessment UI
+* start - gets data from hero apex result class to be displayed in the card component
 ### HeroResultPageController
 Description: Apex Controller for HeroResultPage.
 

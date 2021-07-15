@@ -161,6 +161,7 @@ Controller for Trainer Hub Past Cohorts Table component
 * FlaggedHeroControllerTest
 * HeroAssessmentListControllerTest
 * HeroListControllerTest
+* ProjectHomeControllerTest
 * QCInterviewControllerTest
 * TrainHubPastCohortsTable_Test
 

@@ -136,6 +136,11 @@ Controller for Hero Assessment List component to be able to display data from or
 Controller for Hero List component to be able to display data from org on the component
 ### Methods
 * HeroList(String cohort) : Returns a List of Accounts where the Account is a Hero type and is in the Cohort that the Id (String argument) provided indicates
+## NewProjectCreationAuraController
+Controller for the NewProjectCreation component to retrieve Project Names (Project__c Object) for duplicate checking, as well as inserting new Projects
+### Methods
+* getListOfProjectNames(): returns a list of names from Project__c to check for duplicates
+* setNewProject(): inserts the new project from the NewProjectCreation component
 ## ProjectHomeController
 Controller for the ProjectHome to retrieve Project (Project__c Object) to be displayed/listed on the projectHome component
 ### Methods
@@ -162,6 +167,7 @@ Controller for Trainer Hub Past Cohorts Table component
 * HeroAssessmentListControllerTest
 * HeroListControllerTest
 * ProjectHomeControllerTest
+* NewProjectCreationAuraControllerTest
 * QCInterviewControllerTest
 * TrainHubPastCohortsTable_Test
 

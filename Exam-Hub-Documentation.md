@@ -158,12 +158,17 @@ Helper Methods:
 * showPbp - Setting the attribute to show/hide `Pool-by-Pool`.
 3. Code Assessment UI
 * start - gets data from hero apex result class to be displayed in the card component
+
+### ResultItem cmp
+* Lightning record view form to display the fields, this component was put in the hero results page component.
+
 ### HeroResultPageController
 Description: Apex Controller for HeroResultPage.
 
 Methods:
 * getResultList - Returns `List<Exam_Result__c>` related to the user. *Account__r.Name is hardcoded*
 * getTitanList - Returns `List<String>` of titan id's related to the user. *Account__r.Name is hardcoded*
+* retrieveResults - `Returns List<ID>` of hero apex test results from the object hero apex test result object.
 
 - [x] Tests Written? 
 Code Coverage: 100%

@@ -70,6 +70,8 @@ Junction Object between Skill__c and Project__c -- How Oracles add relevant skil
      Component that displays a list of Hero records
 ## NewProjectCreation
      Component that allows Trainers to create new projects
+## ProjectHome
+     Component that display/list all projects - (Project__c object) 
 ## QCInterview
      Component that displays a list of QC Interview records
 ## TrainerHubAndCohortsPage
@@ -134,6 +136,10 @@ Controller for Hero Assessment List component to be able to display data from or
 Controller for Hero List component to be able to display data from org on the component
 ### Methods
 * HeroList(String cohort) : Returns a List of Accounts where the Account is a Hero type and is in the Cohort that the Id (String argument) provided indicates
+## ProjectHomeController
+Controller for the ProjectHome to retrieve Project (Project__c Object) to be displayed/listed on the projectHome component
+### Methods
+* retrieveProjects(): returns a list of projects (Project__c Object) to be displayed on the projectHome component
 ## QCInterviewController
 Controller for QC Interview Component to be able to display data from org on the component
 ### Methods

@@ -71,7 +71,7 @@ Junction Object between Skill__c and Project__c -- How Oracles add relevant skil
 ## NewProjectCreation
      Component that allows Trainers to create new projects
 ## ProjectHome
-     Component that display/list all projects - (Project__c object) 
+     Component that allows Trainers to view all project records - (Project__c object) 
 ## QCInterview
      Component that displays a list of QC Interview records
 ## TrainerHubAndCohortsPage

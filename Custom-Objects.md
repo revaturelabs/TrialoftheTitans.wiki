@@ -218,6 +218,35 @@ Required In: Exam, Hero Hub
 | Notes | Notes__c | HTML | TrainerHub  |
 | Overall Score | Overall_Score__c | Percent | TrainerHub  |
 
+## Hero Apex Test Result
+### API Name: Hero_Apex_Test_Result__c
+
+### Required Fields
+|Label|API Name|Data Type|In Package|
+|-|-|-|-|
+|Coding Assessment|Coding_Assessment__c|Master-Detail(Coding Assessment)|ExamHub|
+
+### Optional Fields
+
+| Label | API Name | Data Type | In Package |
+|-|-|-|-|
+| Method Name | Method_Name__c | Text(100) | ExamHub |
+| Passed | Passed__c | Checkbox | ExamHub |
+
+## Coding Assessment
+### API Name: Coding_Assessment__c
+
+### Required Fields
+|Label|API Name|Data Type|In Package|
+|Titan|Titan__c|Lookup(Titan)|ExamHub|
+
+### Optional Fields
+
+| Label | API Name | Data Type | In Package |
+|-|-|-|-|
+| Percent Passed | Percent_Passed__c | Formula(Percent) | ExamHub |
+| Passed | Passed__c | Roll-Up Summary(COUNT Hero Apex Test Result) | ExamHub |
+| Failed | Failed__c | Roll-Up Summary(COUNT Hero Apex Test Result) | ExamHub |
 
 ## QC Flag
 ### API Name: QC_Flag__c

@@ -12,44 +12,43 @@ Step 2:
  - Upload the file saved in the last setup page as a static resource
    - Name: TitanCalloutResource
 
-   - Create new remote site
-      
+  - Create new remote site
     - Name: (Example SalesforceUrlTOTT)
     - Url = url in saved file 
     - save and new
   
-   - Create second remote site
+  - Create second remote site
     - Name (Example urlTOTT)
     - url = last url copied in last setup step
     - save
 
-   - Create changes to package as desired to add more test and etc here (Not needed for ensuring that this works)
+  - Create changes to package as desired to add more test and etc here (Not needed for ensuring that this works)
 
-   - In `Packaging` `Package Manager`
+  - In `Packaging` `Package Manager`
     - Click New
     - Example Name `TOTTCodingAssesment`
   
-    - Add `App`
+   - Add `App`
      - `Code assessment`
      - Click add to Package
 
-    - Add `Apex Class`
-      - `HeroLoginApexControllerTest`
-      - `HTTPMockFactory`
-      - `TestUtil_Test`
-      - `TitanCallouts_Tests`
-    - (Add any other things to test with here  (Not needed for ensuring that this works))
-    - Click add to Package
+   - Add `Apex Class`
+     - `HeroLoginApexControllerTest`
+     - `HTTPMockFactory`
+     - `TestUtil_Test`
+     - `TitanCallouts_Tests`
+     - (Add any other things to test with here  (Not needed for ensuring that this works))
+     - Click add to Package
  	
-    - Add remote sites
-      - `SalesforceUrlTOTT`
-      - `UrlTOTT`
-    - Click add to Package
+   - Add remote sites
+     - `SalesforceUrlTOTT`
+     - `UrlTOTT`
+     - Click add to Package
 
-    - Click `Upload` to upload the package
+   - Click `Upload` to upload the package
       - Version name (example demo2)
       - Password (example abc1234)
       - Click `Upload`
       - Copy Installation URL example (https://login.salesforce.com/packaging/installPackage.apexp?p0=04t5e000000e4XF)
-       - (Note if preferred just copy package id from the part after the p0= )
+      - (Note if preferred just copy package id from the part after the p0= )
      

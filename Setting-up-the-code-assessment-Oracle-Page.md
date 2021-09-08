@@ -4,36 +4,23 @@ Step 1:
 
 Step 2:
  - Note must be done after directions in [Setting up Setting up the code assessment Trial of the Titans](https://github.com/revaturelabs/TrialoftheTitans/wiki/Setting-up-the-code-assessment-Trial-Of-The-Titans-Page)
- - For trainers
- - In org that the trainer holds (Cannot be a scratch org)
-   - Install code Assesment package  (Example package id  04t5e0000003FxU)
-   - For admins only
- - In developer console
-   - In Titan Callouts
-     - Line 11 ClientId = Consumer key (Example 3MVG98RqVesxRgQ4xmwdKHqEpPwavMpbMNBmDTS5Lqx...)
-     - Line 12 url = site url example (https://sandbox-ability-agility-36642-dev-ed-17a635bfc7f.cs18.force.com)
-   - line 31 change second argument in Auth.JWS to Certificate name in Trial of Titans organization (example Auth.JWS jws = new Auth.JWS(jwt, 'tottcert');)
-    - Temp (Not sure package has been updated with change
-      - if line 32 does not look examcly like: String tokenEndpoint = url + '/services/oauth2/token';
-      - change it
-
-      - Line 50 Set endpoint = url from notepad + '/services/apexrest/code-assessment/results' (should end in salesforce.com) (Example https://ability-agility-36642-dev-ed.cs18.my.salesforce.com/services/apexrest/code-assessment/results);
-    
-    - else (if temp isn't there do this instead
-    
-    - Line 13 change SalesforceUrl = url form notepad (should end with salesforce.com)
-
-    - Line ?? Change cron expression to date that you want it to be graded
+ - In a new fresh org for trainers
+  - Install required unmanaged packages
+  - Install code Assesment package  (Example package id  04t5e0000003FxU)
+  - For admins only
+   
+ - Upload the file saved in the last setup page as a static resource
+   - Name: TitanCalloutResource
 
    - Create new remote site
       
     - Name: (Example SalesforceUrlTOTT)
-    - Url = site url example (https://sandbox-ability-agility-36642-dev-ed-17a635bfc7f.cs18.force.com) (Got from site url) 
+    - Url = url in saved file 
     - save and new
   
    - Create second remote site
     - Name (Example urlTOTT)
-    - url is https://ability-agility-36642-dev-ed.lightning.force.com/
+    - url = last url copied in last setup step
     - save
 
    - Create changes to package as desired to add more test and etc here (Not needed for ensuring that this works)

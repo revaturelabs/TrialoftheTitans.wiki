@@ -27,9 +27,15 @@ Step 3: (Enabling community users to log into the site)
     - Select to search for `All`
     - Add hero
     - Click save
-    - Check email associated with hero contact for log in details
 
-Step 4: Setting up a titan ( to view in hero hub)
+Step 4: Stay on Administration tab, and go to Settings on the left hand-side (top option)
+
+- In middle of screen, click on Activate for the status field. This will send the welcome email to the email specified on any of the org users that have the System Administrator and Hero profiles.
+
+  - Check email associated with hero contact for log in details
+
+
+Step 5: Setting up a titan ( to view in hero hub)
   - Create a Curriculum
   - Create a Titan assigned to the curriculum
   - Create a series of exams and assign to the titan
@@ -39,7 +45,7 @@ Step 4: Setting up a titan ( to view in hero hub)
     - Create Exam results assigned to the user
     - Create Hero answers
 
-Step 5: Setting up teams that must be used for displaying correctly
+Step 6: Setting up teams that must be used for displaying correctly
   - Add the fields `team primary color`, `team secondary color`, and `in lead` to the page layout
   - Create the 4 team `Vanquish`, `Amplifire`, `Alchemy`, and `Synergy`
   - Note for colors used in styles and should be added as colors when creating the teams

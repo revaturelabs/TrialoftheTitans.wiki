@@ -11,3 +11,4 @@ Step 2:
   - Add Team to `Gladius Maximus`
   - Add Curriculum to `Gladius Maximus`
   - Add exam results to `Gladius Maximus` (could be more things required to be added, but that is last one I added that made it work)
+  - The default external access needs to be set to Public Read-Only for Account and Contact

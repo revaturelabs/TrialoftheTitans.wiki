@@ -19,9 +19,8 @@ Step 2:
   - Edit API client cert
   - Edit cert just imported
     - Label: (Example tottcert)
-  - Edit cert just imported
 
-  - Do stuff as directed by Oracle
-  - Enter your username to log into hero hub
+  
+  - Enter your experience site username to log into hero hub
   - Enter Job name so that you can remember it when viewing from scheduled jobs
   - Click submit

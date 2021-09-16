@@ -6,7 +6,7 @@ Step 2:
 
  - Assign admin permissions to and edit page layouts to have all items for
   - Mock interview selves
-  - Feedback ditto
+  - Feedback
   - MI Question pools
 
 

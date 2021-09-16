@@ -4,7 +4,7 @@ Step 1:
 
 Step 2:
 
-- Add `active` to the cohort page layout
+- Add `currently active` to the cohort page layout
 - Create a Cohort
 - Assign Hero users to that Cohort (see step 1 to 3 of initial set up steps)
 - Add Assessments first. (called general assessments in trainer hub)

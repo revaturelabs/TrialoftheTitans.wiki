@@ -60,20 +60,10 @@ Step 2 (in dev hub org)
 
 - Copy site url from `Digital Experences` `All Sites` (This is the site url)
 
-- To view results  (Results will only show up once everything else is done)
-  - Add tabs for coding assesment and Hero Apex Test Results
-  - Add fields to layouts and field level permissions for trainer and System adminstrator
+
 
 
 Notes:
- - Some test classes don't run right and don't send every time unknown why
+ - make sure to keep the consumer key and site url separated and marked, as to not confuse the two. They will both be used in future setup
 
- - Secondary method for installing package on Trial of the Titans
-
- -  sfdx force:org:list
- -  sfdx force:user:password:generate --targetusername <username>
- -  use the password above to log into the link
- -  https://login.salesforce.com/packaging/installPackage.apexp?p0=04t5e0000003FxU
-
-
- - password: nope1902  (Not sure that is needed)
+ 

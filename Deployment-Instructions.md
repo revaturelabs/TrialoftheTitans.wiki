@@ -38,5 +38,7 @@ Step 3:  Back in VS Code, run the following commands in this order:
 - `sfdx force:source:deploy -p .\CorePackage\main\default\profiles\`
 
 If you receive the error:
+
 ![](2021-09-23-11-08-08.png)
+
 Change all occurrences of \ to /

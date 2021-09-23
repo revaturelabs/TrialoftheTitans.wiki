@@ -36,3 +36,5 @@ Step 3:  Back in VS Code, run the following commands in this order:
 - `sfdx force:package:install --package "HeroHubPackage@1.0.0-1"`
 
 - `sfdx force:source:deploy -p .\CorePackage\main\default\profiles\`
+
+![](2021-09-23-11-08-08.png)

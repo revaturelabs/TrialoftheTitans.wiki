@@ -1,5 +1,7 @@
 **Note:** if the name doesn't have lwc in front of it, it's possible the documentation was not updated
 
+[Back to Exam Hub](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Documentation)
+
 Quick Access
 * [EssayAnswerTypeQuestion](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#essayanswertypequestion)
 * [Exam Creation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#exam-creation)

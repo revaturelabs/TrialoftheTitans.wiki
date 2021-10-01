@@ -10,7 +10,6 @@ adding objects/fields to the Custom Objects wiki doc
 
 ### QC Hub Overview
 
-* 
 * QCHubHome - Main component for the QCHub home page - contains CohortButtons and CohortStatistics, and manages and distributes data accordingly
 * CohortButtons - Provides a list of buttons for each Cohort which, when pressed, will set the active cohort. Should ultimately be used to display d3 charts for each active cohort (will need to add QC_Interview__c to the list of data that is queried by QCHubHomeAuraController through the server call in QCHubHome's LoadCohortData helper function, this can be done directly via parent-to-child query on the cohort object)
 * CohortStatistics - Component that contains the button for launching an interview with the selected Cohort, and should ultimately be used to house separate d3 charts when a specific cohort is selected (see note on CohortButtons above)
@@ -42,8 +41,6 @@ Events
 ** CreateFlag
 
 ### Inactive Components
-
-* 
 
 * QCInterviewQCNavButtons - Deprecated. Navigation buttons for QCInterviewQA. Reason for deprecation: nav buttons were moved to QCInterviewQA component
 * QCInterviewScoreComp - Deprecated. Allows inputting a score for QCInterviewQA. Reason for deprecation: moved score markup and code to QCInterviewQA (simple event-based communication requires firing an event each time '+' or '-' is pressed. Another option could be Lightning Aura's data binding feature.)
@@ -90,7 +87,6 @@ guys, please move these into appropriate headers ^^^ after adding description
 * QCSquadWrapper - Deprecated. Contains squad (Squad__c), and heroes (List<Account>) - originally intended to store a list of heroes with the squad that they are in (Account is not currently mapped to Squad__c). Could be revived, if desired.
 * QCInterviewWrapper - Deprecated. Contains qcInt (QC_Interview__c) and interviewQA (List<QC_Question_Answer__c>). Originally intended to serve as part of a massive CohortWrapper class that could store all possible data about a cohort, a list of which would be retrieved on init in QCHubHome to display QC statistics and analytics across all cohorts - removed in favor of using roll-up summary fields on Cohort__c, changing QC_Interview__c's lookup relationship to Cohort__c to a master-detail, and retrieving individual cohort data when a cohort is selected.
 * QCHeroWrapper - Deprecated.
-* 
 
 ### Apex Test Classes
 * Test_QCHubHomeAuraController

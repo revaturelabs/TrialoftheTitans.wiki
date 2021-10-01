@@ -5,7 +5,7 @@
 [Back to Exam Hub](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Documentation)
 
 Quick Access
-* [EssayAnswerTypeQuestion](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#essayanswertypequestion)
+* [EssayTypeQuestion](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#essayanswertypequestion)
 * [Exam Creation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#exam-creation)
 * [Exam Interview](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#exam-interview)
 * [lwcExamResultsPoolPage](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#lwcexamresultspoolpage)
@@ -328,8 +328,8 @@ Attributes:
 * ShortQuestion(String) - Holds the question text related to the question that is sent to component
 * ShortAnswer(String) - Holds the correct answer for the question
 
-### EssayAnswerTypeQuestion
-Description: Component for Essay Answer Type of Question on Exams
+### EssayTypeQuestion
+Description: Component for Essay Type of Question on Exams
 
 Attributes:
 

@@ -1,5 +1,7 @@
 **Note:** these were all _hopefully_ converted to Lightning Web Components and so are _probably_ depricated
 
+[Back to Exam Hub](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Documentation)
+
 Quick Access
 * [EssayAnswerTypeQuestion](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#essayanswertypequestion)
 * [Exam Creation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#exam-creation)

@@ -1,4 +1,18 @@
 # Apex Classes
+
+[Back to Exam Hub](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Documentation)
+
+Quick Access
+* [AuraGIFTImportController](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Apex-Classes#auragiftimportcontroller)
+* [AuraGIFTImportControllerDuplicate?](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Apex-Classes#auragiftimportcontroller-duplicate)
+* [ExamCreationAuraController](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Apex-Classes#examcreationauracontroller)
+* [ExamInterviewApexController](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Apex-Classes#examinterviewapexcontroller)
+* [ExamResultsPoolPageAuraController](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Apex-Classes#examresultspoolpageauracontroller)
+* [ExportQuestionController](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Apex-Classes#exportquestioncontroller)
+* [ExportQuestionPoolController](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Apex-Classes#exportquestionpoolcontroller)
+* [MultiSelectFlowValues](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Apex-Classes#multiselectflowvalues)
+* [RemoveMultiselectBars](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Apex-Classes#removemultiselectbars)
+
 ### AuraGIFTImportController
 Description: This class is used in the GiftImport component. Imports GIFT-formatted file, sorts questions, creates Exam_Question__c
 
@@ -15,7 +29,7 @@ None
 
 Code Coverage: 100%
 
-### AuraGIFTImportController
+### AuraGIFTImportController duplicate?
 Description: This class is used in the GiftImport component. Used to hold data imported from the GiftImport Aura component.
 
 Variables:
@@ -118,7 +132,7 @@ Invocable Method:
 
 Code Coverage 100%
 
-### ### RemoveMultiselectBars
+### RemoveMultiselectBars
 Description: This class has one invocable method to use in the question creation flow, for removing excess bars added as a part of the multi-select process.
 
 Invocable Method:

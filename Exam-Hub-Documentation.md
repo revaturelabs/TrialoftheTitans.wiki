@@ -9,9 +9,9 @@ The delimiter for Options__c, Correct_Answer_s__c, and Answer_Explanation__c is 
 
 In this case, 'No' is the answer explanation for Green, 'Correct' is the answer explanation for Blue, etc.
 
-# Lightning Aura Components
 
-https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Documentation#lightning-aura-components
+## [Lightning Aura Components](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Documentation#lightning-aura-components)
+
 
 # Apex Classes
 ### AuraGIFTImportController

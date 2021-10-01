@@ -1,20 +1,18 @@
-# Special Considerations
-## Exam_Question__c
-### Tip: Use the parser or the question creation flow
+# Special Considerations: adding questions to test with
+### Use the parser or the question creation flow to create questions
 The delimiter for Options__c, Correct_Answer_s__c, and Answer_Explanation__c is '||'. This allows a trainer to add as many/as few options as they wish without the need for 30+ different fields (Option_1__c, Option_2__c, etc.). This is done automatically by the Question Creation Flow and the GIFT Import parser and the Question Export controllers. The explanations go in order of the options, i.e.:
 * Question_Text__c: The sky is...
 * Options__c: Green||Blue||Purple||Yellow
 * Correct_Answer_s__c: Blue
 * Answer_Explanation__c: No||Correct!||If only...||Definitely not
-
-In this case, 'No' is the answer explanation for Green, 'Correct' is the answer explanation for Blue, etc.
+    * In this case, 'No' is the answer explanation for Green, 'Correct' is the answer explanation for Blue, etc.
 
 
 ## [Lightning Aura Components](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Documentation#lightning-aura-components)
 ## [Apex Classes](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Apex-Classes)
 
 
-# Exam Hub Visualforce Pages Documentation
+## Exam Hub Visualforce Pages Documentation
 ### ExportQuestions.vfp
 *Displays a message when the question has been exported and calls the createFile() action to create the 
 
@@ -24,7 +22,7 @@ Controllers and Extensions:
 
 
 
-# Flows
+## Flows
 ### Question Creation Wizard
 Description: This is a screen flow designed to walk the user through the process of creating a question so that it can be proerly parsed for export, and meets the standardized format for the fields according to the question type
 Elements:
@@ -46,7 +44,7 @@ Format:
 * For numerical, a screen that allows the user to input the correct answer. 
 * Every option leads to the screen
 
-# Processes
+## Processes
 ### AssignExams
 Description: This process is launched when an Exam_Result__c record is created or updated and automatically assigns exams to heroes.
 
@@ -58,7 +56,7 @@ Immediate Actions:
 * New Exam Assignment - Create a new Exam_Result__c record with the Account__c field equal to that of the record that triggered the process and the Exam__c field equal to the Next_Exam__c field of the Exam__c record related to the Exam_Result__c record that triggered the process, and the Status__c field equal to "Assigned".
 * Reassign Exam - Create a new Exam_Result__c record with the Account__c, Exam__c, Passing_Grade_Override__c, and Time_Limit_Override__c fields equal to that of the Exam_Result__c record that triggered the process, the Graded__c field set to false, and the Status__c field set to assigned.
 
-# Apex Triggers
+## Apex Triggers
 ### ExamResultTrigger
 Description: Trigger for the Exam_Result__c object. Fires on before insert and before update.
 

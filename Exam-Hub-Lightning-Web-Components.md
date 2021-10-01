@@ -334,18 +334,15 @@ Attributes:
 * EssayQuestion(String) - Holds the question text related to the question that is sent to component
 * EssayAnswer(String) - Holds the correct answer for the question
 
-### ExamResultsPoolPage
-Description: This component calculates the percentage of questions answered correctly for each question pool from the exam results and displays it.
+### lwcExamResultsPoolPage
+Description: This component calculates the percentage of questions answered correctly for each question pool (not question) from the exam results and displays it.
 
-Attributes:
+Parameters:
+* recordId - If this page is within the Exam results tab, it should work fine, otherwise you should pass an ID to either recordID or examResultId (I don't actually know, examResultId is assigned the value of recordID which is gathered from the parent via @api)
 
-* ExamResultPoolQuestions(Map) - Stores Info to display Pool Name and Percentages
-* ExamResultId(String) - Holds Results Id from Exam Results page.
-
-Private Methods:
-
-* DoInit() - retrieves two string lists for future calculations.
-
-Helper Methods:
-
+Javascript Methods:
+* ConnectedCallback() - the initializer
+* correctAnswerPool() - a method wired to GetCorrectExamResultPoolQuestions from an Apex Class: ExamResultsPoolPageAuraController. It collects the correct questions and stores them
+* allAnswerPool() - a method wired to GetAllExamResultPoolQuestions from an Apex Class: ExamResultsPoolPageAuraController. It collects all the questions and stores them
 * CalculatePoolPercentage() - Converts the two list to objects then calculates pool percentage by comparing the objects and updating the value to a new object which is then mapped and stored in the map attribute.
+* ToggleExamPoolPercentage() - SUPPOSED TO: toggle vilibility of the pool percentages : NOT FUNCTIONING

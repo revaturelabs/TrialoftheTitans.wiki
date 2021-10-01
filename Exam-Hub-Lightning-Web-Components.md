@@ -346,3 +346,5 @@ Javascript Methods:
 * allAnswerPool() - a method wired to GetAllExamResultPoolQuestions from an Apex Class: ExamResultsPoolPageAuraController. It collects all the questions and stores them
 * CalculatePoolPercentage() - Converts the two list to objects then calculates pool percentage by comparing the objects and updating the value to a new object which is then mapped and stored in the map attribute.
 * ToggleExamPoolPercentage() - SUPPOSED TO: toggle vilibility of the pool percentages : NOT FUNCTIONING
+
+To view the component:

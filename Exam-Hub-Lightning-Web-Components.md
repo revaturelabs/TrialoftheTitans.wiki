@@ -1,6 +1,6 @@
 # Lightning Aura Components
 
-[GIFT Import](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components###gift_import)
+[GIFT Import](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#gift_import)
 
 ### Exam Creation
 

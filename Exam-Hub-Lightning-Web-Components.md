@@ -5,7 +5,7 @@
 [Back to Exam Hub](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Documentation)
 
 Quick Access
-* [EssayTypeQuestion](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#essayanswertypequestion)
+* [EssayTypeQuestion](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#essaytypequestion)
 * [Exam Creation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#exam-creation)
 * [Exam Interview](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#exam-interview)
 * [lwcExamResultsPoolPage](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#lwcexamresultspoolpage)

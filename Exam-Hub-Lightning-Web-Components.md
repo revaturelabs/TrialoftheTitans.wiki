@@ -351,5 +351,5 @@ To view the component you must add to your org:
 1. questions (more than one)
 2. question pools (more than one)
 3. exam
-     3b. question assignments (assign questions from each pool to the exam)
-4. hero answers (several both right and wrong from each pool)
+4. question assignments (assign questions from each pool to the exam)
+5. hero answers (several both right and wrong from each pool)

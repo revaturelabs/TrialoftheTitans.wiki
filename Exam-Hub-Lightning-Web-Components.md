@@ -1,4 +1,3 @@
-# Lightning Web Components
 **Note:** if the name doesn't have lwc in front of it, it's possible the documentation was not updated
 
 Quick Access

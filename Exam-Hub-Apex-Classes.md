@@ -4,7 +4,7 @@
 
 Quick Access
 * [AuraGIFTImportController](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Apex-Classes#auragiftimportcontroller)
-* [AuraGIFTImportControllerDuplicate?](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Apex-Classes#auragiftimportcontroller-duplicate)
+* [AuraGIFTImportController  (duplicate?)](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Apex-Classes#auragiftimportcontroller-duplicate)
 * [ExamCreationAuraController](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Apex-Classes#examcreationauracontroller)
 * [ExamInterviewApexController](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Apex-Classes#examinterviewapexcontroller)
 * [ExamResultsPoolPageAuraController](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Apex-Classes#examresultspoolpageauracontroller)

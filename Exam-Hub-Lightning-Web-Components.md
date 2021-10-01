@@ -347,4 +347,9 @@ Javascript Methods:
 * CalculatePoolPercentage() - Converts the two list to objects then calculates pool percentage by comparing the objects and updating the value to a new object which is then mapped and stored in the map attribute.
 * ToggleExamPoolPercentage() - SUPPOSED TO: toggle vilibility of the pool percentages : NOT FUNCTIONING
 
-To view the component:
+To view the component you must add to your org:
+1. questions (more than one)
+2. question pools (more than one)
+3. exam
+     3b. question assignments (assign questions from each pool to the exam)
+4. hero answers (several both right and wrong from each pool)

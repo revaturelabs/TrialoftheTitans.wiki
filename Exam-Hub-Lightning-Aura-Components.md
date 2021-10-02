@@ -137,15 +137,15 @@ Helper Methods:
 Description: Wrapper component for the `HeroResults` and `ExamResultsPoolPage` bundles. It will also retrieve titans and associated exams related to a user.
 
 Attributes:
-* examListPanel(Aura.Component[]) - attribute to be used with `createComponents`. Components will be appended to the corresponding markup in `HeroRecordsPage.cmp`.
-* titanTabPanel(Aura.Component[]) - attribute to be used with `createComponents`. Components will be appended to the corresponding markup in `HeroRecordsPage.cmp`.
-* resultList(List) - Attribute to hold exam results list.
-* examResultId(String) - Attribute to hold exam result Id of interest.
-* currentPage(String) - Attribute to hold name of current titan selected.
-* examClicked(Boolean(false)) - Attribute to hold boolean value that turns true when an exam result is clicked.
-* pbpClicked(Boolean(false)) - Attribute to hold boolean value that turns true when a `Pool-by-Pool` button is clicked.
-* caClicked (Boolean(false)) - Attribute to hold boolean value that turns true when 'Code Assessment Results" button is clicked.
-* titanIdList(List) - Attribute to hold list of Titan Ids related to user.
+* examListPanel - return value from the apex class that holds the exams taken.
+* titanTabPanel - return value from the apex class that holds the titans that meet a (currently hard-coded) criteria. 
+* resultList - return value from the apex class that holds the exam results for the exam taken.
+* examResultId - property to hold exam result Id of interest.
+* currentPage - property to hold name of current titan selected.
+* examClicked - property to hold boolean value that turns true when an exam result is clicked.
+* pbpClicked - property to hold boolean value that turns true when a `Pool-by-Pool` button is clicked.
+* caClicked - property to hold boolean value that turns true when 'Code Assessment Results" button is clicked.
+* titanIdList - property to hold list of Titan Ids related to user.
 
 Controller Methods:
 * onInit - calls `helper.init()`
@@ -156,16 +156,17 @@ Controller Methods:
 * onPbpClick - calls `helper.showPbp()`
 * onCAClick - calls `helper.start()`
 
-Helper Methods:
-* init 
-1. Invokes `getResultList` and `getTitanList` from the Apex controller, hold `resultList` in `resultList(List)`, and `titanId`s in `titanIdList(List)`.
-2. Dynamically `createComponents` for individual titans and exam results.
-* fireExamIdEvent - Does NOT fire event. Get `ExamId` from click, and sets the `examResultId`, and `examClicked = true`
-* filterExamList - Logic for filtering the titans using DOM elements.
-* markActiveTab - Logic for marking the active titan tab using DOM elements.
-* navBackToExams - Setting the Attributes to show/hide `heroResultsPage` components and `heroResults` component. 
-* navBackToSingleExam - Setting the Attributes to show/hide `exam results` components and `Pool-by-Pool` page.
-* showPbp - Setting the attribute to show/hide `Pool-by-Pool`.
+* titanList - wired to the apex controller to retrieve titanTabPanel.
+* resultList - wired to the apex controller to retrieve examListPanel.
+* onCAClick - imperatively calls apex controller to retrieve resultList.
+* onExamClick - sets values of examResultId and examClicked based on the exam that was selected.
+* onTitanClick - changes the styling of the selected titan when it is clicked.
+* onBackBtnCkucj - returns examClicked, pbpClicked and caClicked to false (default value).
+* onBackDetailBtnClick - returns pbpClicked and caClicked to false (default value).
+* onPbpClick - sets pbpClicked to true to display its content.
+
+# Jacob continue here
+
 3. Code Assessment UI
 * start - gets data from hero apex result class to be displayed in the card component
 

@@ -102,33 +102,29 @@ Helper Methods:
 
 ### QuestionTableCmp
 Description: The components will display table of question records and will allow users to add questions to the existing pools.
-* enableToast (Boolean) : Boolean variable to display toast or not, enableToast=True should work in Lightning Experience.
-* objectApi (String) (no use) : contain name of junction object between Exam_Question__c and Question_Pool__c.
-* mydata (object) : variable to receive the question list from QuestionTableApexCotroller.
-* pools (object) : variable to receive the pool list from QuestionTableApexCotroller.
-* mycolumns (List) : List to display question list table.
-* selectedPools (List) : List of pools that are selected for adding questions to pools.
-* selectedRows (List) : List of questions that are selected for adding questions to pools.
-* searchKeyword (String) : String to send a search target to QuestionTableApexCotroller.
-* pageNumber (Integer) : specify what page in the question table.
-* pageSize (Integer) : specify how many questions are displayed in the question table.
-* isLastPage (Boolean) : Boolean variable indicate wheter the question table is on the last page.
-* dataSize (Integer) (no use)
+* enableToast : Boolean variable to display toast or not, enableToast=True should work in Lightning Experience.
+* mydata : Variable to receive the question list from QuestionTableApexCotroller.
+* pools : Variable to receive the pool list from QuestionTableApexCotroller.
+* mycolumns : List to display question list table.
+* selectedPools : List of pools that are selected for adding questions to pools.
+* selectedRows : List of questions that are selected for adding questions to pools.
+* searchKeyword : String to send a search target to QuestionTableApexCotroller.
+* pageNumber : Specify what page in the question table.
+* pageSize : Specify how many questions are displayed in the question table.
+* isLastPage : Boolean variable indicate whether the question table is on the last page.
+* dataSize : Tracks the number of results on the page
 
-Private Methods:
-* Init() - Used to initialize the questions table and selection pool list.
-* updateSelectedRows() - update selectedRows variable when rows are selected.
-* searchQues() - sending search request to server base on searchKeyword.
-* onMultiSelectChange() - update selectedPools when pools are selected in selection pool list.
-* UpdateQuestionQuantity() - Update draftValuesMap everytime a user input a number of the question pool.
-* onSingleSelectChange () - sending request to server base on the pageSize.
-* handlePrev() - go to previous page on the question pools table.
-* handleNext() - go to next page on the question pools table.
-* addQuestion2Pool - sending request to server based on questions selected to pools selected.
-
-Helper Methods:
-* getData - Get all the data base on client  to display questions table and pool list.
-* addQues2Pool - sending request to server based on questions selected to pools selected.
+Controller Methods:
+* connctedCallback : Sets up initial search of the exams as well as settings maxNum and minNum based on those results
+* searchQues : Calls the apex controller imperatively to return the questions matching the search
+* pool : Wires the GetPool to the apex controller to retrieve the potential pools you can add
+* addQuestion2Pool : Calls the apex controller imperatively to insert the selected questions into the selected pools
+* updateSelectedRows : Updates the class property to reflect all the selected questions
+* onMultiSelectChange : Updates the class property to reflect all the selected pools
+* changePage : Performs validation logic on page changing to ensure proper use of page changing and will also change it
+* handleNext : Increases the page by 1 and updates the searched questions pool
+* handlePrev : Decreases the page by 1 and updates the searched questions pool
+* onSingleSelectChange : Changes the page size and updates the searched questions pool
 
 ### PoolTableCmp
 Description: Similar to QuestionTableCmp. But instead adding question to the pool, PoolTableCmp will allow user to remove question from the pool
@@ -166,15 +162,15 @@ Helper Methods:
 Description: Wrapper component for the `HeroResults` and `ExamResultsPoolPage` bundles. It will also retrieve titans and associated exams related to a user.
 
 Attributes:
-* examListPanel(Aura.Component[]) - attribute to be used with `createComponents`. Components will be appended to the corresponding markup in `HeroRecordsPage.cmp`.
-* titanTabPanel(Aura.Component[]) - attribute to be used with `createComponents`. Components will be appended to the corresponding markup in `HeroRecordsPage.cmp`.
-* resultList(List) - Attribute to hold exam results list.
-* examResultId(String) - Attribute to hold exam result Id of interest.
-* currentPage(String) - Attribute to hold name of current titan selected.
-* examClicked(Boolean(false)) - Attribute to hold boolean value that turns true when an exam result is clicked.
-* pbpClicked(Boolean(false)) - Attribute to hold boolean value that turns true when a `Pool-by-Pool` button is clicked.
-* caClicked (Boolean(false)) - Attribute to hold boolean value that turns true when 'Code Assessment Results" button is clicked.
-* titanIdList(List) - Attribute to hold list of Titan Ids related to user.
+* examListPanel - return value from the apex class that holds the exams taken.
+* titanTabPanel - return value from the apex class that holds the titans that meet a (currently hard-coded) criteria. 
+* resultList - return value from the apex class that holds the exam results for the exam taken.
+* examResultId - property to hold exam result Id of interest.
+* currentPage - property to hold name of current titan selected.
+* examClicked - property to hold boolean value that turns true when an exam result is clicked.
+* pbpClicked - property to hold boolean value that turns true when a `Pool-by-Pool` button is clicked.
+* caClicked - property to hold boolean value that turns true when 'Code Assessment Results" button is clicked.
+* titanIdList - property to hold list of Titan Ids related to user.
 
 Controller Methods:
 * onInit - calls `helper.init()`
@@ -185,18 +181,14 @@ Controller Methods:
 * onPbpClick - calls `helper.showPbp()`
 * onCAClick - calls `helper.start()`
 
-Helper Methods:
-* init 
-1. Invokes `getResultList` and `getTitanList` from the Apex controller, hold `resultList` in `resultList(List)`, and `titanId`s in `titanIdList(List)`.
-2. Dynamically `createComponents` for individual titans and exam results.
-* fireExamIdEvent - Does NOT fire event. Get `ExamId` from click, and sets the `examResultId`, and `examClicked = true`
-* filterExamList - Logic for filtering the titans using DOM elements.
-* markActiveTab - Logic for marking the active titan tab using DOM elements.
-* navBackToExams - Setting the Attributes to show/hide `heroResultsPage` components and `heroResults` component. 
-* navBackToSingleExam - Setting the Attributes to show/hide `exam results` components and `Pool-by-Pool` page.
-* showPbp - Setting the attribute to show/hide `Pool-by-Pool`.
-3. Code Assessment UI
-* start - gets data from hero apex result class to be displayed in the card component
+* titanList - wired to the apex controller to retrieve titanTabPanel.
+* resultList - wired to the apex controller to retrieve examListPanel.
+* onCAClick - imperatively calls apex controller to retrieve resultList.
+* onExamClick - sets values of examResultId and examClicked based on the exam that was selected.
+* onTitanClick - changes the styling of the selected titan when it is clicked.
+* onBackBtnCkucj - returns examClicked, pbpClicked and caClicked to false (default value).
+* onBackDetailBtnClick - returns pbpClicked and caClicked to false (default value).
+* onPbpClick - sets pbpClicked to true to display its content.
 
 ### ResultItem cmp
 * Lightning record view form to display the fields, this component was put in the hero results page component.
@@ -290,17 +282,15 @@ Helper Method:
 Description: Component for Multiple Choice with Multiple Answers Type of Question on Exams
 
 Attributes:
-* question(Exam_Question__c) - Holds the question object received from the Exam Interview component
-* questionPrompt(String) - Holds the question text related to the question that is sent to component
-* correctAnswer(String[]) - Holds the correct answer for the question
-* radioGroupOptions(String[]) - Holds the values for the choices for the question
-* answerChoices(String[]) - Holds the selected choices from the exam taker for the question
+* answerChoice - Holds the answer the user selected.
+* questionPrompt - Holds the question text related to the question that is sent to component, is exposed as @api
+* radioGroupOptions - Holds the values for the choices for the question, is axposed as @api
+* answerChoices - Holds the selected choices from the exam taker for the question
 
 Controller Method:
-* fetchMultiChoice : Loads the Multiple Choice Component when initialized
-
-Helper Method:
-* fetchMultiChoice : Loads the Multiple Choice Component with the answers and sets the relevant attributes for the questions.
+* connectedCallback : Splits the radioGroupOptions into separate strings for user selection
+* changeAnswer : Called when a user changes their answer to update the class property
+* answer : Called by a parent when they want to retrieve the user-selected answer
 
 ### TrueFalseQuestion
 

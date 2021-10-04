@@ -1,5 +1,7 @@
 **Note:** components not named 'lwc' may not have updated documentation
 
+[Back to QC Hub and Interview](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Documentation)
+
 Quick Access
 * [lwcQCInterviewCohortSelection](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Lightning-Web-Components#lwcQCInterviewCohortSelection)
 * [lwcQCInterviewStartView](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Lightning-Web-Components#lwcQCInterviewStartView)

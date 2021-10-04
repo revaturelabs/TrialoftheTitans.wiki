@@ -1,0 +1,248 @@
+**Note:** components not named 'lwc' may not have updated documentation
+
+Quick Access
+* [lwcQCInterviewCohortSelection](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Lightning-Web-Components#lwcQCInterviewCohortSelection)
+* [lwcQCInterviewStartView](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Lightning-Web-Components#lwcQCInterviewStartView)
+* [lwcQCInterviewQA](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Lightning-Web-Components#lwcQCInterviewQA)
+* [lwcQCInterviewHeroReviewFlagRow](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Lightning-Web-Components#lwcQCInterviewHeroReviewFlagRow)
+* [lwcQCInterview](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Lightning-Web-Components#lwcQCInterview)
+* [lwcQCInterviewHeroReview](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Lightning-Web-Components#lwcQCInterviewHeroReview)
+* [lwcCohortStatistics](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Lightning-Web-Components#lwcCohortStatistics)
+* [lwcQCCohortButtons](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Lightning-Web-Components#lwcQCCohortButtons)
+* [lwcQCInterviewScoreComp](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Lightning-Web-Components#lwcQCInterviewScoreComp)
+* [lwcQCHubHome](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Lightning-Web-Components#lwcQCHubHome)
+* [lwcQCQuestionEdit](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Lightning-Web-Components#lwcQCQuestionEdit)
+* [lwcQCQuestionExport](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Lightning-Web-Components#lwcQCQuestionExport)
+* [lwcQCInterviewEnd](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Lightning-Web-Components#lwcQCInterviewEnd)
+* [lwcQCQuestionsImport](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Lightning-Web-Components#lwcQCQuestionsImport)
+* [lwcQCQuestionCreate](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Lightning-Web-Components#lwcQCQuestionCreate)
+* [lwcQCQuestionManager](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Lightning-Web-Components#lwcQCQuestionManager)
+* [lwcQCInterviewHeader](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Lightning-Web-Components#lwcQCInterviewHeader)
+
+
+### lwcQCHubHome
+ 
+Description:
+
+Main component for the QCHub home page - contains CohortButtons and CohortStatistics, and manages and distributes data accordingly
+
+Functions:
+
+
+Notes:
+
+### CohortButtons 
+
+Description:
+
+Provides a list of buttons for each Cohort which, when pressed, will set the active cohort. Should ultimately be used to display d3 charts for each active cohort (will need to add QC_Interview__c to the list of data that is queried by QCHubHomeAuraController through the server call in QCHubHome's LoadCohortData helper function, this can be done directly via parent-to-child query on the cohort object)
+
+Functions:
+
+Notes:
+
+### CohortStatistics 
+
+Description:
+
+Component that contains the button for launching an interview with the selected Cohort, and should ultimately be used to house separate d3 charts when a specific cohort is selected (see note on CohortButtons above)
+
+Functions:
+
+Notes:
+
+### UpdateCohortEvent 
+
+Description:
+
+Launched from CohortButtons, to communicate the selected cohort to QCHubHome. QCHubHome's handler then initiates a server call that will set the designated cohort in its SelectedCohort attribute.
+
+Functions:
+
+Notes:
+
+### LaunchInterviewEvent 
+
+Description:
+
+Fired by QCHubHome to start an interview with a particular Cohort. This is what triggers page navigation using the page reference in QCHubHome's JS helper, which then stores the relevant QCCohortWrapper in sessionStorage.
+
+Functions:
+
+Notes:
+
+### QCInterview 
+
+Description:
+
+Main container component for the QCInterview mini-app: stores, manages, and distributes relevant Cohort, Hero, and Interview data that is received via events from its child components (QCInterviewStartView, QCInterviewQA, QCInterviewEnd). Manages logic for which component is to be displayed and interacted with by the user based on its Stage attribute - updated via UpdateStageEvent. 3 stages of the QC Interview process - Start, Interview, and End
+
+Functions:
+
+Notes:
+
+### QCInterviewStartView 
+
+Description: 
+
+Child component of QCInterview. Container component for all 'Start' stage-related components and functionality. Contains QCInterviewCohortSelection. 
+
+Functions:
+
+Notes:
+
+### QCInterviewCohortSelection 
+
+Description:
+
+Child component of QCInterviewStartView, contains markup and code for the table that displays a list of heroes with an 'Interview' button next to each one.
+
+Functions:
+
+Notes:
+
+### QCInterviewQA 
+
+Description: 
+    
+Child component of QCInterview. Component related to all 'Interview' (QA) stage-related components and functionality (currently no child components). Contains question text area, hero answer text area, and score box, as well as displaying the week and current hero. Responsible for question deck-related logic (JS controller and helper). 'Next' button iterates through questions, whereas 'Finish' button finishes the QA session and uses UpdateStageEvent to set the current stage to 'End'
+
+Functions:
+
+Notes:
+
+### QCInterviewEnd  
+
+Description: 
+    
+Child component of QCInterview. Container component for all 'End' stage-related components and functionality. Contains QCInterviewHeroReview.
+
+Functions:
+
+Notes:
+
+### QCInterviewHeroReview
+
+Description:
+
+Child component of QCInterviewEnd. Currently displays information about flags and hero answers, as well as having the button that submits the interview?
+
+Functions:
+
+Notes:
+
+### lwcQCQuestionEdit
+
+Description:
+
+Functions:
+
+Notes:
+
+### lwcQCQuestionExport
+
+Description:
+
+Functions:
+
+Notes:
+
+### lwcQCQuestionsImport
+
+Description:
+
+Functions:
+
+Notes:
+
+### lwcQCQuestionCreate
+
+Description:
+
+Functions:
+
+Notes:
+
+### lwcQCQuestionManager
+
+Description:
+
+Functions:
+
+Notes:
+
+
+
+
+***
+_events_
+
+### UpdateStageEvent 
+
+Description: 
+    
+    launched from a child component of QCInterview when a button that should go to the next step of the process is pressed. QCInterview then updates its 'Stage' attribute, which affects which heading is highlighted and which component is displayed.
+
+Notes:
+
+### SetWeekEvent 
+
+Description:
+
+    launched from QCInterviewCohortSelection, handled by QCInterview to set the week the current interview will be conducted for
+
+Notes:
+
+### InterviewHeroEvent 
+
+Description:
+
+    This is fired from QCInterviewCohortSelection, and is handled by its parent component - QCInterviewStartView - when a hero is selected, passing that information to QCInterviewStartView. QCInterviewStartView then uses StartInterviewEvent to send the selected hero and week to QCInterview (note: this process can be optimized and improved - see notes at the bottom of this page)
+
+Notes:
+
+### StartInterviewEvent 
+
+Description:
+
+    Launched from QCInterviewStartView when InterviewHeroEvent is launched from QCInterviewCohortSelection, sending the record of the selected hero to QCInterview
+
+Notes:
+
+### lwcQCInterviewHeroReviewFlagRow
+
+Description:
+
+    Flags created during QC Interview
+ QCInterviewHeroReviewAddRowEvent
+QCInterviewHeroReviewDeleteRowEvent
+QCInterviewHeroReviewFlagRow
+CreateFlag
+
+
+Notes:
+
+I have no clue whats going on with the previous documentation
+
+## Inactive Components
+
+### QCInterviewQCNavButtons
+ 
+Deprecated: Navigation buttons for QCInterviewQA. Reason for deprecation: nav buttons were moved to QCInterviewQA component
+
+### QCInterviewScoreComp 
+
+Deprecated: Allows inputting a score for QCInterviewQA. Reason for deprecation: moved score markup and code to QCInterviewQA (simple event-based communication requires firing an event each time '+' or '-' is pressed. Another option could be Lightning Aura's data binding feature.)
+
+### QCInterviewQCDisplayWeek 
+
+Deprecated: Displays week for which the interview is being conducted. Reason for deprecation: moved to QCInterviewQA (too small to be a separate component)
+
+### QCInterviewStart 
+
+Deprecated: Previous version of QCInterviewStartView. Reason for deprecation: creation of QCInterviewStartView
+
+### QCInterviewHeader 
+
+Deprecated: Contains markup for the header. Reason for deprecation: markup was moved into QCInterview.cmp (Note: This could actually be reinstated, to clean up and modularize the code. Make sure the markup matches the header markup in QCInterview.cmp, and pass in the stage as an attribute)
+

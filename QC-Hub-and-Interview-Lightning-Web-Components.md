@@ -167,13 +167,17 @@ Notes:
 
 ### lwcQCQuestionManager
 
-Description:
+Description: 
+Creates a tab-set on the top of the Question screen. Each tab can be clicked on to call a new component that contains a User Interface screen. 
 
-Functions:
+
+Functions: None
 
 Notes:
-
-
+Calls the components:
+lwcQCQuestionsImport
+lwcQCQuestionCreate
+lwcQCQuestionEdit
 
 
 ***

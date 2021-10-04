@@ -31,7 +31,7 @@ Functions:
 
 Notes:
 
-### CohortButtons 
+### lwcCohortButtons 
 
 Description:
 
@@ -41,7 +41,7 @@ Functions:
 
 Notes:
 
-### CohortStatistics 
+### lwcCohortStatistics 
 
 Description:
 
@@ -51,7 +51,7 @@ Functions:
 
 Notes:
 
-### UpdateCohortEvent 
+### lwcUpdateCohortEvent 
 
 Description:
 
@@ -61,7 +61,7 @@ Functions:
 
 Notes:
 
-### LaunchInterviewEvent 
+### lwcLaunchInterviewEvent 
 
 Description:
 
@@ -71,7 +71,7 @@ Functions:
 
 Notes:
 
-### QCInterview 
+### lwcQCInterview 
 
 Description:
 
@@ -81,7 +81,7 @@ Functions:
 
 Notes:
 
-### QCInterviewStartView 
+### lwcQCInterviewStartView 
 
 Description: 
 
@@ -91,7 +91,7 @@ Functions:
 
 Notes:
 
-### QCInterviewCohortSelection 
+### lwcQCInterviewCohortSelection 
 
 Description:
 
@@ -101,7 +101,7 @@ Functions:
 
 Notes:
 
-### QCInterviewQA 
+### lwcQCInterviewQA 
 
 Description: 
     
@@ -111,7 +111,7 @@ Functions:
 
 Notes:
 
-### QCInterviewEnd  
+### lwcQCInterviewEnd  
 
 Description: 
     
@@ -121,7 +121,7 @@ Functions:
 
 Notes:
 
-### QCInterviewHeroReview
+### lwcQCInterviewHeroReview
 
 Description:
 
@@ -193,7 +193,7 @@ Description:
 
 Notes:
 
-### InterviewHeroEvent 
+### lwcInterviewHeroEvent 
 
 Description:
 
@@ -201,7 +201,7 @@ Description:
 
 Notes:
 
-### StartInterviewEvent 
+### lwcStartInterviewEvent 
 
 Description:
 

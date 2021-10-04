@@ -52,28 +52,17 @@ Quick Access
 ### GIFT Import
 Description: Used to import files in GIFT format to create exam questions in the database. The questions are linked to a titan that is selected before importing the GIFT formatted text file. 
 
-Methods:
-* connectedCallback() - Uses the AuraGIFTImportController to get the values from Salesforce for the Titan and Technology picklists
-* titanOptions() - Uses values from connectedCallback in order to display a picklist for Titans
-* techOptions() - Uses values from connectedCallback to display the selected Titan's technology
-* handleChange() - When switching the selected titan, will also switch the technology to match
-
-Attributes:
-* initMessage (String) - A string containing the init message, updated when JS controller has finished receiving initial attribute values from Apex controller.
-
-Private Methods:
-* DoInit() - Used to initialize the component with initial Picklist values using the helper.
-* HandleUploadFile() - On file upload it uses file reader to get the text file content.
-* HandleNext() - Next button handler, sends user to upload page.
-* HandleSubmit() - Submit handler, submit file to be processed.
-* HandleCancel() - Cancel button handler, cancel file submission.
-* HandleChange() - Handle the change of selectedTechnology option.
-
-Helper Methods:
-* HandleInit() - Gets technology and titan values for the picklists.
-* SplitString() - Split each question in text file into its own object and puts it in a list. Send the list along with titan and technology to ApexController.
-* SubmitClick() - Submit button handler, submit the file, clear the text and send user back to first page of wizard. Then use helper to parse questions into objects that will be sent toward ApexController.
-* SubmitQuestionList() - Takes the list of questions and titan and passes it to the Apex controller for parsing.
+Functions:
+* connectedCallback() - Uses the AuraGIFTImportController to get the values from Salesforce for the Titan and Technology picklists.
+* titanOptions() - Uses values from connectedCallback in order to display a picklist for Titans.
+* techOptions() - Uses values from connectedCallback to display the selected Titan's technology.
+* handleChange(event) - When switching the selected titan, will also switch the technology to match.
+* handleNext(event) - When user clicks the next button, will switch to the upload page.
+* handleUploadFile(event) - When the user uploads a file, a file reader gets the content and sends it to the splitString function.
+* splitString(string) - Takes the string form of the uploaded file into individual questions, then sends the questions along with the selected Titan and Technology to the apex controller AuraGIFTImportController.
+* handleCancel(event) - When user clicks the cancel button on the upload screen, will send user back to the main screen and set variables back to initial values.
+* handleSubmit(event) - When user clicks submit, will first check to see if there is an uploaded file, displaying an error if no file is selected. If there is a file, will call the submitQuestionList function to save to the database, return the user to the main screen, and display how many questions were imported and how many were updated. 
+* submitQuestionList(questions, titan) - Calls the apex controller to save the questions in the Exam_Question__c object.
 
 ### Exam Creation
 Description: Create Exams and creating exam pools assignment to assign questions pools to exam.

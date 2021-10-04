@@ -10,15 +10,7 @@ Quick Access
 ## [Lightning Web Components](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Lightning-Web-Components)
 ## [Apex Classes](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Apex-Classes)
 
-
-* QCInterviewFinalized
-
-
-/// Dropdown component that picks 1 week out of the 12 weeks the programs last
-* SquadButtons
-* UpdateQCListEvent
-
-
+***
 
 ## Lightning Web Component - d3 Utilization (inactive)
 

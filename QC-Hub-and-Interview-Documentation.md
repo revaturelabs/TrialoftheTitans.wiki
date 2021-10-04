@@ -10,11 +10,7 @@ Quick Access
 ## [Lightning Web Components](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Lightning-Web-Components)
 ## [Apex Classes](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Apex-Classes)
 
-***
-
 ## Lightning Web Component - d3 Utilization (inactive)
-
-***
 
 * d3ChartTest
 * data.js

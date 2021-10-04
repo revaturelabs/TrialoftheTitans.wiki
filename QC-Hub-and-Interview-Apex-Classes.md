@@ -1,3 +1,5 @@
+[Back to QC Hub and Interview](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Documentation)
+
 Quick Access
 * [QCHubDataFactory](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Apex-Classes#QCHubDataFactory)
 * [QCHubHomeAuraController](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Apex-Classes#QCHubHomeAuraController)

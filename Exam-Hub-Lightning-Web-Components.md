@@ -59,7 +59,7 @@ Functions:
 * handleChange(event) - When switching the selected titan, will also switch the technology to match.
 * handleNext(event) - When user clicks the next button, will switch to the upload page.
 * handleUploadFile(event) - When the user uploads a file, a file reader gets the content and sends it to the splitString function.
-* splitString(string) - Takes the string form of the uploaded file into individual questions, then sends the questions along with the selected Titan and Technology to the apex controller AuraGIFTImportController.
+* splitString(string) - Takes the string form of the uploaded file and parses it into individual questions, then sends the questions along with the selected Titan and Technology to the apex controller AuraGIFTImportController.
 * handleCancel(event) - When user clicks the cancel button on the upload screen, will send user back to the main screen and set variables back to initial values.
 * handleSubmit(event) - When user clicks submit, will first check to see if there is an uploaded file, displaying an error if no file is selected. If there is a file, will call the submitQuestionList function to save to the database, return the user to the main screen, and display how many questions were imported and how many were updated. 
 * submitQuestionList(questions, titan) - Calls the apex controller to save the questions in the Exam_Question__c object.

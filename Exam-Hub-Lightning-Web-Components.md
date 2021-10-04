@@ -50,7 +50,13 @@ Quick Access
 
 
 ### GIFT Import
-Description: Used to import files in GIFT format to create exam questions in the database.
+Description: Used to import files in GIFT format to create exam questions in the database. The questions are linked to a titan that is selected before importing the GIFT formatted text file. 
+
+Methods:
+* connectedCallback() - Uses the AuraGIFTImportController to get the values from Salesforce for the Titan and Technology picklists
+* titanOptions() - Uses values from connectedCallback in order to display a picklist for Titans
+* techOptions() - Uses values from connectedCallback to display the selected Titan's technology
+* handleChange() - When switching the selected titan, will also switch the technology to match
 
 Attributes:
 * initMessage (String) - A string containing the init message, updated when JS controller has finished receiving initial attribute values from Apex controller.

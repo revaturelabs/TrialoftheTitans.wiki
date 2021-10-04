@@ -31,7 +31,7 @@ Functions:
 
 Notes:
 
-### lwcCohortButtons 
+### lwcQCCohortButtons 
 
 Description:
 

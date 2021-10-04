@@ -223,7 +223,7 @@ Controller Methods:
 * loadExamQuestions: On a init, makes a call to the loadExamHelper
 * nextClick: On next button click, navigates to the question after questionNumber
 * prevClick: On prev button click, navigates to the question before questionNumber
-* submitClick: on submit click, submit the exam._** Currently doesn’t send info to the org, extra functionality**_
+* submitClick: on submit click, submit the exam. Now sends info to the org and stores test results and hero answers 
 * setTItan: Not being used can be deleted in the next iteration
 
 Helper Methods:
@@ -231,7 +231,7 @@ Helper Methods:
 * loadExamHelper: Loads the exam questions after pulling the questions from the controller
 * navigateToNextQuestion : On next button click, goes to the question after the question the Hero is on
 * navigateToPrevQuestion : On prev button click, goes to the questions before the question the Hero is on
-* submitExam : On button click, refreshes page on click. _**Added functionality needed.**_ Explained in Future Iterations
+* submitExam : On button click, refreshes page on click. Now properly sends test data to be stored on salesforce
 
 ### MatchingQuestionType
 

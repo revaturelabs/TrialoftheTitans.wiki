@@ -1,3 +1,5 @@
+[Back to QC Hub and Interview](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Documentation)
+
 ## Lightning Aura Components _within QC Hub_
 
 * QCHubHome - Main component for the QCHub home page - contains CohortButtons and CohortStatistics, and manages and distributes data accordingly

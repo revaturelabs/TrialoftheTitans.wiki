@@ -1,7 +1,7 @@
 Quick Access
 * [QCHubDataFactory](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Apex-Classes#QCHubDataFactory)
 * [QC_Question_Answer__c](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Apex-Classes#QC_Question_Answer__c)
-* [QCHubHomeAuraController](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Apex-Classes#QCHubDataFactory#QCHubHomeAuraController)
+* [QCHubHomeAuraController](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Apex-Classes#QCHubHomeAuraController)
 * [QCCohortWrapper](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Apex-Classes#QCCohortWrapper)
 * [QCInterviewCohortSelectionAuraController](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Apex-Classes#QCInterviewCohortSelectionAuraController)
 * [QCInterviewHeroReviewAuraController](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Apex-Classes#QCInterviewHeroReviewAuraController)
@@ -12,10 +12,10 @@ Quick Access
 * [QCInterviewWrapper](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Apex-Classes#QCInterviewWrapper)
 
 Test Classes
-* [Test_QCHubHomeAuraController](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Apex-Classes#QCHubDataFactory#Test_QCHubHomeAuraController)
-* [Test_QCICohortSelectionAuraController](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Apex-Classes#QCHubDataFactory#Test_QCICohortSelectionAuraController)
-* [Test_QCInterviewHeroReviewAuraController](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Apex-Classes#QCHubDataFactory#Test_QCInterviewHeroReviewAuarController)
-* [Test_QCInterviewQAAuraController](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Apex-Classes#QCHubDataFactory#Test_QCInterviewAuraController)
+* [Test_QCHubHomeAuraController](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Apex-Classes#Test_QCHubHomeAuraController)
+* [Test_QCICohortSelectionAuraController](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Apex-Classes#Test_QCICohortSelectionAuraController)
+* [Test_QCInterviewHeroReviewAuraController](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Apex-Classes#Test_QCInterviewHeroReviewAuarController)
+* [Test_QCInterviewQAAuraController](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Apex-Classes#Test_QCInterviewAuraController)
 
 
 

@@ -1,6 +1,6 @@
 # Apex Classes
 
-[Back to Exam Hub](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Documentation)
+[Back to QC Hub and Interview](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Documentation)
 
 Quick Access
 * [AuraGIFTImportController](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Apex-Classes#auragiftimportcontroller)

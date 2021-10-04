@@ -64,6 +64,9 @@ Functions:
 * handleSubmit(event) - When user clicks submit, will first check to see if there is an uploaded file, displaying an error if no file is selected. If there is a file, will call the submitQuestionList function to save to the database, return the user to the main screen, and display how many questions were imported and how many were updated. 
 * submitQuestionList(questions, titan) - Calls the apex controller to save the questions in the Exam_Question__c object.
 
+Notes:
+* Need at least one Titan in the system for component to work
+
 ### Exam Creation
 Description: Create Exams and creating exam pools assignment to assign questions pools to exam.
 

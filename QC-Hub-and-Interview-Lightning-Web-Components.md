@@ -230,19 +230,19 @@ I have no clue whats going on with the previous documentation
  
 Deprecated: Navigation buttons for QCInterviewQA. Reason for deprecation: nav buttons were moved to QCInterviewQA component
 
-### QCInterviewScoreComp 
+### lwcQCInterviewScoreComp 
 
 Deprecated: Allows inputting a score for QCInterviewQA. Reason for deprecation: moved score markup and code to QCInterviewQA (simple event-based communication requires firing an event each time '+' or '-' is pressed. Another option could be Lightning Aura's data binding feature.)
 
-### QCInterviewQCDisplayWeek 
+### lwcQCInterviewQCDisplayWeek 
 
 Deprecated: Displays week for which the interview is being conducted. Reason for deprecation: moved to QCInterviewQA (too small to be a separate component)
 
-### QCInterviewStart 
+### lwcQCInterviewStart 
 
 Deprecated: Previous version of QCInterviewStartView. Reason for deprecation: creation of QCInterviewStartView
 
-### QCInterviewHeader 
+### lwcQCInterviewHeader 
 
 Deprecated: Contains markup for the header. Reason for deprecation: markup was moved into QCInterview.cmp (Note: This could actually be reinstated, to clean up and modularize the code. Make sure the markup matches the header markup in QCInterview.cmp, and pass in the stage as an attribute)
 

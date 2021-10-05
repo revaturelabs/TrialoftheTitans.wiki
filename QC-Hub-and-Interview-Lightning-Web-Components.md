@@ -143,9 +143,12 @@ Notes:
 
 ### lwcQCQuestionExport
 
-Description:
+Description: Button to be included in lwcQCQuestionEdit, gets a list of QC questions, converts them to a csv file, then finally downloads the csv. 
 
-Functions:
+Functions: 
+* connectedCallback() - Calls the Apex controller in order to get the list of QC questions from the QC_Question__c custom object.
+* downloadCSV(event) - Called when the Export as CSV button is clicked by a user, first sends the question list to the function convertToCSV, taking the returned csv file and downloading it.
+* converToCSV(questions) - Takes the list of questions passed to it, converts the list to be csv formatted, and passes it back to the downloadCSV function.
 
 Notes:
 

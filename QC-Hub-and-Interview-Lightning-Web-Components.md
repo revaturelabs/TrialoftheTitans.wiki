@@ -29,9 +29,16 @@ Description:
 Main component for the QCHub home page - contains CohortButtons and CohortStatistics, and manages and distributes data accordingly
 
 Functions:
+UpdateCohort(event): Retrieves the data of a cohort selected by a parameter of an event.
+LaunchInterview(): Navigates to the Interview menu
+D3CohortOverview(): Creates a cohort overview screen.
+D3(): Initializes D3.
 
-
-Notes:
+Notes: 
+Calls the components:
+* lwcCohortStatistics
+* lwcCohortButtons
+* lwcSquadButtons
 
 ### lwcQCCohortButtons 
 

@@ -171,6 +171,27 @@ Helper Methods:
 
 ### ResultItem cmp
 * Lightning record view form to display the fields, this component was put in the hero results page component.
+### HeroAnswerResult
+Description: Apex Controller for lwcHeroResults
+
+Methods:
+* getResultList - Returns `List<Hero_Answer__c>`. Retrieves a list of Hero_Answer__c's that has a matching Exam_Result__c ID value.
+
+
+- [x] Tests Written? 
+Code Coverage: 100%
+
+### lwcHeroResults
+Description: Displays the results of a Hero's exam.
+
+Attributes:
+* resultId - Contains the ID of an Exam *
+
+Notes: Uses @wire to call getResultList from the Apex Controller HeroAnswerResult.
+
+
+- [x] Tests Written? 
+Code Coverage: 100%
 
 ### HeroResultPageController
 Description: Apex Controller for HeroResultPage.
@@ -182,6 +203,8 @@ Methods:
 
 - [x] Tests Written? 
 Code Coverage: 100%
+
+
 
 ### Exam Interview
 Description: Allows the Hero to take the Exam. Holder component for each type of Question

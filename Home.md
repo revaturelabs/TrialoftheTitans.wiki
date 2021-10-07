@@ -42,7 +42,7 @@
 - [Aura Components Style Guide](https://hackmd.io/_8Xio2EFQTCH40d6IbsCCQ)
 - [HTML/CSS Style Guide](https://hackmd.io/aP0GiMi_Q8S-zWPrl8d7EQ)
 - [JavaScript Style Guide](https://hackmd.io/8NvumSgkRA29Azga37eEeQ)
-- [LWC Style Guide](https://hackmd.io/DnA9o-kmSxKj9jh6eNehzg?both)
+- [LWC Style Guide](https://hackmd.io/DnA9o-kmSxKj9jh6eNehzg)
 
 ***
 

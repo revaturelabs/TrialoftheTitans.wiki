@@ -43,3 +43,5 @@ If you receive the error:
 ![](2021-09-23-11-08-08.png)
 
 Change all occurrences of \ to /
+
+- `sfdx force:source:push --forceoverwrite`

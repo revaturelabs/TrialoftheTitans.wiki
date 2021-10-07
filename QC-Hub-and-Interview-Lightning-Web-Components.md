@@ -178,6 +178,7 @@ Notes:
 ### lwcQCQuestionManager
 
 Description: 
+
 Creates a tab-set on the top of the Question screen. Each tab can be clicked on to call a new component that contains a User Interface screen. 
 
 
@@ -197,7 +198,7 @@ _events_
 
 Description: 
     
-    launched from a child component of QCInterview when a button that should go to the next step of the process is pressed. QCInterview then updates its 'Stage' attribute, which affects which heading is highlighted and which component is displayed.
+launched from a child component of QCInterview when a button that should go to the next step of the process is pressed. QCInterview then updates its 'Stage' attribute, which affects which heading is highlighted and which component is displayed.
 
 Notes:
 
@@ -205,7 +206,7 @@ Notes:
 
 Description:
 
-    launched from QCInterviewCohortSelection, handled by QCInterview to set the week the current interview will be conducted for
+launched from QCInterviewCohortSelection, handled by QCInterview to set the week the current interview will be conducted for
 
 Notes:
 
@@ -213,7 +214,7 @@ Notes:
 
 Description:
 
-    This is fired from QCInterviewCohortSelection, and is handled by its parent component - QCInterviewStartView - when a hero is selected, passing that information to QCInterviewStartView. QCInterviewStartView then uses StartInterviewEvent to send the selected hero and week to QCInterview (note: this process can be optimized and improved - see notes at the bottom of this page)
+This is fired from QCInterviewCohortSelection, and is handled by its parent component - QCInterviewStartView - when a hero is selected, passing that information to QCInterviewStartView. QCInterviewStartView then uses StartInterviewEvent to send the selected hero and week to QCInterview (note: this process can be optimized and improved - see notes at the bottom of this page)
 
 Notes:
 
@@ -221,7 +222,7 @@ Notes:
 
 Description:
 
-    Launched from QCInterviewStartView when InterviewHeroEvent is launched from QCInterviewCohortSelection, sending the record of the selected hero to QCInterview
+Launched from QCInterviewStartView when InterviewHeroEvent is launched from QCInterviewCohortSelection, sending the record of the selected hero to QCInterview
 
 Notes:
 
@@ -229,8 +230,8 @@ Notes:
 
 Description:
 
-    Flags created during QC Interview
- QCInterviewHeroReviewAddRowEvent
+Flags created during QC Interview
+QCInterviewHeroReviewAddRowEvent
 QCInterviewHeroReviewDeleteRowEvent
 QCInterviewHeroReviewFlagRow
 CreateFlag

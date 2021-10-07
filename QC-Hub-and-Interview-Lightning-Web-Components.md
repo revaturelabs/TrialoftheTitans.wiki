@@ -26,15 +26,17 @@ Quick Access
  
 Description:
 
-Main component for the QCHub home page - contains CohortButtons and CohortStatistics, and manages and distributes data accordingly
+The main component for the QCHub home page - contains CohortButtons and CohortStatistics, and manages and distributes data accordingly
 
 Functions:
+
 UpdateCohort(event): Retrieves the data of a cohort selected by a parameter of an event.
 LaunchInterview(): Navigates to the Interview menu
 D3CohortOverview(): Creates a cohort overview screen.
 D3(): Initializes D3.
 
 Notes: 
+
 Calls the components:
 * lwcCohortStatistics
 * lwcCohortButtons
@@ -44,7 +46,7 @@ Calls the components:
 
 Description:
 
-Provides a list of buttons for each Cohort which, when pressed, will set the active cohort. Should ultimately be used to display d3 charts for each active cohort (will need to add QC_Interview__c to the list of data that is queried by QCHubHomeAuraController through the server call in QCHubHome's LoadCohortData helper function, this can be done directly via parent-to-child query on the cohort object)
+Provides a list of buttons for each Cohort that, when pressed, will set the active cohort. Should ultimately be used to display d3 charts for each active cohort (will need to add QC_Interview__c to the list of data that is queried by QCHubHomeAuraController through the server call in QCHubHome's LoadCohortData helper function, this can be done directly via a parent-to-child query on the cohort object)
 
 Functions:
 
@@ -114,7 +116,7 @@ Notes:
 
 Description: 
     
-Child component of QCInterview. Component related to all 'Interview' (QA) stage-related components and functionality (currently no child components). Contains question text area, hero answer text area, and score box, as well as displaying the week and current hero. Responsible for question deck-related logic (JS controller and helper). 'Next' button iterates through questions, whereas 'Finish' button finishes the QA session and uses UpdateStageEvent to set the current stage to 'End'
+Child component of QCInterview. Component related to all 'Interview' (QA) stage-related components and functionality (currently no child components). Contains question text area, hero answer text area, and score box, as well as displaying the week and current hero. Responsible for question deck-related logic (JS controller and helper). 'Next' button iterates through questions, whereas the 'Finish' button finishes the QA session and uses UpdateStageEvent to set the current stage to 'End'
 
 Functions:
 
@@ -134,7 +136,7 @@ Notes:
 
 Description:
 
-Child component of QCInterviewEnd. Currently displays information about flags and hero answers, as well as having the button that submits the interview?
+Child component of QCInterviewEnd. Currently, displays information about flags and hero answers, as well as having the button that submits the interview?
 
 Functions:
 

@@ -9,4 +9,4 @@ https://docs.google.com/document/d/1ks9CDPoBBsZWLka1QPmWKe7j0f0Dd8g27WcjoUGXrPU/
 Styling & Data Squad
 https://docs.google.com/document/d/1G9qIVBmSo3EqOGsgzhSV2Tdh1ZhyJV6PorJ8mZTyIrI/edit?usp=sharing
 
-[Jest & Documentation Squad]https://docs.google.com/document/d/1Lvq814O1eJOocxiDWwQ_cBrZrfZg0YjsRr5EheQBxQ8/edit?usp=sharing)
+[Jest & Documentation Squad](https://docs.google.com/document/d/1Lvq814O1eJOocxiDWwQ_cBrZrfZg0YjsRr5EheQBxQ8/edit?usp=sharing)

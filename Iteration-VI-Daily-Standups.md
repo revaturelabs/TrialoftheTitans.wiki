@@ -1,0 +1,1 @@
+Daily standups for Iteration VI Team

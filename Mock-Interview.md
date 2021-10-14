@@ -1,5 +1,5 @@
 #Dependency Chart
-![MockInterviewPackage Dependency Chart](https://ibb.co/kJ2pzcK)
+<a href="https://ibb.co/kJ2pzcK"><img src="https://i.ibb.co/nBMT4kr/Mock-Interview-Package-Component-Dependencies.png" alt="Mock-Interview-Package-Component-Dependencies" border="0"></a><br /><a target='_blank' href='https://dedupelist.com/'>check duplicate online</a><br />
 
 # Objects<br/>
 ## Object: Mock_Interview_Self__c<br/>

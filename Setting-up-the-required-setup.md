@@ -2,7 +2,7 @@ General site setup (done every time if you want access to all features)
 
   Step 1:
 
-  - Follow directions in [Deployment Instructions](https://github.com/revaturelabs/TrialoftheTitans/wiki/Deployment-Instructions)
+  - Follow directions in [Development Environment Instructions](https://github.com/revaturelabs/TrialoftheTitans/wiki/Development-Environment-Instructions)
 
   Step 2: (Giving yourself appropriate permissions)
 

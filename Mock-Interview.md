@@ -1,3 +1,6 @@
+#Dependency Chart
+![MockInterviewPackage Dependency Chart](https://ibb.co/kJ2pzcK)
+
 # Objects<br/>
 ## Object: Mock_Interview_Self__c<br/>
 Description: storing  data for each mock interview that user-created<br/>

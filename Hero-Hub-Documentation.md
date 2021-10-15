@@ -2,7 +2,7 @@
 #HeroHub Dependency Chart -- added by Iteration 6
 <a href="https://ibb.co/zRH0QHd"><img src="https://i.ibb.co/wWrxBrt/Hero-Hub-Dependencies.png" alt="Hero-Hub-Dependencies" border="0"></a>
 
-
+--- end of iteration 6 notes
 
 ## Style Variables
 Append -primary or -secondary to retrieve the appropriate color. 

@@ -1,3 +1,11 @@
+--Iteration 6 notes
+#Component dependency chart
+<a href="https://ibb.co/CbWT5bP"><img src="https://i.ibb.co/WksYWkV/Titan-Page-Package-Component-Dependency-Chart.png" alt="Titan-Page-Package-Component-Dependency-Chart" border="0"></a>
+
+--end iteration 6 notes
+
+
+
 Welcome to the Titans Team Documentation wiki, here we describe the individual bits and pieces of our whole Titans Page. The main goal of our page is to allow the logged-in Hero-User access to their respective Titans. The functionality simply allows the Hero to select any of the titans related to their Technology stack so they can view their exams and skills related to the selected titan. 
 
 # Objects Necessary 

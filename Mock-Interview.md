@@ -1,6 +1,6 @@
 #Dependency Chart
 
-- TrainerResultAccordian component is not being used anywhere in the project. Perhaps a previous batch cut it out because hero/trainer switching isn't implemented yet? for now I think we are focusing on hero experience and shelving as well - iteration 6
+- TrainerResultAccordian component is not being used anywhere in the project. Perhaps a previous batch cut it out because hero/trainer switching isn't implemented yet? for now I think we are focusing on hero experience and shelving this as well - iteration 6
 
 <a href="https://ibb.co/kJ2pzcK"><img src="https://i.ibb.co/nBMT4kr/Mock-Interview-Package-Component-Dependencies.png" alt="Mock-Interview-Package-Component-Dependencies" border="0"></a><br /><a target='_blank' href='https://dedupelist.com/'>check duplicate online</a><br />
 

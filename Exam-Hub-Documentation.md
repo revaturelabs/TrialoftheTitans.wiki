@@ -1,7 +1,7 @@
 #Exam Package Component Dependency Chart - added by Iteration 6
 ##
 <a href="https://ibb.co/cxBV2V0"><img src="https://i.ibb.co/3k3QSQ2/Exam-Package-Component-Dependencies.png" alt="Exam-Package-Component-Dependencies" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'>upload images</a><br />
-# End of iteration 6 notes
+--- End of iteration 6 notes
 
 **Note:** you may need to add questions to see any functionality. here is a quick tutorial on adding questions through the "import questions"
 

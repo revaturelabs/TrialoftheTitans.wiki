@@ -1,3 +1,8 @@
+#Exam Package Component Dependency Chart - added by Iteration 6
+##
+<a href="https://ibb.co/cxBV2V0"><img src="https://i.ibb.co/3k3QSQ2/Exam-Package-Component-Dependencies.png" alt="Exam-Package-Component-Dependencies" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'>upload images</a><br />
+
+
 **Note:** you may need to add questions to see any functionality. here is a quick tutorial on adding questions through the "import questions"
 
 The delimiter for Options__c, Correct_Answer_s__c, and Answer_Explanation__c is '||'. This allows a trainer to add as many/as few options as they wish without the need for 30+ different fields (Option_1__c, Option_2__c, etc.). This is done automatically by the Question Creation Flow and the GIFT Import parser and the Question Export controllers. The explanations go in order of the options, i.e.:

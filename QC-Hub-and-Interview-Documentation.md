@@ -2,7 +2,7 @@
 Again, not sure why most aren't used. We found it like this
 
 <a href="https://ibb.co/r2KGs3N"><img src="https://i.ibb.co/gZbMVdh/QCHub-Component-Dependencies.png" alt="QCHub-Component-Dependencies" border="0"></a>
-## End of notes by iteration 6
+--- End of notes by iteration 6
 
 **Note:**
 SOMEONE ADD NOTES on creating data to test with Where is UpdateCohortEvent? Where is QCInterview Start? Where is QCInterviewQCDisplayWeek?

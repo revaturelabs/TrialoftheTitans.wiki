@@ -4,6 +4,8 @@
 
 <a href="https://ibb.co/GkYr3c5"><img src="https://i.ibb.co/ctfsXDr/Mock-Interview-Package-Component-Dependencies.png" alt="Mock-Interview-Package-Component-Dependencies" border="0"></a><br/>
 
+-- end of iteration 6 notes
+
 # Objects<br/>
 ## Object: Mock_Interview_Self__c<br/>
 Description: storing  data for each mock interview that user-created<br/>

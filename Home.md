@@ -23,6 +23,7 @@
 
 ### Package Documentation
 
+* [Core Package Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Core-Package-Documentation)
 * [Exam Hub Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Documentation)
 * [Hero Hub Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Hero-Hub-Documentation)
 * [QC Hub + Interview Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Documentation)

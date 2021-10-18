@@ -27,6 +27,7 @@ Step 3:  Back in VS Code, run the following command:
 - `sfdx force:source:push -f`
 
 
+--- note this is from iteration <5. You shouldn't run into this. ---Iteration 6
 If you receive the error:
 
 ![](2021-09-23-11-08-08.png)

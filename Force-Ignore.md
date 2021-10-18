@@ -1,3 +1,8 @@
+--- notes from iteration 6
+highly recommend you disregard this and don't use it. The .forceignore that you will receive from our iteration *should* be sufficient and give all the data you need to push/pull. Edit as necessary for your use case. 
+
+---end of iteration 6 notes
+
 ```
 # .forceignore v2
 # List files or directories below to ignore them when running force:source:push, force:source:pull, and force:source:status

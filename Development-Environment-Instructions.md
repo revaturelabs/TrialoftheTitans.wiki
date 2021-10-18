@@ -29,6 +29,7 @@ Step 3:  Back in VS Code, run the following command:
 
 --- note the following is from iteration <5. You shouldn't run into this issue. 
 --- added by Iteration 6
+
 If you receive the error:
 
 ![](2021-09-23-11-08-08.png)

@@ -1,3 +1,4 @@
+[⇮Back to ExamHub⇮](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Documentation)
 
 ```
 KEY: 
@@ -5,8 +6,6 @@ KEY:
 ❌: Functionality Tested and NOT Working     
 ⚠️: Functionality Untested      
 ```
-
-[⇮Back to ExamHub⇮](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Documentation)
 
  <b>TrialoftheTitans\ExamPackage\main\default\lwc</b>        
  ├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcHeroResultPage</kbd></a>⚠️                       

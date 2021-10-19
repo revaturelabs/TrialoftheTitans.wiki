@@ -1,4 +1,4 @@
- **TRIAL OF THE TITANS**     
+ [**TRIAL OF THE TITANS** ](https://github.com/revaturelabs/TrialoftheTitans/wiki)     
 ├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Code-Assessment-Package-Documentation"><kbd>CodeAssessmentPackage</kbd></a>                            
 ├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Core-Package-Documentation"><kbd>CorePackage</kbd></a>                                 
 ├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Documentation"><kbd>ExamPackage</kbd></a>    

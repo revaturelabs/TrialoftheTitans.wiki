@@ -1,8 +1,14 @@
-#Exam Package Component Dependency Chart - added by Iteration 6
-### [LWC Component Hierarchy](https://github.com/revaturelabs/TrialoftheTitans/wiki/TrialoftheTitans%5CExamPackage%5Cmain%5Cdefault%5Clwc)
+
+***
+
+### <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" /> ITERATION 6 <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" /> 
+#### Exam Package Component Dependency Chart
 
 <a href="https://ibb.co/cxBV2V0"><img src="https://i.ibb.co/3k3QSQ2/Exam-Package-Component-Dependencies.png" alt="Exam-Package-Component-Dependencies" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'>upload images</a><br />
---- End of iteration 6 notes
+
+
+***
+
 
 **Note:** you may need to add questions to see any functionality. here is a quick tutorial on adding questions through the "import questions"
 
@@ -15,7 +21,7 @@ The delimiter for Options__c, Correct_Answer_s__c, and Answer_Explanation__c is 
 
 
 ## [Lightning Aura Components](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Aura-Components) _depricated?_
-## [Lightning Web Components](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components)
+## [Lightning Web Components](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components) <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" /> Updated Iteration 6 <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" />
 ## [Apex Classes](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Apex-Classes)
 
 

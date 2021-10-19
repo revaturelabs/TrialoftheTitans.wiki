@@ -1,7 +1,5 @@
 # Hero Hub Component Documentation
 
-### [LWC Component Hierarchy](https://github.com/revaturelabs/TrialoftheTitans/wiki/TrialoftheTitans%5CExamPackage%5Cmain%5Cdefault%5Clwc)
-
 # HeroHub Dependency Chart -- added by Iteration 6
 
 This package has the pageContainer.cmp, the main container that houses the entire app. Not sure why this isn't in core package. 

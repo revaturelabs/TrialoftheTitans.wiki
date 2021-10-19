@@ -42,8 +42,13 @@ KEY:
              
 
 
-
-
+###  Previous Iterations 
+```
+KEY: 
+✔️: Documentation up to date    
+❌: Documentation invalid/depricated    
+⚠️: Documentation needs to be updated    
+```
 Quick Access
 * ✔️[EssayTypeQuestion](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#essaytypequestion)
 * ⚠️[Exam Creation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#exam-creation)

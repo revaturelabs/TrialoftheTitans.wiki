@@ -1,5 +1,6 @@
 #Exam Package Component Dependency Chart - added by Iteration 6
-##
+### [LWC Component Hierarchy](https://github.com/revaturelabs/TrialoftheTitans/wiki/TrialoftheTitans%5CExamPackage%5Cmain%5Cdefault%5Clwc)
+
 <a href="https://ibb.co/cxBV2V0"><img src="https://i.ibb.co/3k3QSQ2/Exam-Package-Component-Dependencies.png" alt="Exam-Package-Component-Dependencies" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'>upload images</a><br />
 --- End of iteration 6 notes
 

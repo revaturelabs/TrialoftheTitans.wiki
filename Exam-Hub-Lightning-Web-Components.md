@@ -42,7 +42,7 @@ KEY:
              
 
 
-###  Previous Iterations <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" />Updated Iteration 6
+###  Previous Iterations <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" />Updated Iteration 6<img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" />
 ```
 KEY: 
 ✔️: Documentation up to date    

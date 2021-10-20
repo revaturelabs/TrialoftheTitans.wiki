@@ -1,13 +1,18 @@
 # Known Issues
 
---added by iteration 6
+
+***
+
+### <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" /> ITERATION 6 <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" />
 
 * What goes in what package seems to have no rhyme or reason. Package based development needs to be cleaned up significantly. 
 * Many unused components.
 * For some reason, the account standard object was used to represent user/hero accounts. This is not ideal. When users self register on an experience site they must be assigned to an account. Not be an account record themselves. (Very big issue; not sure how many instances are used in code with "account" standard object representing a user; user object should represent users)
 * Some components/packages are either commented out or not included in the main app tree at all. (not sure if this is due to being deprecated or simply broken and forgotten)
 
---- end of iteration 6 notes
+
+***
+### Previous Iterations
 
 ## Core Package
  - Versioning not possible due to issues with the Account object and inability to install because of an unknown Address Object. 

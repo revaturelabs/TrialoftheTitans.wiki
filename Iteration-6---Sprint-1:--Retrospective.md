@@ -29,22 +29,22 @@ Actions:
 ### Styling and Data 
 
 What we did well:
-  * ?????????
+  * We met our goals in terms of generating Data Factories
 
 What we learned:
-  * ?????????
-  * ?????????
+  * Data Factory creation is very similar to Apex Testing
+  * Documentation is important
 
 What should we do differently next time:
-  * ?????????
+  * Earlier on in Sprint 2, we should sort out specifics of what needs to be done / by who
 
 What still puzzles us:
-  * ?????????  
+  * n/a
    
-Actions:  
-* ?????????   
-* ?????????    
-* ?????????    
+Steps to Take for Sprint 2:  
+* compiling a list of LWC's "ready to style" components + list of past iterations' components that need re-styling  
+* Divvying up the workload
+* re-working and documentation of naming conventions for elements    
 
 ***
 ### Lightning Web Conversion 

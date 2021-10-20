@@ -11,3 +11,4 @@
 ├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Titans-Team-Documentation"><kbd>TitanPage</kbd></a>      
 └─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Trainer-Hub-(Oracle-Hub)-and-Cohort-Page-Documentation"><kbd>TrainerHubPackage</kbd></a>   
 
+<img src="https://thumbs.gfycat.com/InfatuatedHelpfulConure-max-1mb.gif" width="200" />

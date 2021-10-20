@@ -18,36 +18,36 @@ KEY:
 ⚠️: Functionality Untested      
 ```
 
- <b>TrialoftheTitans\ExamPackage\main\default\lwc</b>        
- ├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcHeroResultPage</kbd></a>⚠️                       
- │  ├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcResultItem</kbd></a>⚠️               
- │  ├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcExamResultsPoolPage</kbd></a>⚠️      
- |  └─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcHeroResults</kbd></a>⚠️             
- ├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcExamInterview</kbd></a>⚠️                           
- │  ├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcSldsModal</kbd></a>⚠️                    
- │  └─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcQuestion</kbd></a>⚠️                         
- ├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcShortAnswerTypeQuestion</kbd></a>⚠️        
- ├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcMultiMultipleChoicesQuestion</kbd></a>⚠️        
- ├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcMultipleChoiceQuestion</kbd></a>⚠️       
- ├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcMatchingQuestionType</kbd></a>⚠️       
- ├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcTrueFalseQuestion</kbd></a>⚠️       
- ├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcNumericalQuestionType</kbd></a>⚠️       
- ├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcGiftImport</kbd></a>⚠️       
- ├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcPoolTableCmp</kbd></a>⚠️       
- ├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcQuestionTable</kbd></a>⚠️       
- ├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcExamCreation</kbd></a>⚠️                                 
- └─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcEssayTypeQuestion</kbd></a>⚠️                           
+<b>TrialoftheTitans\ExamPackage\main\default\lwc</b>        
+├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcHeroResultPage</kbd></a>⚠️                       
+│  ├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcResultItem</kbd></a>⚠️               
+│  ├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcExamResultsPoolPage</kbd></a>⚠️      
+│  └─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcHeroResults</kbd></a>⚠️             
+├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcExamInterview</kbd></a>⚠️                           
+│  ├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcSldsModal</kbd></a>⚠️                    
+│  └─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcQuestion</kbd></a>⚠️                         
+├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcShortAnswerTypeQuestion</kbd></a>⚠️        
+├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcMultiMultipleChoicesQuestion</kbd></a>⚠️        
+├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcMultipleChoiceQuestion</kbd></a>⚠️       
+├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcMatchingQuestionType</kbd></a>⚠️       
+├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcTrueFalseQuestion</kbd></a>⚠️       
+├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcNumericalQuestionType</kbd></a>⚠️       
+├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcGiftImport</kbd></a>⚠️       
+├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcPoolTableCmp</kbd></a>⚠️       
+├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcQuestionTable</kbd></a>⚠️       
+├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcExamCreation</kbd></a>⚠️                                 
+└─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcEssayTypeQuestion</kbd></a>⚠️                           
  
 ***
              
 
 
-###  Previous Iterations 
+###  Previous Iterations <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" />Updated Iteration 6
 ```
 KEY: 
 ✔️: Documentation up to date    
-❌: Documentation invalid/depricated    
-⚠️: Documentation needs to be updated    
+❌: Documentation is depricated    
+⚠️: Documentation is outdated    
 ```
 Quick Access
 * ✔️[EssayTypeQuestion](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#essaytypequestion)
@@ -56,16 +56,16 @@ Quick Access
 * ✔️[lwcExamResultsPoolPage](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#lwcexamresultspoolpage)
 * ✔️[lwcGiftImport](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#gift-import)
 * ⚠️[HeroResultPage](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#heroresultpage)
-* [HeroResultPageController](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#heroresultpagecontroller)
-* [MatchingQuestionType](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#matchingquestiontype)
-* [MultiMultipleChoicesQuestion](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#multimultiplechoicesquestion)
-* [MultipleChoicesQuestion](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#multiplechoicesquestion)
-* [NumericalQuestionType](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#numericalquestiontype)
-* [PoolTableCmp](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#pooltablecmp)
-* [QuestionTableCmp](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#questiontablecmp)
-* [ResultItem cmp](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#resultitem-cmp)
-* [ShortAnswerTypeQuestion](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#shortanswertypequestion)
-* [TrueFalseQuestion](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#truefalsequestion)
+* ⚠️[HeroResultPageController](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#heroresultpagecontroller) - Slightly differen't
+* ⚠️[MatchingQuestionType](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#matchingquestiontype)
+* ⚠️[MultiMultipleChoicesQuestion](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#multimultiplechoicesquestion)
+* ⚠️[MultipleChoicesQuestion](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#multiplechoicesquestion) - answerChoices* doesn't exist
+* ⚠️[NumericalQuestionType](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#numericalquestiontype)
+* ✔️[PoolTableCmp](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#pooltablecmp)
+* ✔️[QuestionTableCmp](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#questiontablecmp)
+* ✔️[ResultItem cmp](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#resultitem-cmp)
+* ⚠️[ShortAnswerTypeQuestion](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#shortanswertypequestion)
+* ⚠️[TrueFalseQuestion](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#truefalsequestion)
 
 
 

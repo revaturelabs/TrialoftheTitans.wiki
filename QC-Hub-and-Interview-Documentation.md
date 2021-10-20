@@ -1,8 +1,14 @@
-#QCHub Dependencies chart - added by iteration 6
+
+***
+
+### <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" /> ITERATION 6 <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" /> 
+#### QCHub Dependencies chart
 Again, not sure why most aren't used. We found it like this
 
 <a href="https://ibb.co/r2KGs3N"><img src="https://i.ibb.co/gZbMVdh/QCHub-Component-Dependencies.png" alt="QCHub-Component-Dependencies" border="0"></a>
---- End of notes by iteration 6
+
+***
+
 
 **Note:**
 SOMEONE ADD NOTES on creating data to test with Where is UpdateCohortEvent? Where is QCInterview Start? Where is QCInterviewQCDisplayWeek?

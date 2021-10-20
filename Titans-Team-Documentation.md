@@ -1,8 +1,12 @@
---Iteration 6 notes
-#Component dependency chart
-<a href="https://ibb.co/CbWT5bP"><img src="https://i.ibb.co/WksYWkV/Titan-Page-Package-Component-Dependency-Chart.png" alt="Titan-Page-Package-Component-Dependency-Chart" border="0"></a>
 
---end iteration 6 notes
+***
+
+### <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" /> ITERATION 6 <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" /> 
+#### Component dependency chart
+<a href="https://ibb.co/CbWT5bP"><img src="https://i.ibb.co/WksYWkV/Titan-Page-Package-Component-Dependency-Chart.png" alt="Titan-Page-Package-Component-Dependency-Chart" border="0" height="500px"></a>
+
+***
+
 
 
 

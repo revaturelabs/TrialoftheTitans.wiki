@@ -1,3 +1,8 @@
+
+***
+
+### <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" /> ITERATION 6 <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" />
+
 See a more detailed guide at: https://docs.google.com/document/d/1FoQx7h6-wO-UUqa7yi6nHHu4ZFGuxQplrg5rspJEpiA/edit?usp=sharing
 
 Step 1: Clone the repository by entering command below into your terminal, then open TrialoftheTitans in VS Code
@@ -39,3 +44,5 @@ If you receive the error:
 Change all occurrences of \ to /
 
 - `sfdx force:source:push --forceoverwrite`
+
+***

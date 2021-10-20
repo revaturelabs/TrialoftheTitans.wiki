@@ -15,7 +15,7 @@ SOMEONE ADD NOTES on creating data to test with Where is UpdateCohortEvent? Wher
 
 
 ## [Lightning Aura Components](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Lightning-Aura-Components) _depricated?_
-## [Lightning Web Components](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Lightning-Web-Components)
+## [Lightning Web Components](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Lightning-Web-Components) <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" /> Updated Iteration 6 <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" />
 ## [Apex Classes](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Apex-Classes)
 
 ## Lightning Web Component - d3 Utilization (inactive)

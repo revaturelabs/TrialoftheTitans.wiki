@@ -2,6 +2,7 @@
 ### <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" /> ITERATION 6 <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" />
 ## Sprint 1:
 Sprint 1 Dates: 10.13.2021-10.19.2021
+
 Retrospective Date: 10.20.2021
 
 

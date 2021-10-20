@@ -1,10 +1,16 @@
--- addition by iteration 6
-#Dependency Chart
+
+***
+
+### <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" /> ITERATION 6 <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" /> 
+
+#### Dependency Chart
 - TrainerResultAccordian component is not being used anywhere in the project. Perhaps a previous batch cut it out because hero/trainer switching isn't implemented yet? for now I think we are focusing on hero experience and shelving this as well. This package is dependent on heroHub package. - iteration 6
 
 <a href="https://ibb.co/GkYr3c5"><img src="https://i.ibb.co/ctfsXDr/Mock-Interview-Package-Component-Dependencies.png" alt="Mock-Interview-Package-Component-Dependencies" border="0"></a><br/>
 
--- end of iteration 6 notes
+
+***
+
 
 # Objects<br/>
 ## Object: Mock_Interview_Self__c<br/>

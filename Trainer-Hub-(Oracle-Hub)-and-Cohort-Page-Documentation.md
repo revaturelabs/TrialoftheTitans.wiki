@@ -1,9 +1,13 @@
---- Added by iteration 6
-#Component dependency chart
+
+***
+
+### <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" /> ITERATION 6 <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" /> 
+#### Component dependency chart
 
 <a href="https://ibb.co/vL2fZZD"><img src="https://i.ibb.co/h2prDDC/Trainer-Hub-Package-Component-Dependencies.png" alt="Trainer-Hub-Package-Component-Dependencies" border="0"></a>
 
---- end of iteration 6 notes
+***
+
 # Objects
 ## Assessment__c
 Object for 1on1, Project, and misc. Assessments

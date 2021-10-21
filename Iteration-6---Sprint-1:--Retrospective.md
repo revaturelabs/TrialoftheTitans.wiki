@@ -55,6 +55,7 @@ Steps to Take for Sprint 2:
 
 What we did well:
   * We were able to pivot quickly during the first week as we were learning new things about the project.
+  * Effectively transferred functionality from Aura to LWC.
 
 What we learned:
   * (still in the process) JEST testing

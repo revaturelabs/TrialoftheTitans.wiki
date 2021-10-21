@@ -19,16 +19,22 @@ Test Info
 </details></h3>
 
 <h3><details>
-<summary>⚠️MockInterviewPackage LWC⚠️</summary>
-Test Info
+<summary>❌MockInterviewPackage LWC❌</summary>
+    
+├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcOraclePublicVideos</kbd></a>❌  
+│ &nbsp; └─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcOracleSingleVideo</kbd></a>❌   
+│&nbsp; &nbsp;&nbsp; &nbsp; &nbsp;└─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcMocInterviewVideoDisplay</kbd></a>❌     
+└─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcselfInterviewComponent</kbd></a>❌   
+&nbsp; &nbsp;&nbsp; &nbsp;├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcInterviewQuestionComponent</kbd></a> ❌    
+&nbsp; &nbsp;&nbsp; &nbsp;└─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcvideoUploaderComponent</kbd></a> ❌    
 </details></h3>
 
 <h3><details>
-<summary>⚠️TitanPage LWC❌</summary>
+<summary>✔️TitanPage LWC✔️</summary>
 
 └─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcTitanPageLanding</kbd></a>✔️                       
-&nbsp; &nbsp; ├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcLandingSkill</kbd></a>✔️               
-&nbsp; &nbsp; └─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcExamLanding</kbd></a>❌               
+&nbsp; &nbsp;&nbsp; &nbsp; ├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcLandingSkill</kbd></a>✔️               
+&nbsp; &nbsp;&nbsp; &nbsp; └─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcExamLanding</kbd></a>✔️               
 </details></h3>
 
 <h3><details><summary>⚠️ExamPackage LWC⚠️</summary> 
@@ -59,7 +65,10 @@ Test Info
 </details></h3>
 
 <h3><details>
-<summary>⚠️CodeAssessment LWC⚠️</summary>
+<summary>❌CodeAssessment LWC❌</summary>
+
+├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcHeroLogin</kbd></a>❌                                 
+└─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcHeroLoginForm</kbd></a>❌  
 </details></h3>
 
 <h3><details><summary>⚠️QCHubPackage LWC⚠️</summary>

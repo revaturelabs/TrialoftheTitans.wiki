@@ -6,8 +6,7 @@
 │ &nbsp; ├<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Core-Package-Documentation"><kbd>CorePackage</kbd></a>  
 │ &nbsp; ├<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Documentation"><kbd>ExamPackage</kbd></a>     
 │ &nbsp; ├<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Mock-Interview"><kbd>MockInterviewPackage</kbd></a>     
-│ &nbsp; ├<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Titans-Team-Documentation"><kbd>TitanPage</kbd></a>       
-│ &nbsp; ├<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Documentation"><kbd>ExamPackage</kbd></a>     
+│ &nbsp; ├<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Titans-Team-Documentation"><kbd>TitanPage</kbd></a>      
 │ &nbsp; └─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Trainer-Hub-(Oracle-Hub)-and-Cohort-Page-Documentation"><kbd>TrainerHubPackage</kbd></a>    
 │ &nbsp;  &nbsp;  &nbsp; └─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Core-Package-Documentation"><kbd>CorePackage</kbd></a>      
 ├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Code-Assessment-Package-Documentation"><kbd>CodeAssessmentPackage</kbd></a>                                 

@@ -78,7 +78,7 @@ This will open the Experience site in the context of this Hero.
 There are still a lot of issues with the site, but as we work on it, you will be able to see the progress in the context of the Hero user.
 
 
---Deprecated--
+# Deprecated - Previous Iterations
 Step 1:
   - Setup [basic site setup](https://github.com/revaturelabs/TrialoftheTitans/wiki/Setting-up-the-required-setup) (must be done before any other setup)
 

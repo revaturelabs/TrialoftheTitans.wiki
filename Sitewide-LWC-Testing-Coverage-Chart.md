@@ -40,7 +40,7 @@ KEY:
 &emsp;&emsp;&emsp;└─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcExamStats</kbd></a>❌   
 </details></h3>
 
-<h3><details><summary>⚠️ExamPackage LWC⚠️</summary> 
+<h3><details><summary>⚠️ExamPackage LWC✔️</summary> 
      
 ├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcHeroResultPage</kbd></a>⚠️                       
 │ &emsp; ├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcResultItem</kbd></a>⚠️               
@@ -115,7 +115,7 @@ KEY:
 └─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcHeroLoginForm</kbd></a>❌  
 </details></h3>
 
-<h3><details><summary>⚠️QCHubPackage LWC⚠️</summary>
+<h3><details><summary>⚠️QCHubPackage LWC✔️</summary>
 
 ├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>d3ChartTest</kbd></a>⚠️                  
 ├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcQCHubHome</kbd></a>⚠️                    

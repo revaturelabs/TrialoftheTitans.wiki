@@ -16,7 +16,7 @@
 ### Technical Jargon
 * <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" /> [Development Environment Instructions](https://github.com/revaturelabs/TrialoftheTitans/wiki/Development-Environment-Instructions) - **Iteration 6**
 * <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" /> [Known Issues](https://github.com/revaturelabs/TrialoftheTitans/wiki/Known-Issues) - **Iteration 6**
-* [Site Setup](https://github.com/revaturelabs/TrialoftheTitans/wiki/Site-Setup) - Jul 15 2021
+* [Site Setup](https://github.com/revaturelabs/TrialoftheTitans/wiki/Site-Setup) - **Iteration 6**
 
 ***
 

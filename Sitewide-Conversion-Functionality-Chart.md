@@ -1,5 +1,11 @@
 # TRIAL OF THE TITANS
-### <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" /> ITERATION 6: Sprint 1 <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" /> 
+
+***
+
+## Last Upated
+#### <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" /> ITERATION 6: Sprint 1 <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" /> 
+
+***
 
 
 ```

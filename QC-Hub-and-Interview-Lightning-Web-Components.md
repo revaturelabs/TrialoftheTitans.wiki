@@ -1,32 +1,29 @@
-**Note:** components not named 'lwc' may not have updated documentation
-
+**Note:** components not named 'lwc' may not have updated documentation     
+**NOTE:**  EDITED BY CHRIS DIRKSWAGER Iteration 6 >> Changed documentation direction, see testing/conversion coverage.
 
 [⇮Back to QC Hub and Interview⇮](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Documentation)
 ***
 ### <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" /> ITERATION 6 <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" /> 
 
-```
-KEY: 
-✔️: Functionality Tested and Working     
-❌: Functionality Tested and NOT Working     
-⚠️: Functionality Untested      
-```
+[LWC Conversion](https://github.com/revaturelabs/TrialoftheTitans/wiki/Sitewide-LWC-Functionality-Chart)   
+[LWC Testing](https://github.com/revaturelabs/TrialoftheTitans/wiki/Sitewide-LWC-Testing-Coverage-Chart)    
+
 
 <b>TrialoftheTitans\QCHubPackage\main\default\lwc</b>        
-├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>d3ChartTest</kbd></a>⚠️                  
-├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcQCHubHome</kbd></a>⚠️                    
-│  └─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcCohortStatistics</kbd></a>⚠️                         
-├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcQCInterview</kbd></a>⚠️  
-│  └─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcQCInterviewEnd</kbd></a> ⚠️     
-├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcQCInterviewCohortSelection</kbd></a>⚠️        
-├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcQCInterviewHeader</kbd></a>⚠️         
-├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcQCInterviewScoreComp</kbd></a>⚠️       
-├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcQCQuestionManager</kbd></a>⚠️    
-│  └─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcQCQuestionCreate</kbd></a>⚠️          
-├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcQCQuestionEdit</kbd></a>⚠️    
-│  └─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcQCQuestionExport</kbd></a>⚠️     
-├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcQCQuestionsImport</kbd></a>⚠️          
-└─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcQuestionExport</kbd></a>⚠️                                
+├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>d3ChartTest</kbd></a>                   
+├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcQCHubHome</kbd></a>                      
+│  └─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcCohortStatistics</kbd></a>                            
+├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcQCInterview</kbd></a>    
+│  └─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcQCInterviewEnd</kbd></a>       
+├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcQCInterviewCohortSelection</kbd></a>         
+├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcQCInterviewHeader</kbd></a>          
+├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcQCInterviewScoreComp</kbd></a>        
+├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcQCQuestionManager</kbd></a>     
+│  └─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcQCQuestionCreate</kbd></a>           
+├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcQCQuestionEdit</kbd></a>     
+│  └─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcQCQuestionExport</kbd></a>      
+├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcQCQuestionsImport</kbd></a>           
+└─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcQuestionExport</kbd></a>                                 
  
 ***
 
@@ -36,27 +33,26 @@ KEY:
 ```
 KEY: 
 ✔️: Documentation up to date    
-❌: Documentation is deprecated    
-⚠️: Documentation is outdated    
+❌: Documentation is outdated   
 ```
 Quick Access
-* ⚠️[lwcQCInterviewCohortSelection](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Lightning-Web-Components#lwcQCInterviewCohortSelection)
+* ❌[lwcQCInterviewCohortSelection](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Lightning-Web-Components#lwcQCInterviewCohortSelection)
 * ❌[lwcQCInterviewStartView](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Lightning-Web-Components#lwcQCInterviewStartView)
 * ❌[lwcQCInterviewQA](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Lightning-Web-Components#lwcQCInterviewQA)
 * ❌[lwcQCInterviewHeroReviewFlagRow](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Lightning-Web-Components#lwcQCInterviewHeroReviewFlagRow)
-* ⚠️[lwcQCInterview](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Lightning-Web-Components#lwcQCInterview)
+* ❌[lwcQCInterview](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Lightning-Web-Components#lwcQCInterview)
 * ❌[lwcQCInterviewHeroReview](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Lightning-Web-Components#lwcQCInterviewHeroReview)
-* ⚠️[lwcCohortStatistics](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Lightning-Web-Components#lwcCohortStatistics)
+* ❌[lwcCohortStatistics](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Lightning-Web-Components#lwcCohortStatistics)
 * ❌[lwcQCCohortButtons](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Lightning-Web-Components#lwcQCCohortButtons)
-* ⚠️[lwcQCInterviewScoreComp](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Lightning-Web-Components#lwcQCInterviewScoreComp)
+* ❌[lwcQCInterviewScoreComp](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Lightning-Web-Components#lwcQCInterviewScoreComp)
 * ❌[lwcQCHubHome](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Lightning-Web-Components#lwcQCHubHome)
-* ⚠️[lwcQCQuestionEdit](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Lightning-Web-Components#lwcQCQuestionEdit)
+* ❌[lwcQCQuestionEdit](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Lightning-Web-Components#lwcQCQuestionEdit)
 * ✔️[lwcQCQuestionExport](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Lightning-Web-Components#lwcQCQuestionExport)
-* ⚠️[lwcQCInterviewEnd](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Lightning-Web-Components#lwcQCInterviewEnd)
-* ⚠️[lwcQCQuestionsImport](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Lightning-Web-Components#lwcQCQuestionsImport)
-* ⚠️[lwcQCQuestionCreate](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Lightning-Web-Components#lwcQCQuestionCreate)
-* ⚠️[lwcQCQuestionManager](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Lightning-Web-Components#lwcQCQuestionManager)
-* ⚠️[lwcQCInterviewHeader](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Lightning-Web-Components#lwcQCInterviewHeader)
+* ❌[lwcQCInterviewEnd](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Lightning-Web-Components#lwcQCInterviewEnd)
+* ❌[lwcQCQuestionsImport](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Lightning-Web-Components#lwcQCQuestionsImport)
+* ❌[lwcQCQuestionCreate](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Lightning-Web-Components#lwcQCQuestionCreate)
+* ❌[lwcQCQuestionManager](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Lightning-Web-Components#lwcQCQuestionManager)
+* ❌[lwcQCInterviewHeader](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Lightning-Web-Components#lwcQCInterviewHeader)
 
 
 ### lwcQCHubHome

@@ -5,10 +5,11 @@
 
 ### <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" /> ITERATION 6 <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" />
 
-* What goes in what package seems to have no rhyme or reason. Package based development needs to be cleaned up significantly. 
-* Many unused components.
-* For some reason, the account standard object was used to represent user/hero accounts. This is not ideal. When users self register on an experience site they must be assigned to an account. Not be an account record themselves. (Very big issue; not sure how many instances are used in code with "account" standard object representing a user; user object should represent users)
-* Some components/packages are either commented out or not included in the main app tree at all. (not sure if this is due to being deprecated or simply broken and forgotten)
+* Package based development needs to be cleaned up significantly. Having the objects all in separate packages, as it is now, means that trying to manage source for layouts or profiles is problematic. Could have other unknown repercussions as well. It is this author's opinion that all objects, layouts, profiles, apex classes (at the least) should be in the core package. Any main functionality for the experience site (think all the functionality for a single screen/page) could be its own package. (granted this is all debatable. Do what makes the most sense for the project as it evolves.)
+
+* For some reason, the account standard object was used to represent user/hero accounts. This is not ideal. When users self register on an experience site they must be assigned to an account. Not be an account record themselves. (Very big issue; not sure how many instances are used in code with "account" standard object representing a user; user object should represent users) You can see the implications with this issue by the convoluted site setup process.
+
+* Many unused components. Some components/packages are either commented out or not included in the main app tree at all. (not sure if this is due to being deprecated or simply broken and forgotten. Some pieces are simply not ready for primetime, even in their AURA iteration. These will need reworking.)
 
 
 ***

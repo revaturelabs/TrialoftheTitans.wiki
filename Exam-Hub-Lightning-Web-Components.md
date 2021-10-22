@@ -1,4 +1,4 @@
-**NOTE:**  EDITED BY CHRIS DIRKSWAGER Iteration 6 >> Changed documentation direction, see testing/functionality coverage.
+**NOTE:**  EDITED BY CHRIS DIRKSWAGER Iteration 6 >> Changed documentation direction, see testing/conversion coverage.
 
 
     

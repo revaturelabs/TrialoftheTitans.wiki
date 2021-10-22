@@ -1,4 +1,4 @@
-#Iteration 6 Update
+# Iteration 6 Update
 
 * Open setup. Search digital experiences → All sites. Create a new site by choosing ‘Build Your Own’ (not LWR). It may take a minute. You should now be in ‘Builder’ - if not, navigate to it.
 * Open the settings tab on the left (gear icon) → Theme → Configure

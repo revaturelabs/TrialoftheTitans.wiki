@@ -27,7 +27,7 @@ Step 2: Setup your DevHub and create a scratch org
 
 For additional information refer to: [Package Based Development](https://docs.google.com/document/d/1nh_T9_xULUlb5IMIECa_V2v6QleW8M7A8EoOpNAm904/edit)
 
-Note: Before you push for the first time, make sure you have '**/profiles' in your '.gitignore'. This will ensure there are no errors, as the profiles reference objects that are not in its package. After the first initial push, comment it out: '#**/profiles', and then push one more time to get those profiles in your org. After that, it would be wise to comment them out again if needed so they are not overwritten needlessly. 
+Note: Before you push for the first time, make sure you have '**/profiles' and '**/layouts' in your '.forceignore'. This will ensure there are no errors, as the profiles reference objects that are not in its package. After the first initial push, comment it out: '#**/profiles #**/layouts', and then push one more time to get those profiles and layouts in your org. After that, it would be wise to comment them out again if needed so they are not overwritten needlessly. 
 
 Step 3:  Back in VS Code, run the following command:
 

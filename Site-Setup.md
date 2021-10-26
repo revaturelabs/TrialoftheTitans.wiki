@@ -1,5 +1,7 @@
 # Iteration 6 Update
 
+Complete Development environment setup first.
+
 Note: This setup is not ideal. It is convoluted and much of that is due to the Account standard object being used inappropriately. Please see [Known Issues](https://github.com/revaturelabs/TrialoftheTitans/wiki/Known-Issues)
 
 * Open setup. Search digital experiences → All sites. Create a new site by choosing ‘Build Your Own’ (not LWR). It may take a minute. You should now be in ‘Builder’ - if not, navigate to it.

@@ -11,22 +11,19 @@ Retrospective Date: 10.20.2021
 ### Testing & Documentation 
 
 What we did well:
-  * ?????????
+  * We got about half of the components fully tested, and started working on documentation updates on the github repo.
 
 What we learned:
-  * ?????????
-  * ?????????
+  * We learned how to start and setup Jest tests, and learned LWC along the way while testing the previous iterations' components.
 
 What should we do differently next time:
-  * ?????????
+  * Spend more time learning the ins and outs of jest testing.
 
 What still puzzles us:
-  * ?????????  
+  * N/A
    
 Actions:  
-* ?????????   
-* ?????????    
-* ?????????    
+* Finish testing the remaining components from previous iterations and finish up documentation work.    
 
 ***
 

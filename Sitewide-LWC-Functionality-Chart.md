@@ -11,7 +11,7 @@
 ```
 KEY: 
 ✔️: Functionality Working     
-✔️⚠️: It Seems Functional, needs further testing.   
+✔️⚠️: Functionality Working, needs further testing.   
 ⚠️: Functionality Untested  
 ⚠️❌: Non-Functional, partial code. 
 ❌: Functionality NOT Working/Created   

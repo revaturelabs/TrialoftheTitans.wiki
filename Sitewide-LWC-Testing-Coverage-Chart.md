@@ -3,7 +3,7 @@
 ***
 
 ## Last Upated
-#### <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" /> ITERATION 6: Sprint 1 <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" />  - [10/21/21]
+#### <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" /> ITERATION 6: Sprint 2 <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" />  - [10/26/21]
 ***
 
 
@@ -22,15 +22,15 @@ KEY:
 &emsp;&nbsp;|&emsp;├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcPortfolioOtherExperiences</kbd></a>❌     
 &emsp;&nbsp;|&emsp;├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcPortfolioProjects</kbd></a>❌     
 &emsp;&nbsp;|&emsp;├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcPortfolioIndustryEquivs</kbd></a>❌     
-&emsp;&nbsp;|&emsp;├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcPortfolioHeader</kbd></a>⚠️     
+&emsp;&nbsp;|&emsp;├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcPortfolioHeader</kbd></a>✔️    
 &emsp;&nbsp;|&emsp;└─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcPortfolioEduCert</kbd></a>❌     
-&emsp;&nbsp;|&emsp;&emsp;├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcDisplayCert</kbd></a>❌    
-&emsp;&nbsp;|&emsp;&emsp;&nbsp;|&emsp;├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcEditCert</kbd></a>⚠️    
-&emsp;&nbsp;|&emsp;&emsp;&nbsp;|&emsp;└─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcCreateCertification</kbd></a>✔️    
+&emsp;&nbsp;|&emsp;&emsp;├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcDisplayCert</kbd></a>✔️    
+&emsp;&nbsp;|&emsp;&emsp;&nbsp;|&emsp;├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcEditCert</kbd></a>✔️    
+&emsp;&nbsp;|&emsp;&emsp;&nbsp;|&emsp;└─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcCreateCertification</kbd></a>⚠️    
 &emsp;&nbsp;|&emsp;&emsp;├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcCreateEducation</kbd></a>✔️    
-&emsp;&nbsp;|&emsp;&emsp;└─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcEditEdu</kbd></a>❌                    
+&emsp;&nbsp;|&emsp;&emsp;└─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcEditEdu</kbd></a>✔️                    
 &emsp;├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcTitanSlayer</kbd></a>❌      
-&emsp;├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcHeroOneOnOne</kbd></a>❌     
+&emsp;├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcHeroOneOnOne</kbd></a>✔️     
 &emsp;├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcNavigation</kbd></a>❌     
 &emsp;└─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcHeroJourney</kbd></a>❌     
 &emsp;&emsp;├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcRadialChart</kbd></a>❌     
@@ -40,24 +40,24 @@ KEY:
 &emsp;&emsp;&emsp;└─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcExamStats</kbd></a>❌   
 </details></h3>
 
-<h3><details><summary>⚠️ExamPackage LWC✔️</summary> 
+<h3><details><summary>✔️ExamPackage LWC✔️</summary> 
      
-├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcHeroResultPage</kbd></a>❌                       
+├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcHeroResultPage</kbd></a>✔️                       
 │ &emsp; ├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcResultItem</kbd></a>✔️               
-│ &emsp; ├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcExamResultsPoolPage</kbd></a>⚠️      
-│ &emsp; └─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcHeroResults</kbd></a>⚠️             
-├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcExamInterview</kbd></a>⚠️                           
+│ &emsp; ├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcExamResultsPoolPage</kbd></a>✔️      
+│ &emsp; └─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcHeroResults</kbd></a>✔️             
+├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcExamInterview</kbd></a>✔️                           
 │ &emsp; ├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcSldsModal</kbd></a>✔️                    
-│ &emsp; └─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcQuestion</kbd></a>❌                         
+│ &emsp; └─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcQuestion</kbd></a>✔️                         
 ├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcShortAnswerTypeQuestion</kbd></a>✔️        
 ├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcMultiMultipleChoicesQuestion</kbd></a>✔️        
 ├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcMultipleChoiceQuestion</kbd></a>✔️       
 ├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcMatchingQuestionType</kbd></a>✔️       
-├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcTrueFalseQuestion</kbd></a>⚠️       
+├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcTrueFalseQuestion</kbd></a>✔️       
 ├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcNumericalQuestionType</kbd></a>✔️       
 ├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcGiftImport</kbd></a>⚠️       
 ├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcPoolTableCmp</kbd></a>⚠️       
-├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcQuestionTable</kbd></a>⚠️       
+├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcQuestionTable</kbd></a>✔️       
 ├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcExamCreation</kbd></a>✔️                                 
 └─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcEssayTypeQuestion</kbd></a>✔️  
 </details></h3>
@@ -78,7 +78,7 @@ KEY:
 
 └─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcTitanPageLanding</kbd></a>❌                       
 &emsp;├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcLandingSkill</kbd></a>✔️               
-&emsp;└─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcExamLanding</kbd></a>✔️               
+&emsp;└─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcExamLanding</kbd></a>⚠️               
 </details></h3>
 
 
@@ -115,11 +115,11 @@ KEY:
 └─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcHeroLoginForm</kbd></a>❌  
 </details></h3>
 
-<h3><details><summary>⚠️QCHubPackage LWC✔️</summary>
+<h3><details><summary>✔️QCHubPackage LWC✔️</summary>
 
-├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>d3ChartTest</kbd></a>⚠️                  
+├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>d3ChartTest</kbd></a>✔️                  
 ├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcQCHubHome</kbd></a>✔️                    
-│ &emsp;└─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcCohortStatistics</kbd></a>⚠️                         
+│ &emsp;└─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcCohortStatistics</kbd></a>✔️                         
 ├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcQCInterview</kbd></a>✔️  
 │ &emsp;└─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcQCInterviewEnd</kbd></a>✔️     
 ├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcQCInterviewCohortSelection</kbd></a>✔️        

@@ -11,6 +11,3 @@
 │ &nbsp;  &nbsp;  &nbsp; └─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Core-Package-Documentation"><kbd>CorePackage</kbd></a>      
 ├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Code-Assessment-Package-Documentation"><kbd>CodeAssessmentPackage</kbd></a>                                 
 └─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Documentation"><kbd>QCHubPackage</kbd></a>        
-
-
-<img src="https://c.tenor.com/-ANBMe4vEKEAAAAi/funder-the-sea-octopus.gif" width="250" />

@@ -23,6 +23,9 @@ Description: This process is launched when an Exam_Question__c record is created
 ### NewQuestionApprovalProcess
 Description: This approval process assigns a new question to the Queue: Proofread. When the "Proofreader" approves it, it is then sent to the Queue: Format for approval. When the "Formatter" approves it, the question is then sent to the Queue: Final. Once the "Final Approver" approves of the question, the question is added into the question bank.
 
+### FlaggingApprovalProcess
+Description: This approval process assigns a question that was flagged to the Queue: Final. If the "Final Approver" approves of the question, it is sent back into the question bank. If not, the question is not inserted back into the question bank.
+
 ## Path
 ### QualityAssurancePath
 Description: This path will update alongside the Approval Process to display how far along a newly submitted question is in the process.

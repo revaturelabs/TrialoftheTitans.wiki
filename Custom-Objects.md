@@ -150,8 +150,11 @@ Required In: Exam, Hero Hub
 | Technology             | Technology__c             | Formula             | Exam                |
 | Titan                  | Titan__c                  | Lookup(Titan)       | Exam                |
 | Explanation            | Flag_Notes__c             | Lookup(Titan)       | Exam Question Flag Package |
-| Titan                  | Titan__c                  | Lookup(Titan)       | Exam                |
-| Titan                  | Titan__c                  | Text                | Exam Question Flag Package    |
+| Flag Categories        | Flag_Category__c          | Picklist            | Exam Question Flag Package |
+| Flag Sub-Categories    | Flag_Subcategory__c       | Picklist            | Exam Question Flag Package |
+| isActive               | isActive__c               | Checkbox            | Exam Question Flag Package |
+| isFlagged              | isFlagged__c              | Checkbox            | Exam Question Flag Package |
+
 
 ## Exam Result
 ### API Name: Exam_Result__c

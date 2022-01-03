@@ -1,0 +1,20 @@
+
+***
+
+### <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" /> ITERATION 7 <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" /> 
+#### Question Flag Package Component Dependency Chart
+
+
+***
+## [Lightning Web Components](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components) <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" /> Iteration 7 <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" />
+
+## [Apex Classes](https://github.com/revaturelabs/TrialoftheTitans/wiki/Question-Flag-Apex-Classes)
+
+## Flows
+### Submit Question for Approval
+Description: This is a record triggered flow that will submit all newly created questions for approval.
+
+
+## Processes
+### QuestionProcess
+Description: This process is launched when an Exam_Question__c record is created and sends them to be approval process.

@@ -35,7 +35,7 @@ KEY:
 &emsp;├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcTitanSlayer</kbd></a>⚠️❌     
 &emsp;├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcHeroOneOnOne</kbd></a>✔️     
 &emsp;├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcNavigation</kbd></a>⚠️❌    
-&emsp;├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcAnimatedHeader</kbd></a>⚠️❌    
+&emsp;├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcAnimatedHeader</kbd></a>⚠️    
 &emsp;└─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcHeroJourney</kbd></a>❌     
 &emsp;&emsp;├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcRadialChart</kbd></a>❌     
 &emsp;&emsp;├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcGamePath</kbd></a>❌     

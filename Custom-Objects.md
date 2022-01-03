@@ -149,7 +149,9 @@ Required In: Exam, Hero Hub
 | Question Type          | Question_Type__c          | Picklist            | Exam                |
 | Technology             | Technology__c             | Formula             | Exam                |
 | Titan                  | Titan__c                  | Lookup(Titan)       | Exam                |
-
+| Explanation            | Flag_Notes__c             | Lookup(Titan)       | Exam Question Flag Package |
+| Titan                  | Titan__c                  | Lookup(Titan)       | Exam                |
+| Titan                  | Titan__c                  | Text                | Exam Question Flag Package    |
 
 ## Exam Result
 ### API Name: Exam_Result__c

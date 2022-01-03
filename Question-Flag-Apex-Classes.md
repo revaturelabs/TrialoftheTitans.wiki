@@ -1,6 +1,6 @@
 # Apex Classes
 
-[Back to Exam Hub](https://github.com/revaturelabs/TrialoftheTitans/wiki/Question-Flag-Documentation)
+[Back to Question Flag](https://github.com/revaturelabs/TrialoftheTitans/wiki/Question-Flag)
 
 ### QuestionFlagUpdates
 Description: This class is used in tandem with the Exam_Question__c object.

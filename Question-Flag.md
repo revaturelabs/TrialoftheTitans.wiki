@@ -18,3 +18,7 @@ Description: This is a record triggered flow that will submit all newly created 
 ## Processes
 ### QuestionProcess
 Description: This process is launched when an Exam_Question__c record is created and sends them to be approval process.
+
+## Approval Process
+### NewQuestionApprovalProcess
+Description: This approval process assigns a new question to the Queue: Proofread. When the "Proofreader" approves it, it is then sent to the Queue: Format for approval. When the "Formatter" approves it, the question is then sent to the Queue: Final. Once the "Final Approver" approves of the question, the question is added into the question bank.

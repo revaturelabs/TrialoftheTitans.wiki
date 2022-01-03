@@ -24,7 +24,7 @@ KEY:
 &emsp;├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcPortfolioCreation2</kbd></a>❌     
 &emsp;&nbsp;|&emsp;├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcPortfolioOtherExperiences</kbd></a>❌     
 &emsp;&nbsp;|&emsp;├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcPortfolioProjects</kbd></a>✔️     
-&emsp;&nbsp;|&emsp;├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcPortfolioIndustryEquivs</kbd></a>❌     
+&emsp;&nbsp;|&emsp;├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcPortfolioIndustryEquivs</kbd></a>⚠️❌     
 &emsp;&nbsp;|&emsp;├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcPortfolioHeader</kbd></a>✔️     
 &emsp;&nbsp;|&emsp;└─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcPortfolioEduCert</kbd></a>❌     
 &emsp;&nbsp;|&emsp;&emsp;├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcDisplayCert</kbd></a>✔️    
@@ -32,9 +32,10 @@ KEY:
 &emsp;&nbsp;|&emsp;&emsp;&nbsp;|&emsp;└─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcCreateCertification</kbd></a>✔️    
 &emsp;&nbsp;|&emsp;&emsp;├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcCreateEducation</kbd></a>✔️    
 &emsp;&nbsp;|&emsp;&emsp;└─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcEditEdu</kbd></a>✔️                    
-&emsp;├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcTitanSlayer</kbd></a>❌      
+&emsp;├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcTitanSlayer</kbd></a>⚠️❌     
 &emsp;├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcHeroOneOnOne</kbd></a>✔️     
-&emsp;├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcNavigation</kbd></a>❌     
+&emsp;├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcNavigation</kbd></a>⚠️❌    
+&emsp;├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcAnimatedHeader</kbd></a>⚠️❌    
 &emsp;└─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcHeroJourney</kbd></a>❌     
 &emsp;&emsp;├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcRadialChart</kbd></a>❌     
 &emsp;&emsp;├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcGamePath</kbd></a>❌     

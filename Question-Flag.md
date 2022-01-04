@@ -6,7 +6,7 @@
 
 
 ***
-## [Lightning Web Components](https://github.com/revaturelabs/TrialoftheTitans/wiki/Question-Flag-Lightning-Web-Components) <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" /> Iteration 7 <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" />
+## [Lightning Web Components](https://github.com/revaturelabs/TrialoftheTitans/wiki/Question-Flag-Lightning-Web-Components) <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" /> Iteration 8 <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" />
 
 ## [Apex Classes](https://github.com/revaturelabs/TrialoftheTitans/wiki/Question-Flag-Apex-Classes)
 

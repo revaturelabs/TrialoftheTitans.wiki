@@ -1,4 +1,4 @@
-# Notes on status of current (in construction) LWC conversion.
+# Notes on status of current LWC conversion.
 ## Hero Hub Conversion
 
 ### LwcPortfolioIndustryEquivs

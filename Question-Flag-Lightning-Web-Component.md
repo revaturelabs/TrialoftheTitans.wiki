@@ -1,4 +1,6 @@
 ### Question Flag
+[Back to Question Flag](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Question-Flag-Documentation)
+
 Description: This component allows the user to flag a question for review.
 
 Properties:

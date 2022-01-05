@@ -3,7 +3,7 @@
 
 ### <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" /> ITERATION 8 <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" /> 
 #### Exam Question Flag Package Component Dependency Chart
-
+![](https://i.imgur.com/xSBThXk.png)
 
 ***
 ## [Lightning Web Component](https://github.com/revaturelabs/TrialoftheTitans/wiki/Question-Flag-Lightning-Web-Component) <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" /> Iteration 8 <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" />

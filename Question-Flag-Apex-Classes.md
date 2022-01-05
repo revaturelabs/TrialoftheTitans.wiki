@@ -20,3 +20,4 @@ Note:
 * In order to achieve 100% testing, future iterations will have to: 
      1) Include a "negative" test that will make sure the catch block is operating as it's supposed too.
      2) Find a way to populate the custom fields "Flag_Category__c", "Flag_Subcategory__c", and "Flag_Notes__c".
+* The first is pretty straight forward, but for the second since "Flag_Subcategory__c" picklist is dependent on "Flag_Category__c" there might be extra syntax that is necessary to populate the fields.

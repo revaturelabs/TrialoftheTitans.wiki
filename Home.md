@@ -33,7 +33,7 @@
 * <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" /> [Titans Team Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Titans-Team-Documentation) - **Iteration 6**
 * <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" />[Trainer Hub + Cohort Page Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Trainer-Hub-(Oracle-Hub)-and-Cohort-Page-Documentation)   - **Iteration 6**
 * <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" /> [Mock Interview Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Mock-Interview) - **Iteration 6**
-* <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" /> [Exam Question Flag Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Question-Flag) - **Iteration 8**
+* <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" /> [Exam Question Flag Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Question-Flag-Documentation) - **Iteration 8**
 
 
 ### Package Supplemental

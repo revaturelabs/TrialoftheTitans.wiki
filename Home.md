@@ -4,7 +4,7 @@
 
 ## General Documentation
 ### Sitewide Progress
-* <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" /> [LWC Conversion](https://github.com/revaturelabs/TrialoftheTitans/wiki/Sitewide-LWC-Functionality-Chart) - **Iteration 7**
+* <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" /> [LWC Conversion](https://github.com/revaturelabs/TrialoftheTitans/wiki/Sitewide-LWC-Functionality-Chart) - **Iteration 8**
 * <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" /> [LWC Testing](https://github.com/revaturelabs/TrialoftheTitans/wiki/Sitewide-LWC-Testing-Coverage-Chart) - **Iteration 6**
 ### Data Modeling/Relationships
 

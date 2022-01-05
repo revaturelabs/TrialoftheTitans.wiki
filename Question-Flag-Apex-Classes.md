@@ -15,3 +15,8 @@ None
 - [x] Tests Written? 
 
 Code Coverage: 75%
+
+Note:
+* In order to achieve 100% testing, future iterations will have to: 
+     1) Include a "negative" test that will make sure the catch block is operating as it's supposed too.
+     2) Find a way to populate the custom fields "Flag_Category__c", "Flag_Subcategory__c", and "Flag_Notes__c".

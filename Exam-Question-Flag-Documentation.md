@@ -10,11 +10,6 @@
 
 ## [Apex Classes](https://github.com/revaturelabs/TrialoftheTitans/wiki/Question-Flag-Apex-Classes)
 
-## Flows
-### Submit Question for Approval
-Description: This is a record triggered flow that will submit all newly created questions for approval.
-
-
 ## Processes
 ### QuestionProcess
 Description: This process is launched when an Exam_Question__c record is created and sends them to be approval process.

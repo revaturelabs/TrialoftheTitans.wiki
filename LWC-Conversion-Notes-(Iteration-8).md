@@ -1,6 +1,6 @@
 # Notes on status of current LWC conversion.
-## Hero Hub Conversion
 
+## Hero Hub
 ### LwcPortfolioIndustryEquivs
 * Working: Editing Records, Layout.
 * Partial: Displaying records works, does not refresh data when a record updates.

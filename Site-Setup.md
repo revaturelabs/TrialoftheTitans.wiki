@@ -1,8 +1,8 @@
 # Iteration 9 Update
 
-Before Pushing to a scratch org create an experience cloud website. Then you can push all packages to org. DO NOT CHANGE PACKAGE ORDER.
-After push go to TrialoftheTitansPackage\aura\HeroResultPage.cmp and uncomment all the code present.
-Do it again at: TrialoftheTitansPackage\aura\PageContainer.cmp and uncomment the code between lines 44 to 50
+* Before Pushing to a scratch org create an experience cloud website. Then you can push all packages to org. DO NOT CHANGE PACKAGE ORDER.
+* After push go to TrialoftheTitansPackage\aura\HeroResultPage.cmp and uncomment all the code present.
+* Do it again at: TrialoftheTitansPackage\aura\PageContainer.cmp and uncomment the code between lines 44 to 50
 
 # Iteration 6 Update
 

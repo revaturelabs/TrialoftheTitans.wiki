@@ -1,6 +1,6 @@
 ## D3 in Trial of the Titans
 * Our goal for data visualization in our project was to dynamically render visually appealing graphics in view layer based on record changes in the data model.
-* There are several third party javascript libraries for accomplishing this task, but D3 was the most practical considering its existing use in the codebase as well as generous licensing.
+* There are several third party Javascript libraries for accomplishing this task, but D3 was the most practical considering its existing use in the codebase as well as generous licensing.
 
 ## Security
 * Salesforce implements various security measures to help protect its users from external attacks when accessing the platform. This presented a couple challenges for us as developers, as our implementation needed to comply with these security policies.

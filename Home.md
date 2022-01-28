@@ -20,7 +20,7 @@
 * <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" /> [Known Issues](https://github.com/revaturelabs/TrialoftheTitans/wiki/Known-Issues) - **Iteration 6**
 * [Site Setup](https://github.com/revaturelabs/TrialoftheTitans/wiki/Site-Setup) - **Iteration 6**
 * <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" /> [Data Factory Implementation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Data-Factory-Implementation) - **Iteration 6**
-* [D3](https://github.com/revaturelabs/TrialoftheTitans/wiki/Setting-Up-D3-in-LWC)
+* [D3](https://github.com/revaturelabs/TrialoftheTitans/wiki/Setting-Up-D3-in-LWC) - **Iteration 9**
 
 ***
 

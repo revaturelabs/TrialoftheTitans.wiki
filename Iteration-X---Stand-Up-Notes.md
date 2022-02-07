@@ -1,2 +1,21 @@
 # Dec 6, 2021 Cohort
 ***
+## Feb 7, 2022
+### _**Documentation**_
+* _Working On_ : &emsp; PD1 Retake Prep, Took our Overall Quiz, Breaking into Documentation (What exists vs What we need)
+* _Roadblocks_ : &emsp;&nbsp; None Currently
+* _Continuing_ : &emsp;&ensp; Break down parts of Documentation to tackle, work on understanding the Current State of the Project. Conquer PD1
+
+### _**Code Team**_
+* _Working On_ : &emsp; Received P3 requirements, chose 2 project leads, discussed basic overview of P3, broke up into teams and chose team leads. 
+* _Roadblocks_ : &emsp;&nbsp; Was unable to push code from vscode to an org. Will also take awhile to go through and understand existing code
+* _Continuing_ : &emsp;&ensp; We plan to go through the code until we have a clear understanding of each component and how they fit into the big picture. Once code is understood we will split up into different teams and begin work on the necessary features
+
+### _**Data Model**_
+* _Working On_ : &emsp; Researching data model for Project 3.
+* _Roadblocks_ : &emsp;&nbsp;  We need to see  the actual implementation of the data model in Salesforce.org to ascertain the accuracy of the documentation. PD1 and prep, and Portfolio corrections.
+* _Continuing_ : &emsp;&ensp; Continue research on the data model and study PD1.
+
+
+***
+## Feb 8, 2022

@@ -16,6 +16,9 @@
 * _Roadblocks_ : &emsp;&nbsp; We need to see  the actual implementation of the data model in Salesforce.org to ascertain the accuracy of the documentation. PD1 and prep, and Portfolio corrections.
 * _Continuing_ : &emsp;&ensp; Continue research on the data model and study PD1.
 
-
+### _**Github**_
+* _Working On_ : &emsp; Deploying the SFDX project to a new org (I have a Dev Ed trial now)
+* _Roadblocks_ : &emsp;&nbsp; We need to see an actual org in place to really understand how the project will work
+* _Continuing_ : &emsp;&ensp; Going through the code and making sure deployment can occur smoothly and quickly
 ***
 ## Feb 8, 2022

@@ -13,7 +13,7 @@
 
 ### _**Data Model**_
 * _Working On_ : &emsp; Researching data model for Project 3.
-* _Roadblocks_ : &emsp;&nbsp;  We need to see  the actual implementation of the data model in Salesforce.org to ascertain the accuracy of the documentation. PD1 and prep, and Portfolio corrections.
+* _Roadblocks_ : &emsp;&nbsp; We need to see  the actual implementation of the data model in Salesforce.org to ascertain the accuracy of the documentation. PD1 and prep, and Portfolio corrections.
 * _Continuing_ : &emsp;&ensp; Continue research on the data model and study PD1.
 
 

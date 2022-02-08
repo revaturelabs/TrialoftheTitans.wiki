@@ -22,3 +22,24 @@
 * _Continuing_ : &emsp;&ensp; Going through the code and making sure deployment can occur smoothly and quickly
 ***
 ## Feb 8, 2022
+### _**Documentation**_
+* _Working On_ : &emsp; QC & PD1 Studying. Getting an initial breakdown at the state of the Project, in particular what we need to work with
+* _Roadblocks_ : &emsp;&nbsp; Getting current Project Packages to our own Dev Environments
+* _Continuing_ : &emsp;&ensp; Dive deeper into the meat of the Documentation. Visualize the current Project to understand what needs to be done for Feature Development.
+
+### _**Code Team**_
+* _Working On_ : &emsp; Cumulative QC, PD1 study, reviewing p3 code to form an understanding of the big picture and determine the steps needed to fulfill project requirements
+* _Roadblocks_ : &emsp;&nbsp; Code needs adjustment in order to deploy to an org
+* _Continuing_ : &emsp;&ensp; Continue reviewing code and form an outline of components necessary to complete project requirements
+
+### _**Data Model**_
+* _Working On_ : &emsp; Continuing research the documentation of the data model. Working on PD1 prep.
+* _Roadblocks_ : &emsp;&nbsp; None
+* _Continuing_ : &emsp;&ensp; Pushing packages into Salesforce. org in order to view the schema builder, relationships, objects, and fields.
+
+### _**Github**_
+* _Working On_ : &emsp; Following the package deployment procedure to ensure thoroughness.
+* _Roadblocks_ : &emsp;&nbsp; Minor issues discovered when attempting package deployment.
+* _Continuing_ : &emsp;&ensp; Resolve package deployment issues and assist cohort in successful installation of project features.
+***
+## Feb 9, 2022

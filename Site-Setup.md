@@ -1,3 +1,7 @@
+#Iteration 10 Update
+
+Hero profile is not used as member for Site
+
 # Iteration 9 Update
 
 * Before Pushing to a scratch org create an experience cloud website. Then you can push all packages to org. DO NOT CHANGE PACKAGE ORDER.

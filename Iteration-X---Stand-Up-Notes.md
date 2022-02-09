@@ -44,7 +44,7 @@
 ***
 ## Feb 9, 2022
 
-_**Overall Plan**_ : Planning to Wrap up the Review portion of the Project, get some actionable ideas for starting Feature Development.
+_**Overall Plan**_ : Planning to Wrap up the Review portion of the Project, get some actionable ideas for starting Feature Development. Next steps as a whole team are team restructuring to begin feature development.
 
 ### _**Documentation**_
 * _Working On_ : &emsp; Found the key components to start work on Exams.

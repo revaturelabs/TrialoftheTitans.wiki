@@ -6,7 +6,7 @@
 * _Roadblocks_ : &emsp;&nbsp; None Currently
 * _Continuing_ : &emsp;&ensp; Break down parts of Documentation to tackle, work on understanding the Current State of the Project. Conquer PD1
 
-### _**Code Team**_
+### _**Code**_
 * _Working On_ : &emsp; Received P3 requirements, chose 2 project leads, discussed basic overview of P3, broke up into teams and chose team leads. 
 * _Roadblocks_ : &emsp;&nbsp; Was unable to push code from vscode to an org. Will also take awhile to go through and understand existing code
 * _Continuing_ : &emsp;&ensp; We plan to go through the code until we have a clear understanding of each component and how they fit into the big picture. Once code is understood we will split up into different teams and begin work on the necessary features
@@ -27,7 +27,7 @@
 * _Roadblocks_ : &emsp;&nbsp; Getting current Project Packages to our own Dev Environments
 * _Continuing_ : &emsp;&ensp; Dive deeper into the meat of the Documentation. Visualize the current Project to understand what needs to be done for Feature Development.
 
-### _**Code Team**_
+### _**Code**_
 * _Working On_ : &emsp; Cumulative QC, PD1 study, reviewing p3 code to form an understanding of the big picture and determine the steps needed to fulfill project requirements
 * _Roadblocks_ : &emsp;&nbsp; Code needs adjustment in order to deploy to an org
 * _Continuing_ : &emsp;&ensp; Continue reviewing code and form an outline of components necessary to complete project requirements
@@ -43,3 +43,21 @@
 * _Continuing_ : &emsp;&ensp; Resolve package deployment issues and assist cohort in successful installation of project features.
 ***
 ## Feb 9, 2022
+
+_**Overall Plan**_ : Planning to Wrap up the Review portion of the Project, get some actionable ideas for starting Feature Development.
+
+### _**Documentation**_
+* _Working On_ : &emsp; Found the key components to start work on Exams.
+* _Roadblocks_ : &emsp;&nbsp; Besides the messy nature of the Documentation, none currently.
+* _Continuing_ : &emsp;&ensp; Deep dive into the specific Components we found, so we can plan out feature development.
+
+### _**Code**_
+* _Working On_ : &emsp; reviewing p3 code to form an understanding of the big picture and determine the steps needed to fulfill project requirements, some of us were able to get the experience site up and running
+* _Roadblocks_ : &emsp;&nbsp; some people are still having trouble deploying the code or getting the site up and running
+* _Continuing_ : &emsp;&ensp; Continue reviewing code and form an outline of components necessary to complete project requirements
+
+### _**Data Model**_
+* _Working On_ : &emsp; Pushed Trial of the Titans package  into our orgs. Started discussion on the Exam hub of the data model
+* _Roadblocks_ : &emsp;&nbsp; None
+* _Continuing_ : &emsp;&ensp; Reach consensus on how the Exam hub looks and functions.
+***

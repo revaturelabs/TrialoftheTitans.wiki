@@ -63,7 +63,7 @@ _**Overall Plan**_ : Planning to Wrap up the Review portion of the Project, get 
 ***
 ## Feb 9, 2022
 
-_**Overall Plan**_ : Team re-structure, Moving to Feature Development. Dividing Team members into tasks, giving them an overview of what they need to work with as well as what needs to be done to meet requirements. **Critical Update** Re-evaluated Experience Site, Identified Correct Current Implementation, Isolated Deprecated information from before.
+_**Overall Plan**_ : Team re-structure, Moving to Feature Development. Dividing Team members into tasks, giving them an overview of what they need to work with as well as what needs to be done to meet requirements. **Critical Update** ) Re-evaluated Experience Site, Identified Correct Current Implementation, Isolated Deprecated information from before.
 
 ### _**Titan Hub**_
 * _Working On_ : &emsp; Wrapped up Review, Assigned Task Teams

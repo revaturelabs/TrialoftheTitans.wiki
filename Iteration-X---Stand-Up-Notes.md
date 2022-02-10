@@ -61,3 +61,22 @@ _**Overall Plan**_ : Planning to Wrap up the Review portion of the Project, get 
 * _Roadblocks_ : &emsp;&nbsp; None
 * _Continuing_ : &emsp;&ensp; Reach consensus on how the Exam hub looks and functions.
 ***
+## Feb 9, 2022
+
+_**Overall Plan**_ : Team re-structure, Moving to Feature Development. Dividing Team members into tasks, giving them an overview of what they need to work with as well as what needs to be done to meet requirements. **Critical Update** Re-evaluated Experience Site, Identified Correct Current Implementation, Isolated Deprecated information from before.
+
+### _**Titan Hub**_
+* _Working On_ : &emsp; Wrapped up Review, Assigned Task Teams
+* _Roadblocks_ : &emsp;&nbsp; We had the Wrong Site Setup
+* _Continuing_ : &emsp;&ensp; Tasks ) Assemble Sub Components, Identify Missing/Incomplete Requirements
+
+### _**Hero Hub**_
+* _Working On_ : &emsp; Wrapped up Review, Assigned Task Teams
+* _Roadblocks_ : &emsp;&nbsp; We had the Wrong Site Setup
+* _Continuing_ : &emsp;&ensp; Tasks ) Navigation Functionality, Titan Overview Button, Advance Button
+
+### _**Exam Interview**_
+* _Working On_ : &emsp; Wrapped up Review, Assigned Task Teams
+* _Roadblocks_ : &emsp;&nbsp; We had the Wrong Site Setup
+* _Continuing_ : &emsp;&ensp; Tasks ) Ensure/Identify Functionality of Loading the Page, Ensure Loading of Questions, Evaluate/Brainstorm Score Tracking
+***

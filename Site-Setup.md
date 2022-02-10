@@ -5,7 +5,7 @@
 * Do it again at: TrialoftheTitansPackage\aura\PageContainer.cmp and uncomment the code between lines 44 to 50
 * Re-push after doing so.
 
-# Iteration 6 Update
+# Deprecated - Iteration 6 Update 
 
 Complete Development environment setup first.
 

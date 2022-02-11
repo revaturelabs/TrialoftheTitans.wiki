@@ -80,3 +80,22 @@ _**Overall Plan**_ : Team re-structure, Moving to Feature Development. Dividing 
 * _Roadblocks_ : &emsp;&nbsp; We had the Wrong Site Setup
 * _Continuing_ : &emsp;&ensp; Tasks ) Ensure/Identify Functionality of Loading the Page, Ensure Loading of Questions, Evaluate/Brainstorm Score Tracking
 ***
+## Feb 11, 2022
+
+_**Overall Plan**_ : Shifted into new Teams, organized our game plan for initial development, our plan to create thorough, current documentation, and discussed tasks per team and what needs to be communicated cross teams.
+
+### _**Titan Hub**_
+* _Working On_ : &emsp; Assembled the previous iteration's Titan Hub sub-components, laid out the plan for Path to Titan.
+* _Roadblocks_ : &emsp;&nbsp; Formatting the video element in our Data for the Video Recordings section.
+* _Continuing_ : &emsp;&ensp; Start developing the Path to Titan component, Create a container, and start designing functionality.
+
+### _**Hero Hub**_
+* _Working On_ : &emsp; Setting up an test org and discerning which lightning navigation reference we have to use
+* _Roadblocks_ : &emsp;&nbsp; discerning whether to we need to make a site page or call the components directly
+* _Continuing_ : &emsp;&ensp; continuing to research what how to implement the navigation with Aura and LWC with herohub and titanhub
+
+### _**Exam Interview**_
+* _Working On_ : &emsp; Recognized how existing code pulled data from salesforce and identified several issues in the code. Identified how the data model pertains to our portion of the project. Also listed current components as well as several components we need to add and how to implement them
+* _Roadblocks_ : &emsp;&nbsp; None currently
+* _Continuing_ : &emsp;&ensp; We will be fixing current components as well as creating our new ones
+***

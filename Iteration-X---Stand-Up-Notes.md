@@ -99,3 +99,22 @@ _**Overall Plan**_ : Shifted into new Teams, organized our game plan for initial
 * _Roadblocks_ : &emsp;&nbsp; None currently
 * _Continuing_ : &emsp;&ensp; We will be fixing current components as well as creating our new ones
 ***
+## Feb 14, 2022
+
+_**Overall Plan**_ : Post Sprint Meeting this morning, review first week's progress. Evaluate the state of the teams, and what tasks need to be assigned or adjusted.
+
+### _**Titan Hub**_
+* _Working On_ : &emsp; Developed Initial component for Path to Titan, with basic layout and means of pulling appropriate data.
+* _Roadblocks_ : &emsp;&nbsp; We seem to have more people than tasks for our sub-team.
+* _Continuing_ : &emsp;&ensp; Continue Development on Path to Titan (buttons, CSS, etc)
+
+### _**Hero Hub**_
+* _Working On_ : &emsp; Finished with page navigation. Working on getting and passing the ID of the next exam.
+* _Roadblocks_ : &emsp;&nbsp; Some minor errors in the Experience Builder Site
+* _Continuing_ : &emsp;&ensp; Resolve errors, complete Exam ID passing, check functionality of the Progress Bar
+
+### _**Exam Interview**_
+* _Working On_ : &emsp; We got question randomization to work, started work on various components needed
+* _Roadblocks_ : &emsp;&nbsp; none currently
+* _Continuing_ : &emsp;&ensp; continue to work on various components and fit them together
+***

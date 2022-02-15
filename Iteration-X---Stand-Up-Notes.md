@@ -118,3 +118,22 @@ _**Overall Plan**_ : Post Sprint Meeting this morning, review first week's progr
 * _Roadblocks_ : &emsp;&nbsp; none currently
 * _Continuing_ : &emsp;&ensp; continue to work on various components and fit them together
 ***
+## Feb 15, 2022
+
+_**Overall Plan**_ : Shift some people around, fill out teams and other tasks as needed. Begin planning merges and full interaction for later in the week. Begin side tasks like documentation, styling, and cleaning up some deprecated code.
+
+### _**Titan Hub**_
+* _Working On_ : &emsp; Dynamic list of Exams, color-coded on Path To Titan, Updated Button Styling
+* _Roadblocks_ : &emsp;&nbsp; None Currently
+* _Continuing_ : &emsp;&ensp; Apex Testing, Styling, Compile/Pass along Documentation notes
+
+### _**Hero Hub**_
+* _Working On_ : &emsp; Checking functionality of components.
+* _Roadblocks_ : &emsp;&nbsp; Code complete but currently untested.
+* _Continuing_ : &emsp;&ensp; Begin CSS Styling
+
+### _**Exam Interview**_
+* _Working On_ : &emsp; Still digging through existing code and getting it to work, and also working on our new components
+* _Roadblocks_ : &emsp;&nbsp; Buttons are a pain
+* _Continuing_ : &emsp;&ensp; Continue to work on our components and hopefully start piecing them together tomorrow
+***

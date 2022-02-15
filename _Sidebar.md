@@ -1,7 +1,8 @@
  
-       
+       https://github.com/revaturelabs/TrialoftheTitans/wiki/X-Home
 
-[**TRIAL OF THE TITANS** ](https://github.com/revaturelabs/TrialoftheTitans/wiki)    
+[**TRIAL OF THE TITANS** ](https://github.com/revaturelabs/TrialoftheTitans/wiki)
+├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/X-Home"><kbd>Home Page/kbd></a>     
 ├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Hero-Hub-Documentation"><kbd>HeroHubPackage</kbd></a>    
 │ &nbsp; ├<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Core-Package-Documentation"><kbd>CorePackage</kbd></a>  
 │ &nbsp; ├<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Documentation"><kbd>ExamPackage</kbd></a>     

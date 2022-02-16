@@ -137,3 +137,22 @@ _**Overall Plan**_ : Shift some people around, fill out teams and other tasks as
 * _Roadblocks_ : &emsp;&nbsp; Buttons are a pain
 * _Continuing_ : &emsp;&ensp; Continue to work on our components and hopefully start piecing them together tomorrow
 ***
+## Feb 16, 2022
+
+_**Overall Plan**_ : We shifted our resources into Documentation and coordinating CSS across our Pages, began outlining our Documentation, both what we want to write and how we want it organized. We also began coordinating our CSS and are about to begin the merging phase to start fully connecting our individual sections.
+
+### _**Titan Hub**_
+* _Working On_ : &emsp; Extracted Exam Id from our Dynamic list elements, Disabled Mouse interaction on Unassigned Exams
+* _Roadblocks_ : &emsp;&nbsp; None Currently
+* _Continuing_ : &emsp;&ensp; Coordinate CSS, Coordinate Merging to fully connect to the other pages
+
+### _**Exam Interview**_
+* _Working On_ : &emsp; Starting to integrate our components and making sure they work together. A few components still need finishing
+* _Roadblocks_ : &emsp;&nbsp; Getting our components to play nice with each other. SLDS is nice but still limits our options
+* _Continuing_ : &emsp;&ensp; Get our components to work together and also finish the components that still need finishing
+
+### _**Documentation**_
+* _Working On_ : &emsp; Completed the navigation functionality with the overview and advance button. Implemented some CSS to the wireframe
+* _Roadblocks_ : &emsp;&nbsp; Outlining what needs to be added to the documentation
+* _Continuing_ : &emsp;&ensp; Complete the CSS for the HeroHub page. Work on establishing proper documentation on the github wiki
+***

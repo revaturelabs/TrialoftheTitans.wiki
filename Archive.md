@@ -20,7 +20,6 @@ Directory of old / deprecated notes
 
 ### Iteration VI
 * [ Sprint 1 Retrospective ](https://github.com/revaturelabs/TrialoftheTitans/wiki/Iteration-6---Sprint-1:--Retrospective)
-* [ Sprint 2 Retrospective ](https://github.com/revaturelabs/TrialoftheTitans/wiki/Iteration-6---Sprint-2:--Retrospective)
 
 * [LWC Testing](https://github.com/revaturelabs/TrialoftheTitans/wiki/Sitewide-LWC-Testing-Coverage-Chart)
 

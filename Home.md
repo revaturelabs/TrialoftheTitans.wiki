@@ -13,7 +13,7 @@
 * [ Where are we at, what is next on the list ] 
 
 ### Data Modeling/Relationships
-* [Data Model](https://github.com/revaturelabs/TrialoftheTitans/wiki/Data-Model) - Jun 4 2021
+* [Data Model](https://github.com/revaturelabs/TrialoftheTitans/wiki/Data-Model)
 
 ### Technical Jargon
 * [D3 Implementation](https://github.com/revaturelabs/TrialoftheTitans/wiki/D3-Reference)

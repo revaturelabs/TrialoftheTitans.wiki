@@ -17,7 +17,7 @@
 
 ![Project Portfolio ERD](https://user-images.githubusercontent.com/95704756/154521698-6b7311aa-5cab-4432-b798-dae9d061c23a.png)
 
-# Suggestions for future projects
+# Suggestions For Future Projects
 
 ![Data Model Suggestion](https://user-images.githubusercontent.com/95704756/154524129-3d8ebea4-25b1-4e89-98b6-3e01c8f70417.png)
 
@@ -29,6 +29,7 @@
 *Iteration IX ERD
 ![ERD 9](https://user-images.githubusercontent.com/95704756/154524816-ebd2343f-de6a-499a-8488-ab85ee9fc1f3.JPG)
 
+*July 14 ERD 
 ![image](https://user-images.githubusercontent.com/75951060/120820093-3a251200-c522-11eb-9b96-6194393d02df.png)
 
 

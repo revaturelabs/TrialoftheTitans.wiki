@@ -1,10 +1,10 @@
 # Welcome to the TrialoftheTitans wiki!
 
 # Installation Instructions
-* [Development Environment Instructions](https://github.com/revaturelabs/TrialoftheTitans/wiki/Development-Environment-Instructions) (update)
+* [Development Environment Instructions](https://github.com/revaturelabs/TrialoftheTitans/wiki/Development-Environment-Instructions) (update, out-of-date)
 
 ### Site Setup
-* [Site Setup](https://github.com/revaturelabs/TrialoftheTitans/wiki/Site-Setup) (rewrite)
+* [Site Setup](https://github.com/revaturelabs/TrialoftheTitans/wiki/Site-Setup) (rewrite, out-of-date)
 
 ***
 
@@ -13,18 +13,17 @@
 * [ Where are we at, what is next on the list ] 
 
 ### Data Modeling/Relationships
-
-* [Package Object + Fields](https://github.com/revaturelabs/TrialoftheTitans/wiki/Package---Objects-&-Fields)
-* [Custom Objects](https://github.com/revaturelabs/TrialoftheTitans/wiki/Custom-Objects) - Jul 15 2021
-
 * [Data Model](https://github.com/revaturelabs/TrialoftheTitans/wiki/Data-Model) - Jun 4 2021
-* [Dependency Chart](https://github.com/revaturelabs/TrialoftheTitans/wiki/Dependency-Chart) - **Iteration 6**
 
 ### Technical Jargon
-* [Known Issues](https://github.com/revaturelabs/TrialoftheTitans/wiki/Known-Issues) - **Iteration 6**
-
-* [Data Factory Implementation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Data-Factory-Implementation) - **Iteration 6**
 * [D3 Implementation](https://github.com/revaturelabs/TrialoftheTitans/wiki/D3-Reference)
+
+### out-of-date
+* [Known Issues](https://github.com/revaturelabs/TrialoftheTitans/wiki/Known-Issues) - **Iteration 6**
+* [Data Factory Implementation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Data-Factory-Implementation) - **Iteration 6**
+* [Package Object + Fields](https://github.com/revaturelabs/TrialoftheTitans/wiki/Package---Objects-&-Fields)
+* [Custom Objects](https://github.com/revaturelabs/TrialoftheTitans/wiki/Custom-Objects) - Jul 15 2021
+* [Dependency Chart](https://github.com/revaturelabs/TrialoftheTitans/wiki/Dependency-Chart) - **Iteration 6**
 
 ***
 

@@ -35,7 +35,6 @@
 
 ### Package Documentation
 
-* [Code Assessment Package Docs](https://github.com/revaturelabs/TrialoftheTitans/wiki/Code-Assessment-Package-Documentation) - **Iteration 6**
 * [Core Package Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Core-Package-Documentation) - **Iteration 6**
 * [Exam Hub Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Documentation) - **Iteration 6**
 * [Hero Hub Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Hero-Hub-Documentation) - **Iteration 6**

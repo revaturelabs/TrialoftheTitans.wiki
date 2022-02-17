@@ -43,12 +43,11 @@
 * [Mock Interview Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Mock-Interview) - **Iteration 6**
 * [Exam Question Flag Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Question-Flag-Documentation) - **Iteration 8**
 
+***
 
 ### Package Supplemental
 
 * [Package-Based Development Rundown](https://github.com/revaturelabs/TrialoftheTitans/wiki/Package-Based-Development-Rundown) - June 4 2021
-
-***
 
 ## Styling Standards
 - [Apex Style Guide](https://hackmd.io/-PO2OOr1Q3ipaWF4rLBnlg) - May 2021

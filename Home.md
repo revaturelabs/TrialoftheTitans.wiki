@@ -22,7 +22,7 @@
 * [Known Issues](https://github.com/revaturelabs/TrialoftheTitans/wiki/Known-Issues) - **Iteration 6**
 * [Data Factory Implementation (Do not archive belongs to Trial of The Titans package)](https://github.com/revaturelabs/TrialoftheTitans/wiki/Data-Factory-Implementation) - **Iteration 6**
 * [Package Object + Fields (In Package Information is outdated, can be archived)](https://github.com/revaturelabs/TrialoftheTitans/wiki/Package---Objects-&-Fields)
-* [Custom Objects (In package info outdated, needs revision, & must be placed in Data Model](https://github.com/revaturelabs/TrialoftheTitans/wiki/Custom-Objects) - Jul 15 2021
+* [Custom Objects (In package info outdated, needs revision, & must be placed in Data Model)](https://github.com/revaturelabs/TrialoftheTitans/wiki/Custom-Objects) - Jul 15 2021
 * [Dependency Chart](https://github.com/revaturelabs/TrialoftheTitans/wiki/Dependency-Chart) - **Iteration 6**
 
 ***

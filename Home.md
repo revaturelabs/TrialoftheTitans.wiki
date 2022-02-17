@@ -24,7 +24,7 @@
 * [Known Issues](https://github.com/revaturelabs/TrialoftheTitans/wiki/Known-Issues) - **Iteration 6**
 * [Site Setup](https://github.com/revaturelabs/TrialoftheTitans/wiki/Site-Setup) - **Iteration 6**
 * [Data Factory Implementation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Data-Factory-Implementation) - **Iteration 6**
-* [D3](https://github.com/revaturelabs/TrialoftheTitans/wiki/Setting-Up-D3-in-LWC) - **Iteration 9**
+* [D3 Implementation](https://github.com/revaturelabs/TrialoftheTitans/wiki/D3-Reference)
 
 ***
 

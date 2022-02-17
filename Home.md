@@ -62,4 +62,4 @@
 
 ***
 
-###  <center>[Archive](https://github.com/revaturelabs/TrialoftheTitans/wiki/Archive)</center>
+###  <p align="center">[Archive](https://github.com/revaturelabs/TrialoftheTitans/wiki/Archive)</p>

@@ -156,3 +156,17 @@ _**Overall Plan**_ : We shifted our resources into Documentation and coordinatin
 * _Roadblocks_ : &emsp;&nbsp; Outlining what needs to be added to the documentation
 * _Continuing_ : &emsp;&ensp; Complete the CSS for the HeroHub page. Work on establishing proper documentation on the github wiki
 ***
+## Feb 17, 2022
+
+_**Overall Plan**_ : Titan Hub and Hero Hub have completed their potions of the requirements, need branch merging to connect functionality and ensure a working solution. Documentation plan is in the works, CSS is being coordinated. Plan for today : Prep if not begin merging branches, Start creating our organized documentation layout, fill out specific documentation details, get Exam functionality ready to merge.
+
+### _**Exam Interview**_
+* _Working On_ : &emsp; We got exam overview working 100%, got exam header started. Still working on 3 of our buttons
+* _Roadblocks_ : &emsp;&nbsp; Exam overview was not receiving the array but that was fixed. Question flagging is not working properly
+* _Continuing_ : &emsp;&ensp; Finish our flag, mark for review, and submit buttons and polish the combined component
+
+### _**Documentation**_
+* _Working On_ : &emsp; Completed our Iterations ERD
+* _Roadblocks_ : &emsp;&nbsp; None
+* _Continuing_ : &emsp;&ensp; Add our documentation the github wiki pages, the CSS for the HeroHub page is nearly completed
+***

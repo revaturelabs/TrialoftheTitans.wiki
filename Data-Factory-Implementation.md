@@ -1,11 +1,10 @@
-Step 1: Open Dev Console
+###Step 1: Open Dev Console
 
-Step 2: Go to Debug —> Open Execute Anonymous Window 
+### Step 2: Go to Debug —> Open Execute Anonymous Window 
 
-Step 3: Enter any of the data factories:
+### Step 3: Enter any of the data factories:
  
-* <details><summary>ExamDataFactory1.dataFactory(String, String, Integer, Integer); </summary> 
-* Account, Titan__c, Exam__c, Exam_Result__c, Question_Pool__c, Exam_Pool_Assignment__c, Exam_Question__c, Hero_Answer__c, Question_Assignment__c, Question_Flow_Helper__c </details>
+* <details><summary>ExamDataFactory1.dataFactory(String, String, Integer, Integer); </summary>Account, Titan__c, Exam__c, Exam_Result__c, Question_Pool__c, Exam_Pool_Assignment__c, Exam_Question__c, Hero_Answer__c, Question_Assignment__c, Question_Flow_Helper__c </details>
 
 * <details><summary>HeroHubDataFactory.dataFactory();</summary>Job__c, Certification__c, Education__c, Experience__c</details>
 
@@ -15,4 +14,4 @@ Step 3: Enter any of the data factories:
 
 * <details><summary>TitanDataFactory.dataFactory();</summary> Titan__c</details>
 
-Step 4: Click Execute 
+### Step 4: Click Execute 

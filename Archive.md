@@ -30,6 +30,7 @@ Directory of old / deprecated notes
 ### Iteration VIII
 * [ ? ](https://github.com/revaturelabs/TrialoftheTitans/wiki/Iteration-VIII)
 * [LWC Conversion Notes](https://github.com/revaturelabs/TrialoftheTitans/wiki/LWC-Conversion-Notes-(Iteration-8))
+* [LWC Conversion](https://github.com/revaturelabs/TrialoftheTitans/wiki/Sitewide-LWC-Functionality-Chart)
 
 
 

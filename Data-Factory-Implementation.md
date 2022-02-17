@@ -1,4 +1,4 @@
-## Last Updated By: Iteration 6 (Do not archive belongs to Trial of The Titans package)
+## Last Updated By: Iteration 6
 Reformatted by: Iteration 10
 
 

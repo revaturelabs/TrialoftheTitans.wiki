@@ -6,8 +6,6 @@ Directory of old / deprecated notes
 * [Future Implementations from Iteration I](https://github.com/revaturelabs/TrialoftheTitans/wiki/Future-Implementations-from-Iteration-I)
 * [Titan Team Standup Notes](https://github.com/revaturelabs/TrialoftheTitans/wiki/Titan-Team-Standup-Notes---Week-9)
 * [Package Object + Fields](https://github.com/revaturelabs/TrialoftheTitans/wiki/Package---Objects-&-Fields)
-<br />
-Note: Package Object + Fields page was not updated in Iteration II, but seems to be included in the Custom Object page.
 
 ### Iteration II
 
@@ -24,6 +22,8 @@ Note: Package Object + Fields page was not updated in Iteration II, but seems to
 ### Iteration V
 
 ### Iteration VI
+* [ Sprint 1 Retrospective ] (https://github.com/revaturelabs/TrialoftheTitans/wiki/Iteration-6---Sprint-1:--Retrospective)
+* [ Sprint 2 Retrospective ] (https://github.com/revaturelabs/TrialoftheTitans/wiki/Iteration-6---Sprint-2:--Retrospective)
 
 ### Iteration VIII
 * [ ? ] (https://github.com/revaturelabs/TrialoftheTitans/wiki/Iteration-VIII)
@@ -31,6 +31,4 @@ Note: Package Object + Fields page was not updated in Iteration II, but seems to
 ### Iteration IX
 
 ### Iteration X
-(Current)
-
 * [Stand-Up Notes] (https://github.com/revaturelabs/TrialoftheTitans/wiki/Iteration-X---Stand-Up-Notes)

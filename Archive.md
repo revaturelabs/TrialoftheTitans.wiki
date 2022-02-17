@@ -9,7 +9,6 @@ Directory of old / deprecated notes
 
 ### Iteration II
 
-* [Future Implementations from Iteration II](https://github.com/revaturelabs/TrialoftheTitans/wiki/Future-Implementations---Iteration-II)
 * [D3 Reference](https://github.com/revaturelabs/TrialoftheTitans/wiki/D3-Reference)
 
 ### Iteration III

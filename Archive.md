@@ -22,13 +22,13 @@ Directory of old / deprecated notes
 ### Iteration V
 
 ### Iteration VI
-* [ Sprint 1 Retrospective ] (https://github.com/revaturelabs/TrialoftheTitans/wiki/Iteration-6---Sprint-1:--Retrospective)
-* [ Sprint 2 Retrospective ] (https://github.com/revaturelabs/TrialoftheTitans/wiki/Iteration-6---Sprint-2:--Retrospective)
+* [ Sprint 1 Retrospective ](https://github.com/revaturelabs/TrialoftheTitans/wiki/Iteration-6---Sprint-1:--Retrospective)
+* [ Sprint 2 Retrospective ](https://github.com/revaturelabs/TrialoftheTitans/wiki/Iteration-6---Sprint-2:--Retrospective)
 
 * [LWC Testing](https://github.com/revaturelabs/TrialoftheTitans/wiki/Sitewide-LWC-Testing-Coverage-Chart)
 
 ### Iteration VIII
-* [ ? ] (https://github.com/revaturelabs/TrialoftheTitans/wiki/Iteration-VIII)
+* [ ? ](https://github.com/revaturelabs/TrialoftheTitans/wiki/Iteration-VIII)
 * [LWC Conversion Notes](https://github.com/revaturelabs/TrialoftheTitans/wiki/LWC-Conversion-Notes-(Iteration-8))
 
 
@@ -36,4 +36,4 @@ Directory of old / deprecated notes
 ### Iteration IX
 
 ### Iteration X
-* [Stand-Up Notes] (https://github.com/revaturelabs/TrialoftheTitans/wiki/Iteration-X---Stand-Up-Notes)
+* [Stand-Up Notes](https://github.com/revaturelabs/TrialoftheTitans/wiki/Iteration-X---Stand-Up-Notes)

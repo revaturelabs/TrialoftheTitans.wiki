@@ -45,7 +45,7 @@
 
 ***
 
-### Package Supplemental
+## Package Supplemental
 
 * [Package-Based Development Rundown](https://github.com/revaturelabs/TrialoftheTitans/wiki/Package-Based-Development-Rundown) - June 4 2021
 

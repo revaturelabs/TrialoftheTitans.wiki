@@ -8,5 +8,6 @@ Mock Interview Additions
 Project Additions - All relationships are Lookup relationships
 ![Project ERD](https://media.discordapp.net/attachments/864177677514702848/864932688363651112/P3_Team3_Project_ERD.png)
 
+July 14 ERD 
 ![image](https://user-images.githubusercontent.com/75951060/120820093-3a251200-c522-11eb-9b96-6194393d02df.png)
 

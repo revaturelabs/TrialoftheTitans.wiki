@@ -117,7 +117,7 @@ Description: This nested component should display the skills related to the Tita
 3. Visual Studio Code
 4. Figma
 
-# Style Standards
+# Style Standards (Remove Section)
 [Apex Style Guide](https://hackmd.io/-PO2OOr1Q3ipaWF4rLBnlg)
 <br/>
 [Aura Components Style Guide](https://hackmd.io/_8Xio2EFQTCH40d6IbsCCQ)

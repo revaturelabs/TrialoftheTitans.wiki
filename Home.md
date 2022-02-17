@@ -1,5 +1,10 @@
 # Welcome to the TrialoftheTitans wiki!
 
+# Installation Instructions
+
+### Site Setup
+
+
 ***
 
 ## General Documentation
@@ -24,6 +29,10 @@
 ***
 
 ## Package Overview
+* Trial of the Titans Package
+  * Chart Package
+  * Hero Hub Package
+  * Titan Hub Package
 
 ### Package Documentation
 

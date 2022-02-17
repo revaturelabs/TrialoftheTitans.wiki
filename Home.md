@@ -1,9 +1,10 @@
 # Welcome to the TrialoftheTitans wiki!
 
 # Installation Instructions
+* [Development Environment Instructions](https://github.com/revaturelabs/TrialoftheTitans/wiki/Development-Environment-Instructions) (update)
 
 ### Site Setup
-
+* [Site Setup](https://github.com/revaturelabs/TrialoftheTitans/wiki/Site-Setup) (rewrite)
 
 ***
 
@@ -20,9 +21,8 @@
 * [Dependency Chart](https://github.com/revaturelabs/TrialoftheTitans/wiki/Dependency-Chart) - **Iteration 6**
 
 ### Technical Jargon
-* [Development Environment Instructions](https://github.com/revaturelabs/TrialoftheTitans/wiki/Development-Environment-Instructions) - **Iteration 6**
 * [Known Issues](https://github.com/revaturelabs/TrialoftheTitans/wiki/Known-Issues) - **Iteration 6**
-* [Site Setup](https://github.com/revaturelabs/TrialoftheTitans/wiki/Site-Setup) - **Iteration 6**
+
 * [Data Factory Implementation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Data-Factory-Implementation) - **Iteration 6**
 * [D3 Implementation](https://github.com/revaturelabs/TrialoftheTitans/wiki/D3-Reference)
 

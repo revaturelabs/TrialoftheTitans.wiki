@@ -3,11 +3,10 @@ Directory of old / deprecated notes
 (in progress>
 
 ### Iteration I 
-* [Titan Team Standup Notes](https://github.com/revaturelabs/TrialoftheTitans/wiki/Titan-Team-Standup-Notes---Week-9)
+* n/a
 
 ### Iteration II
-
-* [D3 Reference](https://github.com/revaturelabs/TrialoftheTitans/wiki/D3-Reference)
+* n/a
 
 ### Iteration III
 

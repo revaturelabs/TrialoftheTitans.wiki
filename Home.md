@@ -8,16 +8,17 @@
 
 ### Data Modeling/Relationships
 
+* [Package Object + Fields](https://github.com/revaturelabs/TrialoftheTitans/wiki/Package---Objects-&-Fields)
 * [Custom Objects](https://github.com/revaturelabs/TrialoftheTitans/wiki/Custom-Objects) - Jul 15 2021
+
 * [Data Model](https://github.com/revaturelabs/TrialoftheTitans/wiki/Data-Model) - Jun 4 2021
-* <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" /> [Dependency Chart](https://github.com/revaturelabs/TrialoftheTitans/wiki/Dependency-Chart) - **Iteration 6**
-* [Entity Relationship Diagram](https://github.com/revaturelabs/TrialoftheTitans/wiki/Entity-Relationship-Diagram) - Jul 14 2021
+* [Dependency Chart](https://github.com/revaturelabs/TrialoftheTitans/wiki/Dependency-Chart) - **Iteration 6**
 
 ### Technical Jargon
-* <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" /> [Development Environment Instructions](https://github.com/revaturelabs/TrialoftheTitans/wiki/Development-Environment-Instructions) - **Iteration 6**
-* <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" /> [Known Issues](https://github.com/revaturelabs/TrialoftheTitans/wiki/Known-Issues) - **Iteration 6**
+* [Development Environment Instructions](https://github.com/revaturelabs/TrialoftheTitans/wiki/Development-Environment-Instructions) - **Iteration 6**
+* [Known Issues](https://github.com/revaturelabs/TrialoftheTitans/wiki/Known-Issues) - **Iteration 6**
 * [Site Setup](https://github.com/revaturelabs/TrialoftheTitans/wiki/Site-Setup) - **Iteration 6**
-* <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" /> [Data Factory Implementation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Data-Factory-Implementation) - **Iteration 6**
+* [Data Factory Implementation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Data-Factory-Implementation) - **Iteration 6**
 * [D3](https://github.com/revaturelabs/TrialoftheTitans/wiki/Setting-Up-D3-in-LWC) - **Iteration 9**
 
 ***
@@ -26,15 +27,15 @@
 
 ### Package Documentation
 
-* <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" /> [Code Assessment Package Docs](https://github.com/revaturelabs/TrialoftheTitans/wiki/Code-Assessment-Package-Documentation) - **Iteration 6**
-* <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" /> [Core Package Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Core-Package-Documentation) - **Iteration 6**
-* <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" /> [Exam Hub Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Documentation) - **Iteration 6**
-* <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" /> [Hero Hub Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Hero-Hub-Documentation) - **Iteration 6**
-* <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" /> [QC Hub + Interview Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Documentation) - **Iteration 6**
-* <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" /> [Titans Team Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Titans-Team-Documentation) - **Iteration 6**
-* <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" />[Trainer Hub + Cohort Page Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Trainer-Hub-(Oracle-Hub)-and-Cohort-Page-Documentation)   - **Iteration 6**
-* <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" /> [Mock Interview Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Mock-Interview) - **Iteration 6**
-* <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" /> [Exam Question Flag Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Question-Flag-Documentation) - **Iteration 8**
+* [Code Assessment Package Docs](https://github.com/revaturelabs/TrialoftheTitans/wiki/Code-Assessment-Package-Documentation) - **Iteration 6**
+* [Core Package Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Core-Package-Documentation) - **Iteration 6**
+* [Exam Hub Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Documentation) - **Iteration 6**
+* [Hero Hub Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Hero-Hub-Documentation) - **Iteration 6**
+* [QC Hub + Interview Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Documentation) - **Iteration 6**
+* [Titans Team Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Titans-Team-Documentation) - **Iteration 6**
+* [Trainer Hub + Cohort Page Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Trainer-Hub-(Oracle-Hub)-and-Cohort-Page-Documentation)   - **Iteration 6**
+* [Mock Interview Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Mock-Interview) - **Iteration 6**
+* [Exam Question Flag Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Question-Flag-Documentation) - **Iteration 8**
 
 
 ### Package Supplemental

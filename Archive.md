@@ -3,7 +3,6 @@ Directory of old / deprecated notes
 (in progress>
 
 ### Iteration I 
-* [Future Implementations from Iteration I](https://github.com/revaturelabs/TrialoftheTitans/wiki/Future-Implementations-from-Iteration-I)
 * [Titan Team Standup Notes](https://github.com/revaturelabs/TrialoftheTitans/wiki/Titan-Team-Standup-Notes---Week-9)
 
 ### Iteration II

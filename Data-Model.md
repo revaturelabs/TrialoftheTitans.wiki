@@ -1,4 +1,4 @@
-**# Iteration X Data Model & ERD Updates**
+# Iteration X Data Model & ERD Updates
 * The Trial of the Titans ERD has been updated based on the data model found in the current iteration's   schema builder.
 * For convenience we divided the ERD into six different parts (Exam, Certification, Mock Interview, QC, Project & Portfolio, and Titan Core).
 * Objects with light green color indicate overlap between ERDs.
@@ -17,7 +17,7 @@
 
 ![Project Portfolio ERD](https://user-images.githubusercontent.com/95704756/154521698-6b7311aa-5cab-4432-b798-dae9d061c23a.png)
 
-**# Suggestions for future projects**
+# **# Suggestions for future projects**
 
 ![Data Model Suggestion](https://user-images.githubusercontent.com/95704756/154524129-3d8ebea4-25b1-4e89-98b6-3e01c8f70417.png)
 

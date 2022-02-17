@@ -35,7 +35,6 @@
 
 ### Package Documentation
 
-* [Core Package Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Core-Package-Documentation) - **Iteration 6**
 * [Exam Hub Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Documentation) - **Iteration 6**
 * [Hero Hub Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Hero-Hub-Documentation) - **Iteration 6**
 * [QC Hub + Interview Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Documentation) - **Iteration 6**

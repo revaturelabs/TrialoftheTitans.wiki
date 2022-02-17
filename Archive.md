@@ -29,7 +29,7 @@ Directory of old / deprecated notes
 * [LWC Conversion](https://github.com/revaturelabs/TrialoftheTitans/wiki/Sitewide-LWC-Functionality-Chart)
 
 ### Iteration IX
-* n/a
+* [ERD](https://github.com/revaturelabs/TrialoftheTitans/wiki/*Iteration-IX-ERD)
 
 ### Iteration X
 * [Stand-Up Notes](https://github.com/revaturelabs/TrialoftheTitans/wiki/Iteration-X---Stand-Up-Notes)

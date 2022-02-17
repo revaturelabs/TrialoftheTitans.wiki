@@ -9,14 +9,14 @@ Directory of old / deprecated notes
 * n/a
 
 ### Iteration III
-
-* [Stand-Up Notes](https://github.com/revaturelabs/TrialoftheTitans/wiki/Iteration-III---Stand-Up-Notes)
 * [Mock Interview](https://github.com/revaturelabs/TrialoftheTitans/wiki/Mock-Interview)
 * [Entity Relationship Diagram](https://github.com/revaturelabs/TrialoftheTitans/wiki/Entity-Relationship-Diagram)
 
 ### Iteration IV
+* n/a 
 
 ### Iteration V
+* n/a
 
 ### Iteration VI
 * [ Sprint 1 Retrospective ](https://github.com/revaturelabs/TrialoftheTitans/wiki/Iteration-6---Sprint-1:--Retrospective)
@@ -29,9 +29,8 @@ Directory of old / deprecated notes
 * [LWC Conversion Notes](https://github.com/revaturelabs/TrialoftheTitans/wiki/LWC-Conversion-Notes-(Iteration-8))
 * [LWC Conversion](https://github.com/revaturelabs/TrialoftheTitans/wiki/Sitewide-LWC-Functionality-Chart)
 
-
-
 ### Iteration IX
+* n/a
 
 ### Iteration X
 * [Stand-Up Notes](https://github.com/revaturelabs/TrialoftheTitans/wiki/Iteration-X---Stand-Up-Notes)

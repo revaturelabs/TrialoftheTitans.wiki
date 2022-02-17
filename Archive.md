@@ -5,7 +5,6 @@ Directory of old / deprecated notes
 ### Iteration I 
 * [Future Implementations from Iteration I](https://github.com/revaturelabs/TrialoftheTitans/wiki/Future-Implementations-from-Iteration-I)
 * [Titan Team Standup Notes](https://github.com/revaturelabs/TrialoftheTitans/wiki/Titan-Team-Standup-Notes---Week-9)
-* [Package Object + Fields](https://github.com/revaturelabs/TrialoftheTitans/wiki/Package---Objects-&-Fields)
 
 ### Iteration II
 
@@ -15,6 +14,7 @@ Directory of old / deprecated notes
 
 * [Stand-Up Notes](https://github.com/revaturelabs/TrialoftheTitans/wiki/Iteration-III---Stand-Up-Notes)
 * [Mock Interview](https://github.com/revaturelabs/TrialoftheTitans/wiki/Mock-Interview)
+* [Entity Relationship Diagram](https://github.com/revaturelabs/TrialoftheTitans/wiki/Entity-Relationship-Diagram)
 
 ### Iteration IV
 

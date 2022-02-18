@@ -211,25 +211,21 @@ _Required In: Exam, Hero Hub_
 | Relationship Name  | Child Object    | Field               |
 |--------------------|-----------------|---------------------|
 
-## Coding Assessment (Coding_Assessment__c)
+## **Coding Assessment (Coding_Assessment__c)**
 
 | Label            | API Name        | Data Type       		   | In Package      |
 |------------------|-----------------|-----------------------------|-----------------|
+|Coding Assessment Name| Name        | Text(80), auto number, required |             |
 |Titan             |Titan__c          |Lookup(Titan)               |_ExamHub_        |
-| Percent Passed | Percent_Passed__c | Formula(Percent) | ExamHub |
-| Passed | Passed__c | Roll-Up Summary(COUNT Hero Apex Test Result) | ExamHub |
-| Failed | Failed__c | Roll-Up Summary(COUNT Hero Apex Test Result) | ExamHub |
+| Percent Passed   | Percent_Passed__c| Formula, Percent(18,2)     | _ExamHub_       |
+| Passed           | Passed__c | Roll-Up Summary(COUNT Hero Apex Test Result), double(18,0) | _ExamHub_      |
+| Failed           | Failed__c | Roll-Up Summary(COUNT Hero Apex Test Result), double(18,0) | _ExamHub_      |
 
-## QC Flag
-### API Name: QC_Flag__c
+| Relationship Name  | Child Object    | Field               |
+|--------------------|-----------------|---------------------|
+|Hero_Apex_Test_Results__r|	Hero_Apex_Test_Result__c |	Coding_Assessment__c |
 
-### Required Fields
-
-|Label|API Name|Data Type|In Package|
-|-|-|-|-|
-|N/A|
-
-### Optional Fields
+## QC Flag (QC_Flag__c)
 
 | Label | API Name | Data Type | In Package |
 |-|-|-|-|

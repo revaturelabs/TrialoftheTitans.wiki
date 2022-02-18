@@ -1,5 +1,7 @@
 # Iteration X (New)
 ***
+## Hero Hub Aura Component Documentation
+## Notes
 
 #  Previous Iterations
 ***

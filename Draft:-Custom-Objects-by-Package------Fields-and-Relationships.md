@@ -158,7 +158,7 @@ _Required In: Exam, Hero Hub_
 | Is Active              | ?                         | Checkbox            | _Exam Question Flag Package_ |
 | isFlagged              | isFlagged__c              | Checkbox            | _Exam Question Flag Package_ |
 
-### _Child Objects_
+_Child Relationships_
 | Relationship Name  | Child Object    | Field               |
 |--------------------|-----------------|---------------------|
 |Hero_Answers__r     |	Hero_Answer__c |Exam_Question__c     |
@@ -244,7 +244,8 @@ _Required In: TrainerHub_
 | Finalized        | Finalized__c    | Checkbox, required          | _QCHub_         |
 | QC Score         | QC_Score__c     | Number(3,2)                 | _QCHub_         |
 | Week             | Week__c         | Picklist(255) restricted    | _QCHub_         |
-  
+
+_Child Relationships_
 | Relationship Name  | Child Object    | Field               |
 |--------------------|-----------------|---------------------|      
 | QC_Flags__r	     | QC_Flag__c      |QC_Interview__c      |
@@ -290,8 +291,8 @@ _Required In: Exam_
 | Name                    | QC Question Deck Name| Text(80) | |
 | Week__c                | Week__c         | Picklist (255), restricted | _QCHub_ |
 
-
-| Child Relationship Name  | Child Object    | Field               |
+_Child Relationships_
+| Relationship Name  | Child Object    | Field               |
 |--------------------|-----------------|---------------------| 
 |QC_Questions__r     |	QC_Question__c |QC_Question_Deck__c  |
 
@@ -305,8 +306,8 @@ _Required In: Exam_
 | Question Pool Name     | Name                      | Text(80) ||
 | Number of Questions    | Number_Of_Questions__c    | Roll-up(COUNT)      |Exam                  |
 
-
-| Child Relationship Name  | Child Object           | Field               |
+_Child Relationships_
+| Relationship Name  | Child Object           | Field               |
 |--------------------|------------------------|---------------------| 
 |Exam_Pools__r       |Exam_Pool_Assignment__c |Question_Pool__c |
 |Question_Assignments__r | Question_Assignment__c | Question_Pool__c|
@@ -323,7 +324,7 @@ _Required In: Exam_
 | Assignments      | Assignments__c      | Text(255), required   
 
 _Child Relationships_
-| Child Relationship Name  | Child Object           | Field               |
+| Relationship Name  | Child Object           | Field               |
 |--------------------|------------------------|---------------------| 
 |Equivalencies__r    | Equivalency__c	      | Skill__c            |
 |Question_Assignments__r | Question_Assignment__c | Question_Pool__c|
@@ -337,33 +338,24 @@ _Child Relationships_
 | Team             | Team__c             | Master-Detail(Team)| -|
 | Score            | Score__c            | Double(18,0)    | -|
 
-
-
-
-## Team
-### API Name: Team__c
+## **Team (API Name: Team__c)**
  
-### Required Fields
+| Field Label      | API Name                        | Data Type       | In Package |
+|------------------|---------------------            |-----------------|------------|
+|Team Name         | Name                            | Text(80)        ||
+| Primary Color          | Primary_Color__c          | Text(7)                        ||
+| Secondary Color        | Secondary_Color__c        | Text(7)                        ||
+| Slogan                 | Slogan__c                 | Text(50)                       ||
+| In Lead?               | In_Lead__c                | Checkbox                        ||
+| Squad Sum              | Squad_Sum__c              | Roll-Up Summary (SUM Squad) double(18,0) ||
 
-|Label|API Name|Data Type|In Package|
-|-|-|-|-|
-|N/A|
+_Child Relationships_
+| Relationship Name  | Child Object           | Field               |
+|--------------------|------------------------|---------------------| 
+| Squads__r          | Squad__c               | Team__c             |
 
-### Optional Fields
-
-| Label                  | API Name                  | Data Type                   |
-|------------------------|---------------------------|-----------------------------|
-| Primary Color          | Primary_Color__c          | Text                        |
-| Secondary Color        | Secondary_Color__c        | Text                        |
-| Slogan                 | Slogan__c                 | Text                        |
-| In Lead?               | In_Lead__c                | Checkbox                    |
-| Squad Sum              | Squad_Sum__c              | Roll-Up Summary (SUM Squad) |
-
-
-## Titan
-### API Name: Titan__c
-
-### Required Fields
+#RESUME HERE
+## **Titan (API Name: Titan__c)**            
 
 | Label            | API Name        | Data Type         |
 |------------------|-----------------|-------------------|

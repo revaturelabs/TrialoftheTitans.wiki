@@ -153,8 +153,7 @@ _Required In: Hero Hub, Exam, Titan Page_
 
 | Label                    | API Name                    | Data Type                           | In Package          |
 |--------------------------|-----------------------------|-------------------------------------|---------------------|
-| Exam Result Number       | Name                        | string(80), auto number, required   | 
-|
+| Exam Result Number       | Name                        | string(80), auto number, required   | |
 | Account                  | Account__c                  | Lookup(Account)                     | _Exam_                |
 | Exam                     | Exam__c                     | Lookup(Exam)                        | _Exam_                |
 | Graded                   | Graded__c	 	         | Checkbox, required                  | _Exam_                |

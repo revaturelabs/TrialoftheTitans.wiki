@@ -1,27 +1,14 @@
-# Custom Objects
+# Custom Objects, Fields
 ### Alphabetical List of Custom Objects and Standard Objects with Custom Fields and Child Objects
 _Core package refers to Trial of the Titans Package_
 
 ***
 
-## **Assessment (Assessment__c)**
-
-| Label            | API Name        | Data Type           | In Package |
-|------------------|-----------------|---------------------|------------|
-|Assessments Name  |Name	     | string (80)         |            |
-|Assessment Type   |Type__c          |picklist (255), restricted| _TrainerHub_ |
-|Description       |Description__c   |textarea (32768)     | _TrainerHub_ |
-
-| Relationship Name  | Child Object    | Field               |
-|--------------------|-----------------|---------------------|
-|Hero_Assessments__r |	Hero_Assessment__c|	Assessment__c|
-
-
-##** Account (Account)**
+## **Account (API Name: Account)**
 _Dependent Package: Core_
 _Required In: All_
 
-| Label            | API Name        | Data Type           | In Package |
+| Field Label            | API Name        | Data Type           | In Package |
 |------------------|-----------------|---------------------|------------|
 | Curriculum	   | Curriculum__c   | Lookup(Curriculum)  | _Core_     |
 | Squad            | Squad__c	     | Lookup(Squad)	   | _HeroHub_  |
@@ -30,6 +17,7 @@ _Required In: All_
 | Active           | Active__c       | Picklist(255)       |            |
 |Weekly Arete Number| Weekly_Arete_Number__c | Roll-Up Summary double(18,2) | | 
 
+### Children
 | Relationship Name  | Child Object    | Field               |
 |--------------------|-----------------|---------------------|
 | Contacts	     | Contact         | AccountId           | 
@@ -42,18 +30,31 @@ _Required In: All_
 |QC_Interviews__r    |	QC_Interview__c|	Account__c
 |Weekly_Aretes__r    |	Weekly_Arete__c	|Weekly_Arete_Number__c|
 
-
 ### Record Types
-| Label            | API Name        | In Package | Description                   |
+| Field Label      | API Name        | In Package | Description                   |
 |------------------|-----------------|------------|-------------------------------|
 | Hero		   | Hero            | _Core_	  | Record type for Hero Account  |
 
 
-## Cohort (Cohort__c)
+## **Assessment (API Name: Assessment__c)**
 
-| Label              | API Name              | Data Type           | In Package  |
+| Field Label      | API Name        | Data Type           | In Package |
+|------------------|-----------------|---------------------|------------|
+|Assessments Name  |Name	     | Text(80)            |            |
+|Assessment Type   |Type__c          | Picklist (255), restricted| _TrainerHub_ |
+|Description       |Description__c   | textarea (32768)     | _TrainerHub_ |
+
+### Children
+| Relationship Name  | Child Object    | Field               |
+|--------------------|-----------------|---------------------|
+|Hero_Assessments__r |	Hero_Assessment__c|	Assessment__c|
+
+
+## Cohort (API Name: Cohort__c)
+
+| Field Label              | API Name              | Data Type           | In Package  |
 |--------------------|-----------------------|---------------------|-------------|
-|Cohort Name         |Name                   |string (80)          |             |
+|Cohort Name         |Name                   | Text(80)          |             |
 |Curriculum          | Curriculum__c         | Lookup(Curriculum)  | _Core_      |
 |Currently Active    | Active__c             | Checkbox, required  | _QCHub_     |
 | Average Score      | Average_Score__c      | Formula double (18, 2) | _QCHub_  |
@@ -67,13 +68,13 @@ _Required In: All_
 |Project_Reviews__r|	Project_Review__c|	Cohort__c|
 |QC_Interviews__r|	QC_Interview__c|	Cohort__c|
 
-## Curriculum (Curriculum__c)
+## Curriculum (API Name: Curriculum__c)
 _Dependent Package: Core_
 _Required In: Core_
 
-| Label              | API Name              | Data Type           | In Package  |
+| Field Label              | API Name              | Data Type           | In Package  |
 |--------------------|-----------------------|---------------------|-------------|
-|Curriculum Name     |Name                   |string (80)          |-|
+|Curriculum Name     |Name                   |Text(80)          |-|
 |Technology          |Technology__c          |picklist (255), restricted|-|
 
 | Relationship Name  | Child Object    | Field               |
@@ -83,13 +84,13 @@ _Required In: Core_
 |Titans__r	|Titan__c	|Curriculum__c|
 
 
-## Exam (Exam__c)
+## Exam (API Name: Exam__c)
 _Dependent Package: Exam_
 _Required In: Exam, Titan_
 
-| Label                  | API Name                  | Data Type           | In Package	  |
+| Field Label                  | API Name                  | Data Type           | In Package	  |
 |------------------------|---------------------------|---------------------|--------------|
-|Exam Name               | Name                      | string (80)         |-|
+|Exam Name               | Name                      | Text(80)         |-|
 | Next Exam              | Next_Exam__c              | Lookup(Exam)        | _Exam_       |
 | Titan                  | Titan__c                  | Lookup(Titan)       | _Exam_|
 | Default Passing Grade  | Default_Passing_Grade__c  | percent(3,0)        | _Exam_|
@@ -102,13 +103,13 @@ _Required In: Exam, Titan_
 |Next_Exam__r        |	Exam__c                 |Next_Exam__c|
 |Titans__r	     |Titan__c                  |First_Exam__c|
 
-## Exam Pool Assignment (Exam_Pool_Assignment__c)
+## Exam Pool Assignment (API Name: Exam_Pool_Assignment__c)
 _Dependent Package: Exam_
 _Required In: Exam, Hero Hub_
 
-| Label            | API Name        | Data Type       		   | In Package      |
+| Field Label            | API Name        | Data Type       		   | In Package      |
 |------------------|-----------------|-----------------------------|-----------------|
-| Name             |Exam Pool Assignment Name |string (80), auto number, required|  -|
+| Name             |Exam Pool Assignment Name |Text(80), auto number, required|  -|
 | Question Pool    | Question_Pool__c| Master_Detail(Exam Question)| _Exam_	     |
 | Exam             | Exam__c         | Master-Detail(Exam Result)  | _Exam_          |
 | Number To Pull   | Number_To_Pull__c  | double (18, 0)           | _Exam_	     |
@@ -116,13 +117,13 @@ _Required In: Exam, Hero Hub_
 | Relationship Name  | Child Object    | Field               |
 |--------------------|-----------------|---------------------|
 
-## Exam Question (Exam_Question__c)  
+## Exam Question (API Name: Exam_Question__c)  
 _Dependent Package: Exam_
 _Required In: Exam, Hero Hub_
 
-| Label                  | API Name                  | Data Type           | In Package          |
+| Field Label                  | API Name                  | Data Type           | In Package          |
 |------------------------|---------------------------|---------------------|---------------------|
-| Question Title         | Name                      | string (80)         | -                   |
+| Question Title         | Name                      | Text(80)         | -                   |
 | Skill                  | Skill__c                  | Lookup(Skill)       | _Exam_              |
 | Answer Explanation     | Answer_Explanation__c     | Text Area (Long)    | _Exam_              |
 | Correct Answer(s)      | Correct_Answer_s__c       | Text Area (Long)    | _Exam_              |
@@ -130,7 +131,7 @@ _Required In: Exam, Hero Hub_
 | Options                | Options__c                | Text Area (Long)    | _Exam_              |
 | Question Text          | Question_Text__c          | Text Area (Long)    | _Exam_              |
 | Question Type          | Question_Type__c          | Picklist            | _Exam_              |
-| Technology             | Technology__c             |Formula, string(1300)| _Exam_              |
+| Technology             | Technology__c             |Formula, Text(1300)| _Exam_              |
 | Titan                  | Titan__c                  | Lookup(Titan)       | _Exam_              |
 | Explanation            | Flag_Notes__c             | Lookup(Titan)       | _Exam Question Flag Package_ |
 | Flag Categories        | Flag_Category__c          | Picklist            | _Exam Question Flag Package_ |
@@ -146,14 +147,14 @@ _Required In: Exam, Hero Hub_
 |Question_Assignments__r |	Question_Assignment__c |Exam_Question__c|
 
 
-## **Exam Result (Exam_Result__c)**
+## **Exam Result (API Name: Exam_Result__c)**
 _Dependent Package: Exam_
 _Required In: Hero Hub, Exam, Titan Page_
 
 
-| Label                    | API Name                    | Data Type                           | In Package          |
+| Field Label                    | API Name                    | Data Type                           | In Package          |
 |--------------------------|-----------------------------|-------------------------------------|---------------------|
-| Exam Result Number       | Name                        | string(80), auto number, required   |                       |
+| Exam Result Number       | Name                        | Text(80), auto number, required   |                       |
 | Account                  | Account__c                  | Lookup(Account)                     | _Exam_                |
 | Exam                     | Exam__c                     | Lookup(Exam)                        | _Exam_                |
 | Graded                   | Graded__c	 	         | Checkbox, required                  | _Exam_                |
@@ -170,13 +171,13 @@ _Required In: Hero Hub, Exam, Titan Page_
 |--------------------|-----------------|---------------------|
 |Hero_Answers__r     |	Hero_Answer__c | Exam_Result__c      |
 
-## **Hero Answer (Hero_Answer__c)**
+## **Hero Answer (API Name: Hero_Answer__c)**
 _Dependent Package: Exam_
 _Required In: Exam, Hero Hub_
 
-| Label            | API Name        | Data Type       		   | In Package      |
+| Field Label            | API Name        | Data Type       		   | In Package      |
 |------------------|-----------------|-----------------------------|-----------------|
-| Name	           |Hero Answer Number |string (80) auto number required |           |
+| Name	           |Hero Answer Number |Text(80) auto number required |           |
 | Answer Choice    |Answer_Choice__c |textarea (32768)             |                 |
 | Exam Question    | Exam_Question__c| Master-Detail(Exam Question)| _Exam_	     |
 | Exam Result      | Exam_Result__c  | Master-Detail(Exam Result)  | _Exam_          |  
@@ -186,11 +187,11 @@ _Required In: Exam, Hero Hub_
 |--------------------|-----------------|---------------------|
 
 
-## **Hero Assessment (Hero_Assessment__c)**
+## **Hero Assessment (API Name: Hero_Assessment__c)**
 
-| Label            | API Name        | Data Type       		   | In Package      |
+| Field Label            | API Name        | Data Type       		   | In Package      |
 |------------------|-----------------|-----------------------------|-----------------|
-| Hero Assessment Name | Name        | string (80), auto number, required|         |
+| Hero Assessment Name | Name        | Text(80), auto number, required|         |
 | Assessment       | Assessment__c   | Master-Detail               | _TrainerHub_  |
 | Hero             | Hero__c         | Master-Detail               | _TrainerHub_  |
 | Notes            | Notes__c        | HTML                        | _TrainerHub_  |
@@ -199,21 +200,21 @@ _Required In: Exam, Hero Hub_
 | Relationship Name  | Child Object    | Field               |
 |--------------------|-----------------|---------------------|
 
-## **Hero Apex Test Result (Hero_Apex_Test_Result__c)**
+## **Hero Apex Test Result (API Name: Hero_Apex_Test_Result__c)**
 
-| Label            | API Name        | Data Type       		   | In Package      |
-|------------------|-----------------|-----------------------------|-----------------|
-|Hero Apex Test Result Name| Name    |string (80), auto number, required|            |
-|Coding Assessment |Coding_Assessment__c|Master-Detail(Coding Assessment)| _ExamHub_ |
-| Method Name      | Method_Name__c  | Text(100)                   | _ExamHub_       |
-| Passed           | Passed__c       | Checkbox required           | _ExamHub_b      |
+| Field Label      | API Name          | Data Type       		   | In Package      |
+|------------------|-------------------|-----------------------------------|-----------------|
+|Hero Apex Test Result Name| Name      |Text(80), auto number, required    |            |
+|Coding Assessment |Coding_Assessment__c|Master-Detail(Coding Assessment)  | _ExamHub_ |
+| Method Name      | Method_Name__c    | Text(100)                         | _ExamHub_       |
+| Passed           | Passed__c         | Checkbox required                 | _ExamHub_       |
 
 | Relationship Name  | Child Object    | Field               |
 |--------------------|-----------------|---------------------|
 
-## **Coding Assessment (Coding_Assessment__c)**
+## **Coding Assessment (API Name: Coding_Assessment__c)**
 
-| Label            | API Name        | Data Type       		   | In Package      |
+| Field Label      | API Name        | Data Type       		   | In Package      |
 |------------------|-----------------|-----------------------------|-----------------|
 |Coding Assessment Name| Name        | Text(80), auto number, required |             |
 |Titan             |Titan__c          |Lookup(Titan)               |_ExamHub_        |
@@ -225,9 +226,9 @@ _Required In: Exam, Hero Hub_
 |--------------------|-----------------|---------------------|
 |Hero_Apex_Test_Results__r|	Hero_Apex_Test_Result__c |	Coding_Assessment__c |
 
-## **QC Flag (QC_Flag__c)**
+## **QC Flag (API Name: QC_Flag__c)**
 
-| Label            | API Name        | Data Type       		   | In Package      |
+| Field Label            | API Name        | Data Type       		   | In Package      |
 |------------------|-----------------|-----------------------------|-----------------|
 | Account          | Account__c      | Lookup (Account) | QCHub |
 | Description      | Description__c  | Long Text Area | QCHub |
@@ -240,13 +241,13 @@ _Required In: Exam, Hero Hub_
 
 ## **QC Interview (QC_Interview__c)**
 
-| Label            | API Name        | Data Type       		   | In Package      |
+| Field Label            | API Name        | Data Type       		   | In Package      |
 |------------------|-----------------|-----------------------------|-----------------|
 | QC Name          | Name            | Text(80)                    |                 |
 | Account          | Account__c      | Lookup (Account)            | _QCHub_         |
 | Cohort           | Cohort__c       | Master-Detail (Cohort)      | _QCHub_         |
 | Finalized        | Finalized__c    | Checkbox, required          | _QCHub_         |
-| QC Score         | QC_Score__c     | Number                      | _QCHub_         |
+| QC Score         | QC_Score__c     | Number(3,2)                 | _QCHub_         |
 | Week             | Week__c         | Picklist(255) restricted    | _QCHub_         |
   
 | Relationship Name  | Child Object    | Field               |
@@ -254,24 +255,18 @@ _Required In: Exam, Hero Hub_
 | QC_Flags__r	     | QC_Flag__c      |QC_Interview__c      |
 | QC_Question_Answers__r|QC_Question_Answer__c	|QC_Interview__c|
 
-## QC Question Answer
-### API Name: QC_Question_Answer__c
 
-### Required Fields
+## QC Question Answer (QC_Question_Answer__c)
 
-| Label | API Name | Data Type | In Package |
-|-|-|-|-|
-| Score | Score__c | Number | QCHub |
+| Field Label            | API Name        | Data Type       		   | In Package      |
+|------------------|-----------------|-----------------------------|-----------------|
+| QC Question Answer Name| Name      | Text(80), auto number, required |             |
+| Score            | Score__c        | Number(3,2), required       | _QCHub_         |
+| Expected Answer  | Expected_Answer__c | Long Text Area           | _QCHub_ |
+| Hero Answer      | Hero_Answer__c  | Long Text Area              | _QCHub_ |
+| QC Interview     | QC_Interview__c | Master-Detail (QC Interview)| _QCHub_ |
+| Question         | Question__c     | Text Area(255)              | _QCHub_ |
 
-### Optional Fields
-
-| Label | API Name | Data Type | In Package |
-|-|-|-|-|
-| Expected Answer | Expected_Answer__c | Long Text Area | QCHub |
-| Hero Answer | Hero_Answer__c | Long Text Area | QCHub |
-| QC Interview | QC_Interview__c | Lookup (QC Interview)| QCHub |
-| Question | Question__c | Text Area | QCHub |
-| Week | Week__c | Global Picklist | QCHub |
 
 
 ## QC Question Deck

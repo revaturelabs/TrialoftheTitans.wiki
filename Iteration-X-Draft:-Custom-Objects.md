@@ -4,22 +4,14 @@ _Core package refers to Trial of the Titans Package_
 
 ***
 
-## Assessment
+## **Assessment**
 ### API Name: Assessment__c
 
-### Required Fields
-
-| Label          | API Name  | Data Type | In Package |
-|Assessments Name|Name	| string (80)|           |
-|Assessment Type |Type__c|picklist (255), restricted|-|
-|Description|Description__c|textarea (32768)||
-
-### Optional Fields
-
-| Label | API Name | Data Type | In Package |
-|-|-|-|-|
-| Description | Description__c | Long Text Area | TrainerHub |
-| Type | Type__c | Picklist | TrainerHub |
+| Label            | API Name        | Data Type           | In Package |
+|------------------|-----------------|---------------------|------------|
+|Assessments Name  |Name	     | string (80)         |            |
+|Assessment Type   |Type__c          |picklist (255), restricted| _ TrainerHub_ |
+|Description       |Description__c   |textarea (32768)     | _ TrainerHub_ |
 
 
 ## **Account**
@@ -29,10 +21,10 @@ _Required In: All_
 
 | Label            | API Name        | Data Type           | In Package |
 |------------------|-----------------|---------------------|------------|
-| Curriculum	   | Curriculum__c   | Lookup(Curriculum)  | _Core_    |
-| Squad            | Squad__c	     | Lookup(Squad)	   | _HeroHub_|
-| Team		   | Team__c         | Lookup(Team)	   | _Titan_|
-| Project          | Project__c      | Lookup(Project)     | _Trainer_    |
+| Curriculum	   | Curriculum__c   | Lookup(Curriculum)  | _Core_     |
+| Squad            | Squad__c	     | Lookup(Squad)	   | _HeroHub_  |
+| Team		   | Team__c         | Lookup(Team)	   | _Titan_    |
+| Project          | Project__c      | Lookup(Project)     | _Trainer_  |
 | Cohort           | Cohort__c       | Lookup(Cohort )     |            |
 
 | Relationship Name  | Child Object    | Field               |

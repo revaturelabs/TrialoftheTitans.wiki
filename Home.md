@@ -42,17 +42,21 @@
 ## Package Overview or Package Documentation
   ### Trial of the Titans Package
   * [QC Hub + Interview Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Documentation) - **Iteration 6**
-  ### Chart Package
-  ### Hero Hub Package
-  * [Hero Hub Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Hero-Hub-Documentation) - **Iteration 6**
-  ### Titan Hub Package
-  * [Titans Team Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Titans-Team-Documentation) - **Iteration 6**
   * [Trainer Hub + Cohort Page Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Trainer-Hub-(Oracle-Hub)-and-Cohort-Page-Documentation)   - **Iteration 6**
   * [Mock Interview Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Mock-Interview) - **Iteration 6**
+ 
+  ### Chart Package
+
+  ### Hero Hub Package
+  * [Hero Hub Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Hero-Hub-Documentation) - **Iteration 6**
+
+  ### Titan Hub Package
+  * [Titans Team Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Titans-Team-Documentation) - **Iteration 6**
+
   ### Exam Interview Hub Package
   * [Exam Hub Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Documentation) - **Iteration 6**
   * [Exam Question Flag Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Question-Flag-Documentation) - **Iteration 8**
 
 ***
 
-###  <p align="center">[Archive](https://github.com/revaturelabs/TrialoftheTitans/wiki/Archive)</p>
+##  <p align="center">[Archive](https://github.com/revaturelabs/TrialoftheTitans/wiki/Archive)</p>

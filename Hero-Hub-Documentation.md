@@ -28,6 +28,10 @@
    * No modifications made to Portfolio Feature.
 
 ***
+<details>
+
+<summaray>Previous Iterations<summary/>
+
 #  Previous Iterations
 
 ## <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" /> ITERATION 6 <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" /> 
@@ -245,3 +249,4 @@ We managed to make components that provide only a skeleton/visual outline for 6 
 * PortfolioProjects - 6 of 7 - Description of Project work. Some data should be accessed via the appropriate Project__c object (Heading/description, and Environment/technologies). The rest is to be entered by the user (roles and responsibilities, and github link).
 * PortfolioOtherExperiences - 7 of 7 - Other work experience. Company name, job title, start date, end date.
 
+<details/>

@@ -92,77 +92,60 @@ _Required In: Exam, Titan_
 
 | Relationship Name  | Child Object    | Field               |
 |--------------------|-----------------|---------------------|
-|Exam_Pools__r |	Exam_Pool_Assignment__c	|Exam__c|
-|Exam_Results__r|	Exam_Result__c	|Exam__c|
-|Next_Exam__r|	Exam__c|	Next_Exam__c|
-|Titans__r	|Titan__c|	First_Exam__c|
+|Exam_Pools__r       |	Exam_Pool_Assignment__c	|Exam__c|
+|Exam_Results__r     |	Exam_Result__c	        |Exam__c|
+|Next_Exam__r        |	Exam__c                 |Next_Exam__c|
+|Titans__r	     |Titan__c                  |First_Exam__c|
 
-## Exam Pool Assignment
-### API Name: Exam_Pool_Assignment__c
- 
-Dependent Package: Exam
-Required In: Exam, Hero Hub
-
-#### Required Fields
+## Exam Pool Assignment (Exam_Pool_Assignment__c)
+_Dependent Package: Exam_
+_Required In: Exam, Hero Hub_
 
 | Label            | API Name        | Data Type       		   | In Package      |
 |------------------|-----------------|-----------------------------|-----------------|
-| Question Pool    | Question_Pool__c| Master_Detail(Exam Question)| Exam	     |
-| Exam             | Exam__c         | Master-Detail(Exam Result)  | Exam      	     |
+| Name             |Exam Pool Assignment Name |string (80), auto number, required|  -|
+| Question Pool    | Question_Pool__c| Master_Detail(Exam Question)| _Exam_	     |
+| Exam             | Exam__c         | Master-Detail(Exam Result)  | _Exam_          |
+| Number To Pull   | Number_To_Pull__c  | double (18, 0)           | _Exam_	     |
 
-#### Optional Fields
+| Relationship Name  | Child Object    | Field               |
+|--------------------|-----------------|---------------------|
 
-| Label                  | API Name                  | Data Type           | In Package          |
-|------------------------|---------------------------|---------------------|---------------------|
-| Number To Pull         | Number_To_Pull__c         | Number              | Exam		 |
-
-
-## Exam Question
-### API Name: Exam_Question__c
-
-Dependent Package: Exam
-Required In: Exam, Hero Hub
-
-#### Required Fields
-
-|Label|API Name|Data Type|In Package|
-|-|-|-|-|
-|N/A|
-
-#### Optional Fields
+## Exam Question (Exam_Question__c)  
+_Dependent Package: Exam_
+_Required In: Exam, Hero Hub_
 
 | Label                  | API Name                  | Data Type           | In Package          |
 |------------------------|---------------------------|---------------------|---------------------|
-| Skill                  | Skill__c                  | Lookup              | Exam                |
-| Answer Explanation     | Answer_Explanation__c     | Text Area (Long)    | Exam                |
-| Correct Answer(s)      | Correct_Answer_s__c       | Text Area (Long)    | Exam                |
-| Missing Word?          | Missing_Word__c           | Checkbox            | Exam                |
-| Options                | Options__c                | Text Area (Long)    | Exam                |
-| Question Text          | Question_Text__c          | Text Area (Long)    | Exam                |
-| Question Title         | Question_Title__c         | Text (80)           | Exam                |
-| Question Type          | Question_Type__c          | Picklist            | Exam                |
-| Technology             | Technology__c             | Formula             | Exam                |
-| Titan                  | Titan__c                  | Lookup(Titan)       | Exam                |
-| Explanation            | Flag_Notes__c             | Lookup(Titan)       | Exam Question Flag Package |
-| Flag Categories        | Flag_Category__c          | Picklist            | Exam Question Flag Package |
-| Flag Sub-Categories    | Flag_Subcategory__c       | Picklist            | Exam Question Flag Package |
-| isActive               | isActive__c               | Checkbox            | Exam Question Flag Package |
-| isFlagged              | isFlagged__c              | Checkbox            | Exam Question Flag Package |
+| Question Title         | Name                      | string (80)         | -                   |
+| Skill                  | Skill__c                  | Lookup(Skill)       | _Exam_              |
+| Answer Explanation     | Answer_Explanation__c     | Text Area (Long)    | _Exam_              |
+| Correct Answer(s)      | Correct_Answer_s__c       | Text Area (Long)    | _Exam_              |
+| Missing Word?          | Missing_Word__c           | Checkbox, required  | _Exam_              |
+| Options                | Options__c                | Text Area (Long)    | _Exam_              |
+| Question Text          | Question_Text__c          | Text Area (Long)    | _Exam_              |
+| Question Type          | Question_Type__c          | Picklist            | _Exam_              |
+| Technology             | Technology__c             |Formula, string(1300)| _Exam_              |
+| Titan                  | Titan__c                  | Lookup(Titan)       | _Exam_              |
+| Explanation            | Flag_Notes__c             | Lookup(Titan)       | _Exam Question Flag Package_ |
+| Flag Categories        | Flag_Category__c          | Picklist            | _Exam Question Flag Package_ |
+| Flag Notes             | Flag_Notes__c             | Text Area(255)      | - |
+| Flag Sub-Categories    | Flag_Subcategory__c       | Picklist            | _Exam Question Flag Package_ |
+| Is Active              | ?                         | Checkbox            | _Exam Question Flag Package_ |
+| isFlagged              | isFlagged__c              | Checkbox            | _Exam Question Flag Package_ |
 
 
-## Exam Result
-### API Name: Exam_Result__c
+| Relationship Name  | Child Object    | Field               |
+|--------------------|-----------------|---------------------|
+|Hero_Answers__r     |	Hero_Answer__c |Exam_Question__c     |
+|Question_Assignments__r |	Question_Assignment__c |Exam_Question__c|
 
-Dependent Package: Exam
-Required In: Hero Hub, Exam, Titan Page
 
-#### Required Fields
+## Exam Result (Exam_Result__c_
+_Dependent Package: Exam_
+_Required In: Hero Hub, Exam, Titan Page_
 
-|Label|API Name|Data Type|In Package|
-|-|-|-|-|
-|N/A|
-
-#### Optional Fields
+START COPY HERE
 
 | Label                    | API Name                    | Data Type                           | In Package          |
 |--------------------------|-----------------------------|-------------------------------------|---------------------|

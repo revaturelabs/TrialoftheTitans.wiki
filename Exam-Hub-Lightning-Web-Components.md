@@ -38,7 +38,7 @@
              
 
 
-###  Previous Iterations <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" />Updated Iteration 6<img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" />
+###  Previous Iterations <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" />Updated Iteration X<img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" />
 ```
 KEY: 
 ✔️: Documentation up to date    
@@ -47,7 +47,7 @@ KEY:
 Quick Access
 * ✔️[EssayTypeQuestion](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#essaytypequestion)
 * ❌[Exam Creation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#exam-creation)
-* ❌[Exam Interview](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#exam-interview)
+* ✔️[Exam Interview](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#exam-interview)
 * ✔️[lwcExamResultsPoolPage](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#lwcexamresultspoolpage)
 * ✔️[lwcGiftImport](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#gift-import)
 * ❌[HeroResultPage](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#heroresultpage)
@@ -243,6 +243,7 @@ Methods:
 Code Coverage: 100%
 
 ### Exam Interview
+Updated: Iteration X
 Description: Allows the Hero to take the Exam. Holder component for each type of Question
 
 Attributes:

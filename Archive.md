@@ -19,7 +19,7 @@
 * [LWC Testing](https://github.com/revaturelabs/TrialoftheTitans/wiki/Sitewide-LWC-Testing-Coverage-Chart)
 
 ### Iteration VIII
-* [Stand-Up Notes?](https://github.com/revaturelabs/TrialoftheTitans/wiki/Iteration-VIII)
+* [Stand-Up Notes VIII](https://github.com/revaturelabs/TrialoftheTitans/wiki/Iteration-VIII)
 * [LWC Conversion Notes](https://github.com/revaturelabs/TrialoftheTitans/wiki/LWC-Conversion-Notes-(Iteration-8))
 * [LWC Conversion](https://github.com/revaturelabs/TrialoftheTitans/wiki/Sitewide-LWC-Functionality-Chart)
 

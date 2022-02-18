@@ -1,9 +1,8 @@
 # Iteration X (New)
-
-
-
 ***
+
 #  Previous Iterations
+***
 
 ### <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" /> ITERATION 6 <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" /> 
 ## HeroHub Dependency Chart
@@ -13,9 +12,7 @@ This package has the pageContainer.cmp, the main container that houses the entir
 <a href="https://ibb.co/zRH0QHd"><img src="https://i.ibb.co/wWrxBrt/Hero-Hub-Dependencies.png" alt="Hero-Hub-Dependencies" border="0"></a>
 
 
-***
 ###  Other Iterations
-
 
 ## Style Variables
 Append -primary or -secondary to retrieve the appropriate color. 

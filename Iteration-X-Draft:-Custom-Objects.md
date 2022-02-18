@@ -10,8 +10,8 @@ _Core package refers to Trial of the Titans Package_
 | Label            | API Name        | Data Type           | In Package |
 |------------------|-----------------|---------------------|------------|
 |Assessments Name  |Name	     | string (80)         |            |
-|Assessment Type   |Type__c          |picklist (255), restricted| _ TrainerHub_ |
-|Description       |Description__c   |textarea (32768)     | _ TrainerHub_ |
+|Assessment Type   |Type__c          |picklist (255), restricted| _TrainerHub_ |
+|Description       |Description__c   |textarea (32768)     | _TrainerHub_ |
 
 
 ## **Account**

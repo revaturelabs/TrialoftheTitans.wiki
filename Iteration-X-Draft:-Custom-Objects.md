@@ -1,5 +1,6 @@
 # Custom Objects
 ### Alphabetical List of Custom Objects and Standard Objects with Custom Fields and Child Objects
+_Core package refers to Trial of the Titans Package_
 
 ***
 
@@ -20,17 +21,17 @@
 | Type | Type__c | Picklist | TrainerHub |
 
 
-## _Account_
+## Account
 ### API Name: Account
-_Dependent Package: Core _
+_Dependent Package: Core_
 _Required In: All_
 
 | Label            | API Name        | Data Type           | In Package |
 |------------------|-----------------|---------------------|------------|
-| Curriculum	   | Curriculum__c   | Lookup(Curriculum)  | _Core _      |
-| Squad            | Squad__c	     | Lookup(Squad)	   | _HeroHub    _|
-| Team		   | Team__c         | Lookup(Team)	   | _Titan      _|
-| Project          | Project__c      | Lookup(Project)     | Trainer    |
+| Curriculum	   | Curriculum__c   | Lookup(Curriculum)  | _Core_    |
+| Squad            | Squad__c	     | Lookup(Squad)	   | _HeroHub_|
+| Team		   | Team__c         | Lookup(Team)	   | _Titan_|
+| Project          | Project__c      | Lookup(Project)     | _Trainer_    |
 | Cohort           | Cohort__c       | Lookup(Cohort )     |            |
 
 | Relationship Name  | Child Object    | Field               |
@@ -43,7 +44,6 @@ _Required In: All_
 |Project_Reviews__r  |	Project_Review__c|	Account__c|
 |QC_Flags__r         |	QC_Flag__c	|Account__c|
 |QC_Interviews__r    |	QC_Interview__c|	Account__c
-|Users               |	User           |	AccountId|
 |Weekly_Aretes__r    |	Weekly_Arete__c	|Weekly_Arete_Number__c|
 
 

@@ -17,20 +17,20 @@ _Required In: All_
 | Active           | Active__c       | Picklist(255)       |            |
 |Weekly Arete Number| Weekly_Arete_Number__c | Roll-Up Summary double(18,2) | | 
 
-### Children
+### _Child Objects_
 | Relationship Name  | Child Object    | Field               |
 |--------------------|-----------------|---------------------|
 | Contacts	     | Contact         | AccountId           | 
 | Exam_Results__r    | Exam_Result__c  | Account__c	   |
 | Hero_Assessments__r|	Hero_Assessment__c|	Hero__c    |
-|Mock_Interview_Selves__r| Mock_Interview_Self__c|	Account__c|
-|One_on_Ones__r	     |One_on_One__c|	Hero__c|
-|Project_Reviews__r  |	Project_Review__c|	Account__c|
-|QC_Flags__r         |	QC_Flag__c	|Account__c|
-|QC_Interviews__r    |	QC_Interview__c|	Account__c
-|Weekly_Aretes__r    |	Weekly_Arete__c	|Weekly_Arete_Number__c|
+| Mock_Interview_Selves__r| Mock_Interview_Self__c|	Account__c|
+| One_on_Ones__r	     |One_on_One__c|	Hero__c|
+| Project_Reviews__r  |	Project_Review__c|	Account__c|
+| QC_Flags__r         |	QC_Flag__c	|Account__c|
+| QC_Interviews__r    |	QC_Interview__c|	Account__c
+| Weekly_Aretes__r    |	Weekly_Arete__c	|Weekly_Arete_Number__c|
 
-### Record Types
+### _Record Types_
 | Field Label      | API Name        | In Package | Description                   |
 |------------------|-----------------|------------|-------------------------------|
 | Hero		   | Hero            | _Core_	  | Record type for Hero Account  |
@@ -44,13 +44,13 @@ _Required In: All_
 |Assessment Type   |Type__c          | Picklist (255), restricted| _TrainerHub_ |
 |Description       |Description__c   | textarea (32768)     | _TrainerHub_ |
 
-### Children
+### _Child Objects_
 | Relationship Name  | Child Object    | Field               |
 |--------------------|-----------------|---------------------|
 |Hero_Assessments__r |	Hero_Assessment__c|	Assessment__c|
 
 
-## Cohort (API Name: Cohort__c)
+## **Cohort (API Name: Cohort__c)**
 
 | Field Label              | API Name              | Data Type           | In Package  |
 |--------------------|-----------------------|---------------------|-------------|
@@ -61,12 +61,15 @@ _Required In: All_
 | QC Interview Count | QC_Interview_Count__c | Roll-up Summary double (18, 0)| _QCHub_ |
 | QC Interview Sum   | QC_Interview_Sum__c | Roll-up Summary double (5, 2)| _QCHub_ |
 
+## _Child Objects_
 | Relationship Name  | Child Object    | Field               |
 |--------------------|-----------------|---------------------|
 |Accounts__r|	Account|	Cohort__c|
 |Cohort_Weeks__r|	Cohort_Week__c|	Cohort__c|
 |Project_Reviews__r|	Project_Review__c|	Cohort__c|
 |QC_Interviews__r|	QC_Interview__c|	Cohort__c|
+
+
 
 ## Curriculum (API Name: Curriculum__c)
 _Dependent Package: Core_
@@ -83,8 +86,23 @@ _Required In: Core_
 |Cohorts__r	|Cohort__c	|Curriculum__c|
 |Titans__r	|Titan__c	|Curriculum__c|
 
+## **Coding Assessment (API Name: Coding_Assessment__c)**
 
-## Exam (API Name: Exam__c)
+| Field Label      | API Name        | Data Type       		   | In Package      |
+|------------------|-----------------|-----------------------------|-----------------|
+|Coding Assessment Name| Name        | Text(80), auto number, required |             |
+|Titan             |Titan__c          |Lookup(Titan)               |_ExamHub_        |
+| Percent Passed   | Percent_Passed__c| Formula, Percent(18,2)     | _ExamHub_       |
+| Passed           | Passed__c | Roll-Up Summary(COUNT Hero Apex Test Result), double(18,0) | _ExamHub_      |
+| Failed           | Failed__c | Roll-Up Summary(COUNT Hero Apex Test Result), double(18,0) | _ExamHub_      |
+
+### Child Objects
+| Relationship Name  | Child Object    | Field               |
+|--------------------|-----------------|---------------------|
+|Hero_Apex_Test_Results__r|	Hero_Apex_Test_Result__c |	Coding_Assessment__c |
+
+
+## **Exam (API Name: Exam__c)**
 _Dependent Package: Exam_
 _Required In: Exam, Titan_
 
@@ -103,7 +121,7 @@ _Required In: Exam, Titan_
 |Next_Exam__r        |	Exam__c                 |Next_Exam__c|
 |Titans__r	     |Titan__c                  |First_Exam__c|
 
-## Exam Pool Assignment (API Name: Exam_Pool_Assignment__c)
+## **Exam Pool Assignment (API Name: Exam_Pool_Assignment__c)**
 _Dependent Package: Exam_
 _Required In: Exam, Hero Hub_
 
@@ -114,10 +132,8 @@ _Required In: Exam, Hero Hub_
 | Exam             | Exam__c         | Master-Detail(Exam Result)  | _Exam_          |
 | Number To Pull   | Number_To_Pull__c  | double (18, 0)           | _Exam_	     |
 
-| Relationship Name  | Child Object    | Field               |
-|--------------------|-----------------|---------------------|
 
-## Exam Question (API Name: Exam_Question__c)  
+## **Exam Question (API Name: Exam_Question__c)  **
 _Dependent Package: Exam_
 _Required In: Exam, Hero Hub_
 
@@ -183,8 +199,6 @@ _Required In: Exam, Hero Hub_
 | Exam Result      | Exam_Result__c  | Master-Detail(Exam Result)  | _Exam_          |  
 | Correct          | Correct__c      | Checkbox required           | _Exam_          |
 
-| Relationship Name  | Child Object    | Field               |
-|--------------------|-----------------|---------------------|
 
 
 ## **Hero Assessment (API Name: Hero_Assessment__c)**
@@ -197,9 +211,6 @@ _Required In: Exam, Hero Hub_
 | Notes            | Notes__c        | HTML                        | _TrainerHub_  |
 | Overall Score    | Overall_Score__c| Percent                     | _TrainerHub_  |
 
-| Relationship Name  | Child Object    | Field               |
-|--------------------|-----------------|---------------------|
-
 ## **Hero Apex Test Result (API Name: Hero_Apex_Test_Result__c)**
 
 | Field Label      | API Name          | Data Type       		   | In Package      |
@@ -209,22 +220,7 @@ _Required In: Exam, Hero Hub_
 | Method Name      | Method_Name__c    | Text(100)                         | _ExamHub_       |
 | Passed           | Passed__c         | Checkbox required                 | _ExamHub_       |
 
-| Relationship Name  | Child Object    | Field               |
-|--------------------|-----------------|---------------------|
 
-## **Coding Assessment (API Name: Coding_Assessment__c)**
-
-| Field Label      | API Name        | Data Type       		   | In Package      |
-|------------------|-----------------|-----------------------------|-----------------|
-|Coding Assessment Name| Name        | Text(80), auto number, required |             |
-|Titan             |Titan__c          |Lookup(Titan)               |_ExamHub_        |
-| Percent Passed   | Percent_Passed__c| Formula, Percent(18,2)     | _ExamHub_       |
-| Passed           | Passed__c | Roll-Up Summary(COUNT Hero Apex Test Result), double(18,0) | _ExamHub_      |
-| Failed           | Failed__c | Roll-Up Summary(COUNT Hero Apex Test Result), double(18,0) | _ExamHub_      |
-
-| Relationship Name  | Child Object    | Field               |
-|--------------------|-----------------|---------------------|
-|Hero_Apex_Test_Results__r|	Hero_Apex_Test_Result__c |	Coding_Assessment__c |
 
 ## **QC Flag (API Name: QC_Flag__c)**
 
@@ -269,32 +265,14 @@ _Required In: Exam, Hero Hub_
 
 
 
-## QC Question Deck
-### API Name: QC_Question_Deck__c
-
-### Required Fields
-
-|Label|API Name|Data Type|In Package|
-|-|-|-|-|
-|N/A|
-
-### Optional Fields
+## QC Question Deck (API Name: QC_Question_Deck__c)
 
 | Label | API Name | Data Type | In Package |
 |-|-|-|-|
 | Week__c | Week__c | Global Picklist | QCHub |
 
 
-## QC Question
-### API Name: QC_Question__c
-
-### Required Fields
-
-|Label|API Name|Data Type|In Package|
-|-|-|-|-|
-|N/A|
-
-### Optional Fields
+## QC Question (API Name: QC_Question__c)
 
 | Label | API Name | Data Type | In Package |
 |-|-|-|-|
@@ -303,8 +281,7 @@ _Required In: Exam, Hero Hub_
 | Question Body | Question_Body__c | Long Text Area | QCHub |
 
 
-## Question Assignment
-### API Name: Question_Assignment__c
+## Question Assignment (API Name: Question_Assignment__c)
 
 Dependent Package: Exam
 Required In: Exam
@@ -324,8 +301,7 @@ Required In: Exam
 | CompoundKey            | CompoundKey__c            | Text Area           | Exam                |
 
 
-## Question Pool
-### API Name: Question_Pool__c
+## Question Pool (API Name: Question_Pool__c)
 
 Dependent Package: Exam
 Required In: Exam
@@ -345,8 +321,7 @@ Required In: Exam
 
 
 
-## Skill
-### API Name: Skill__c
+## Skill (API Name: Skill__c)
 
 ### Required Fields
 

@@ -29,8 +29,8 @@
 
 ***
 <details>
-
-<summaray>Previous Iterations<summary/>
+#  Previous Iterations
+<summary>Previous Iterations<summary/>
 
 #  Previous Iterations
 

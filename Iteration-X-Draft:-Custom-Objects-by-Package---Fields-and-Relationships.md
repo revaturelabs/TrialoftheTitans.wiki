@@ -17,8 +17,8 @@ _Required In: All_
 | Active           | Active__c       | Picklist(255)       |            |
 |Weekly Arete Number| Weekly_Arete_Number__c | Roll-Up Summary double(18,2) | | 
 
-### _Child Objects_
-| Relationship Name  | Child Object    | Field               |
+
+| Child Relationship Name  | Child Object    | Field               |
 |--------------------|-----------------|---------------------|
 | Contacts	     | Contact         | AccountId           | 
 | Exam_Results__r    | Exam_Result__c  | Account__c	   |
@@ -96,7 +96,7 @@ _Required In: Core_
 | Passed           | Passed__c | Roll-Up Summary(COUNT Hero Apex Test Result), double(18,0) | _ExamHub_      |
 | Failed           | Failed__c | Roll-Up Summary(COUNT Hero Apex Test Result), double(18,0) | _ExamHub_      |
 
-### Child Objects
+### _Child Objects_
 | Relationship Name  | Child Object    | Field               |
 |--------------------|-----------------|---------------------|
 |Hero_Apex_Test_Results__r|	Hero_Apex_Test_Result__c |	Coding_Assessment__c |
@@ -282,11 +282,11 @@ _Required In: Exam_
 
 | Field Label            | API Name        | Data Type       		   | In Package      |
 |------------------------|-----------------|-----------------------------  |-----------------|
-|Name                    | QC Question Deck Name| Text(80) | |
+| Name                    | QC Question Deck Name| Text(80) | |
 | Week__c                | Week__c         | Picklist (255), restricted | _QCHub_ |
 
-###_Child Objects_
-| Relationship Name  | Child Object    | Field               |
+
+| Child Relationship Name  | Child Object    | Field               |
 |--------------------|-----------------|---------------------| 
 |QC_Questions__r     |	QC_Question__c |QC_Question_Deck__c  |
 
@@ -300,30 +300,28 @@ _Required In: Exam_
 | Question Pool Name     | Name                      | Text(80) ||
 | Number of Questions    | Number_Of_Questions__c    | Roll-up(COUNT)      |Exam                  |
 
-###_Child Objects_
-| Relationship Name  | Child Object           | Field               |
+
+| Child Relationship Name  | Child Object           | Field               |
 |--------------------|------------------------|---------------------| 
 |Exam_Pools__r       |Exam_Pool_Assignment__c |Question_Pool__c |
 |Question_Assignments__r | Question_Assignment__c | Question_Pool__c|
 
 
-## Skill (API Name: Skill__c)
+## **Skill (API Name: Skill__c)**
 
-### Required Fields
+| Field Label      | API Name            | Data Type       | In Package |
+|------------------|---------------------|-----------------|------------|
+| Skill Name       | Name                | Text(80)        ||
+| Titan            | Titan__c            | Master-Detail   ||
+| Skill Breakdown  | Skill_Breakdown__c  | Text Area(255), required ||
+| Skill Type       | Skill_Type__c       | Multi-picklist(4,0), required, restricted|
+| Assignments      | Assignments__c      | Text(255), required   
 
-| Label            | API Name            | Data Type       |
-|------------------|---------------------|-----------------|
-| Titan            | Titan__c            | Master-Detail   |
-| Skill Breakdown  | Skill_Breakdown__c  | Text Area       |
-| Skill Type       | Skill_Type__c       | Picklist        |
-| Assignments      | Assignments__c      | Text            |
-
-### Optional Fields
-
-|Label|API Name|Data Type|In Package|
-|-|-|-|-|
-|N/A|
-
+| Child Relationship Name  | Child Object           | Field               |
+|--------------------|------------------------|---------------------| 
+|Equivalencies__r    | Equivalency__c	      | Skill__c            |
+|Question_Assignments__r | Question_Assignment__c | Question_Pool__c|
+|Exam_Questions__r   | Exam_Question__c	      | Skill__c            |
 
 ## Squad
 ### API Name: Squad__c

@@ -209,6 +209,8 @@ _Required In: Exam, Hero Hub_
 | Passed           | Passed__c         | Checkbox required                 | _ExamHub_       |
 
 ## **Hero Assessment (API Name: Hero_Assessment__c)**
+_Dependent Package: Trainer_
+_Required In: Trainer_
 
 | Field Label            | API Name        | Data Type       		   | In Package      |
 |------------------|-----------------|-----------------------------|-----------------|
@@ -455,36 +457,11 @@ Required In: MockInterviewPackage
 |Question | Question__c | Text | MockInterviewPackage |
 |Suggested Answer | Suggested_Answer__c | Text Area | MockInterviewPackage|
 
-## Hero Assessment
-### Hero_Assessment__c
-
-Dependent Package: Trainer
-Required In: Trainer
-
-### Fields
-
-|Label|API Name|Data Type|In Package|
-|-|-|-|-|
-|Assessment | Assessment__c | Master-Detail(Assessment) | Trainer |
-|Mock Interview Self| Mock_Interview_Self__c | Master-Detail(Account) | Trainer|
-|Hero| Hero__c | Lookup(Hero) | Trainer |
-|Notes | Notes__c | Text | Trainer |
-|Overall Score | Overall_Score__c | Percent | Trainer |
 
 
-## Hero Apex Test Results
-### Hero_Apex_Test_Results__c
 
-Dependent Package: Trainer
-Required In: Trainer
 
-### Fields
 
-|Label|API Name|Data Type|In Package|
-|-|-|-|-|
-|Coding Assessment | Coding_Assessment__c | Master-Detail(Coding Assessment) | Trainer |
-|Method Name | Method_Name__c | Text | Trainer |
-|Passed | Passed__c | Checkbox | Trainer |
 
 
 

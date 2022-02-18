@@ -4,8 +4,7 @@ _Core package refers to Trial of the Titans Package_
 
 ***
 
-## **Assessment**
-### API Name: Assessment__c
+## **Assessment (Assessment__c)**
 
 | Label            | API Name        | Data Type           | In Package |
 |------------------|-----------------|---------------------|------------|
@@ -58,6 +57,12 @@ _Required In: All_
 | QC Interview Count | QC_Interview_Count__c | Roll-up Summary double (18, 0)| _QCHub_ |
 | QC Interview Sum | QC_Interview_Sum__c | Roll-up Summary double (5, 2)| _QCHub_ |
 
+| Relationship Name  | Child Object    | Field               |
+|--------------------|-----------------|---------------------|
+|Accounts__r|	Account|	Cohort__c|
+|Cohort_Weeks__r|	Cohort_Week__c|	Cohort__c|
+|Project_Reviews__r|	Project_Review__c|	Cohort__c|
+|QC_Interviews__r|	QC_Interview__c|	Cohort__c|
 
 ## Curriculum
 ### API Name: Curriculum__c

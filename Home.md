@@ -16,6 +16,12 @@
 * [Data Model](https://github.com/revaturelabs/TrialoftheTitans/wiki/Data-Model)
 * [Custom Objects (In package info outdated, needs revision, & must be placed in Data Model)](https://github.com/revaturelabs/TrialoftheTitans/wiki/Custom-Objects) - Jul 15 2021
 
+### Issues & Suggestions
+* [Known Issues](https://github.com/revaturelabs/TrialoftheTitans/wiki/Known-Issues) - **Iteration 6**
+
+### out-of-date
+* [Dependency Chart](https://github.com/revaturelabs/TrialoftheTitans/wiki/Dependency-Chart) - **Iteration 6**
+
 ***
 
 ## Resources
@@ -34,12 +40,6 @@
 - [HTML/CSS Style Guide](https://hackmd.io/aP0GiMi_Q8S-zWPrl8d7EQ) - May 2021
 - [JavaScript Style Guide](https://hackmd.io/8NvumSgkRA29Azga37eEeQ) - May 2021
 - [LWC Style Guide](https://hackmd.io/DnA9o-kmSxKj9jh6eNehzg) - May 2021
-
-### Issues & Suggestions
-* [Known Issues](https://github.com/revaturelabs/TrialoftheTitans/wiki/Known-Issues) - **Iteration 6**
-
-### out-of-date
-* [Dependency Chart](https://github.com/revaturelabs/TrialoftheTitans/wiki/Dependency-Chart) - **Iteration 6**
 
 ***
 

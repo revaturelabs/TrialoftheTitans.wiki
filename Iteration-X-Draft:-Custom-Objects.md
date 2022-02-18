@@ -32,7 +32,20 @@ Required In: All
 | Squad            | Squad__c	     | Lookup(Squad)	   | HeroHub    |
 | Team		   | Team__c         | Lookup(Team)	   | Titan      |
 | Project          | Project__c      | Lookup(Project)     | Trainer    |
-| Mock Interview Self Id| Mock_Intervew__Self_Id__c      | Lookup(Mock Interview Self)     | Hero    |
+| Cohort           | Cohort__c       | Lookup(Cohort )     |            |
+
+| Relationship Name  | Child Object    | Field               |
+|--------------------|-----------------|---------------------|
+| Contacts	     | Contact         | AccountId           | 
+| Exam_Results__r    | Exam_Result__c  | Account__c	   |
+| Hero_Assessments__r|	Hero_Assessment__c|	Hero__c    |
+|Mock_Interview_Selves__r| Mock_Interview_Self__c|	Account__c|
+|One_on_Ones__r	     |One_on_One__c|	Hero__c|
+|Project_Reviews__r  |	Project_Review__c|	Account__c|
+|QC_Flags__r         |	QC_Flag__c	|Account__c|
+|QC_Interviews__r    |	QC_Interview__c|	Account__c
+|Users               |	User           |	AccountId|
+|Weekly_Aretes__r    |	Weekly_Arete__c	|Weekly_Arete_Number__c|
 
 
 ### Record Types

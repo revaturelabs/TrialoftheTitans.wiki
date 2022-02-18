@@ -60,7 +60,7 @@
   * [Hero Hub Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Hero-Hub-Documentation) - Updated
 
   ### Titan Hub Package
-  * [Titans Team Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Titans-Team-Documentation) - **Iteration 6**
+  * [Titan Hub Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Titans-Team-Documentation) - **Iteration 6**
 
   ### Exam Interview Hub Package
 

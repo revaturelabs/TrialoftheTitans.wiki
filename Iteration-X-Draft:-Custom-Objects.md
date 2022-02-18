@@ -25,7 +25,6 @@
 Dependent Package: Core
 Required In: All
 
-### Added Fields
 | Label            | API Name        | Data Type           | In Package |
 |------------------|-----------------|---------------------|------------|
 | Curriculum	   | Curriculum__c   | Lookup(Curriculum)  | Core       |

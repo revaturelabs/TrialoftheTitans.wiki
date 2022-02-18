@@ -1,5 +1,7 @@
 # Iteration X (New)
 ***
+
+## Hero Hub Apex Class Documentation
 ## Hero Hub Aura Component Documentation
 ## Notes
 
@@ -189,6 +191,7 @@ Attributes:
 
 Methods: 
 * SetUpChart will clean data and group according to data points needed in graph. 
+
 # Hero Hub Apex Class Documentation
 
 ## CommunicationController

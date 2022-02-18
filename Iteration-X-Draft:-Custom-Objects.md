@@ -153,7 +153,7 @@ _Required In: Hero Hub, Exam, Titan Page_
 
 | Label                    | API Name                    | Data Type                           | In Package          |
 |--------------------------|-----------------------------|-------------------------------------|---------------------|
-| Exam Result Number       | Name                        | string(80), auto number, required   | |
+| Exam Result Number       | Name                        | string(80), auto number, required   |                       |
 | Account                  | Account__c                  | Lookup(Account)                     | _Exam_                |
 | Exam                     | Exam__c                     | Lookup(Exam)                        | _Exam_                |
 | Graded                   | Graded__c	 	         | Checkbox, required                  | _Exam_                |
@@ -163,8 +163,8 @@ _Required In: Hero Hub, Exam, Titan Page_
 | Show Answer Explanations | Show_Answer_Explanations__c | Checkbox, required                  | _Exam_                |
 | Status                   | Status__c                   | Picklist(255), restricted           | _Exam_                |
 | Time Limit Override      | Time_Limit_Override__c      | double(18,0)                        | _Exam_                |
-| Total Answers            | Total_Answers__c            | Roll-Up Summary (COUNT Hero Answer), double(18,0) | _Exam_                |
-| Total Correct            | Total_Correct__c            | Roll-Up Summary (COUNT Hero Answer), double(18,0)| _Exam_                |
+| Total Answers            | Total_Answers__c            | Roll-Up Summary (COUNT Hero Answer), double(18,0) | _Exam_  |
+| Total Correct            | Total_Correct__c            | Roll-Up Summary (COUNT Hero Answer), double(18,0)| _Exam_   |
 
 | Relationship Name  | Child Object    | Field               |
 |--------------------|-----------------|---------------------|

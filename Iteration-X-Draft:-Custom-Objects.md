@@ -21,7 +21,7 @@ _Core package refers to Trial of the Titans Package_
 | Type | Type__c | Picklist | TrainerHub |
 
 
-## Account
+## **Account**
 ### API Name: Account
 _Dependent Package: Core_
 _Required In: All_
@@ -48,9 +48,9 @@ _Required In: All_
 
 
 ### Record Types
-| Label            | API Name        | In Package |
-|------------------|-----------------|------------|
-| Hero		   | Hero            | Core	  |
+| Label            | API Name        | In Package | Description                   |
+|------------------|-----------------|------------|-------------------------------|
+| Hero		   | Hero            | Core	  | Record type for Hero Account  |
 
 
 ## Cohort

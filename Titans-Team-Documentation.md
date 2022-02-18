@@ -1,5 +1,17 @@
+***
+# Iteration X (New)
+
+## Hero Hub LWC Component Documentation
+## Hero Hub Aura Component Documentation
+## Hero Hub Apex Class Documentation
+## Notes
 
 ***
+
+#  Previous Iterations
+<details>
+
+<summary>Click Me!</summary>
 
 ### <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" /> ITERATION 6 <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" /> 
 #### Component dependency chart
@@ -117,4 +129,4 @@ Description: This nested component should display the skills related to the Tita
 3. Visual Studio Code
 4. Figma
 
-
+<details/>

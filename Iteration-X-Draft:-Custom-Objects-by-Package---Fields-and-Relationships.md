@@ -61,7 +61,7 @@ _Required In: All_
 | QC Interview Count | QC_Interview_Count__c | Roll-up Summary double (18, 0)| _QCHub_ |
 | QC Interview Sum   | QC_Interview_Sum__c | Roll-up Summary double (5, 2)| _QCHub_ |
 
-## _Child Objects_
+### _Child Objects_
 | Relationship Name  | Child Object    | Field               |
 |--------------------|-----------------|---------------------|
 |Accounts__r|	Account|	Cohort__c|
@@ -108,7 +108,7 @@ _Required In: Exam, Titan_
 
 | Field Label                  | API Name                  | Data Type           | In Package	  |
 |------------------------|---------------------------|---------------------|--------------|
-|Exam Name               | Name                      | Text(80)         |-|
+| Exam Name               | Name                      | Text(80)         |-|
 | Next Exam              | Next_Exam__c              | Lookup(Exam)        | _Exam_       |
 | Titan                  | Titan__c                  | Lookup(Titan)       | _Exam_|
 | Default Passing Grade  | Default_Passing_Grade__c  | percent(3,0)        | _Exam_|
@@ -156,7 +156,7 @@ _Required In: Exam, Hero Hub_
 | Is Active              | ?                         | Checkbox            | _Exam Question Flag Package_ |
 | isFlagged              | isFlagged__c              | Checkbox            | _Exam Question Flag Package_ |
 
-
+###_Child Objects_
 | Relationship Name  | Child Object    | Field               |
 |--------------------|-----------------|---------------------|
 |Hero_Answers__r     |	Hero_Answer__c |Exam_Question__c     |
@@ -199,7 +199,14 @@ _Required In: Exam, Hero Hub_
 | Exam Result      | Exam_Result__c  | Master-Detail(Exam Result)  | _Exam_          |  
 | Correct          | Correct__c      | Checkbox required           | _Exam_          |
 
+## **Hero Apex Test Result (API Name: Hero_Apex_Test_Result__c)**
 
+| Field Label      | API Name          | Data Type       		   | In Package      |
+|------------------|-------------------|-----------------------------------|-----------------|
+|Hero Apex Test Result Name| Name      |Text(80), auto number, required    |            |
+|Coding Assessment |Coding_Assessment__c|Master-Detail(Coding Assessment)  | _ExamHub_ |
+| Method Name      | Method_Name__c    | Text(100)                         | _ExamHub_       |
+| Passed           | Passed__c         | Checkbox required                 | _ExamHub_       |
 
 ## **Hero Assessment (API Name: Hero_Assessment__c)**
 
@@ -211,16 +218,6 @@ _Required In: Exam, Hero Hub_
 | Notes            | Notes__c        | HTML                        | _TrainerHub_  |
 | Overall Score    | Overall_Score__c| Percent                     | _TrainerHub_  |
 
-## **Hero Apex Test Result (API Name: Hero_Apex_Test_Result__c)**
-
-| Field Label      | API Name          | Data Type       		   | In Package      |
-|------------------|-------------------|-----------------------------------|-----------------|
-|Hero Apex Test Result Name| Name      |Text(80), auto number, required    |            |
-|Coding Assessment |Coding_Assessment__c|Master-Detail(Coding Assessment)  | _ExamHub_ |
-| Method Name      | Method_Name__c    | Text(100)                         | _ExamHub_       |
-| Passed           | Passed__c         | Checkbox required                 | _ExamHub_       |
-
-
 
 ## **QC Flag (API Name: QC_Flag__c)**
 
@@ -231,11 +228,8 @@ _Required In: Exam, Hero Hub_
 | QC Interview     | QC_Interview__c | Lookup (QC Interview)| QCHub |
 | Type             | Type__c         | Picklist | QCHub |
 
-| Relationship Name  | Child Object    | Field               |
-|--------------------|-----------------|---------------------|
 
-
-## **QC Interview (QC_Interview__c)**
+## **QC Interview (API Name: QC_Interview__c)**
 
 | Field Label            | API Name        | Data Type       		   | In Package      |
 |------------------|-----------------|-----------------------------|-----------------|
@@ -251,74 +245,66 @@ _Required In: Exam, Hero Hub_
 | QC_Flags__r	     | QC_Flag__c      |QC_Interview__c      |
 | QC_Question_Answers__r|QC_Question_Answer__c	|QC_Interview__c|
 
-
-## QC Question Answer (QC_Question_Answer__c)
+## **QC Question (API Name: QC_Question__c)**
 
 | Field Label            | API Name        | Data Type       		   | In Package      |
-|------------------|-----------------|-----------------------------|-----------------|
-| QC Question Answer Name| Name      | Text(80), auto number, required |             |
-| Score            | Score__c        | Number(3,2), required       | _QCHub_         |
-| Expected Answer  | Expected_Answer__c | Long Text Area           | _QCHub_ |
-| Hero Answer      | Hero_Answer__c  | Long Text Area              | _QCHub_ |
-| QC Interview     | QC_Interview__c | Master-Detail (QC Interview)| _QCHub_ |
-| Question         | Question__c     | Text Area(255)              | _QCHub_ |
+|------------------------|-----------------|-----------------------------  |-----------------|
+| QC Question Name       |Name                 | Text(80)                      ||
+| Expected Answer        | Expected_Answer__c  | Long Text Area (32768)    | _QCHub_ |
+| QC Question Deck       | QC_Question_Deck__c | Lookup (QC Question Deck) | _QCHub_ |
+| Question Body          | Question_Body__c    | Text Area (255), required | _QCHub_ |
 
 
+## **QC Question Answer (API Name: QC_Question_Answer__c)**
 
-## QC Question Deck (API Name: QC_Question_Deck__c)
+| Field Label            | API Name        | Data Type       		   | In Package      |
+|------------------------|-----------------|-----------------------------  |-----------------|
+| QC Question Answer Name| Name            | Text(80), auto number, required |               |
+| Score                  | Score__c        | Number(3,2), required           | _QCHub_ |
+| Expected Answer        | Expected_Answer__c | Long Text Area               | _QCHub_ |
+| Hero Answer            | Hero_Answer__c  | Long Text Area                  | _QCHub_ |
+| QC Interview           | QC_Interview__c | Master-Detail (QC Interview)    | _QCHub_ |
+| Question               | Question__c     | Text Area(255)                  | _QCHub_ |
 
-| Label | API Name | Data Type | In Package |
-|-|-|-|-|
-| Week__c | Week__c | Global Picklist | QCHub |
+## **Question Assignment (API Name: Question_Assignment__c)**
+_Dependent Package: Exam_
+_Required In: Exam_
 
-
-## QC Question (API Name: QC_Question__c)
-
-| Label | API Name | Data Type | In Package |
-|-|-|-|-|
-| Expected Answer | Expected_Answer__c  | Long Text Area | QCHub |
-| QC Question Deck | QC_Question_Deck__c | Lookup (QC Question Deck)| QCHub |
-| Question Body | Question_Body__c | Long Text Area | QCHub |
-
-
-## Question Assignment (API Name: Question_Assignment__c)
-
-Dependent Package: Exam
-Required In: Exam
-
-#### Required Fields
-
-| Label            | API Name            | Data Type       | In Package      |
+| Field Label            | API Name            | Data Type       | In Package      |
 |------------------|---------------------|-----------------|-----------------|
-| Exam Question    | Exam_Question__c    | Master-Detail   | Exam            |
-| Question Pool    | Question_Pool__c    | Master-Detail   | Exam            |
+| Question Assignment Name| Name         | Text(80), auto number, required ||           
+| Exam Question    | Exam_Question__c    | Master-Detail, required   | _Exam_ |
+| Question Pool    | Question_Pool__c    | Master-Detail, required   | _Exam_ |
+| CompoundKey      | CompoundKey__c      | Text Area(255)            | _Exam_ |
 
 
-#### Optional Fields
+##**QC Question Deck (API Name: QC_Question_Deck__c)**
 
-| Label                  | API Name                  | Data Type           | In Package          |
-|------------------------|---------------------------|---------------------|---------------------|
-| CompoundKey            | CompoundKey__c            | Text Area           | Exam                |
+| Field Label            | API Name        | Data Type       		   | In Package      |
+|------------------------|-----------------|-----------------------------  |-----------------|
+|Name                    | QC Question Deck Name| Text(80) | |
+| Week__c                | Week__c         | Picklist (255), restricted | _QCHub_ |
 
-
-## Question Pool (API Name: Question_Pool__c)
-
-Dependent Package: Exam
-Required In: Exam
-
-### Required Fields
-
-|Label|API Name|Data Type|In Package|
-|-|-|-|-|
-|N/A|
+###_Child Objects_
+| Relationship Name  | Child Object    | Field               |
+|--------------------|-----------------|---------------------| 
+|QC_Questions__r     |	QC_Question__c |QC_Question_Deck__c  |
 
 
-### Optional Fields
+## **Question Pool (API Name: Question_Pool__c)**
+_Dependent Package: Exam_
+_Required In: Exam_
 
-| Label                  | API Name                  | Data Type           |In Package            |
+| Field Label            | API Name                  | Data Type           |In Package            |
 |------------------------|---------------------------|---------------------|----------------------|
+| Question Pool Name     | Name                      | Text(80) ||
 | Number of Questions    | Number_Of_Questions__c    | Roll-up(COUNT)      |Exam                  |
 
+###_Child Objects_
+| Relationship Name  | Child Object           | Field               |
+|--------------------|------------------------|---------------------| 
+|Exam_Pools__r       |Exam_Pool_Assignment__c |Question_Pool__c |
+|Question_Assignments__r | Question_Assignment__c | Question_Pool__c|
 
 
 ## Skill (API Name: Skill__c)

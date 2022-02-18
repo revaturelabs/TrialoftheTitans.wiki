@@ -30,6 +30,7 @@
 
 ### Technical Jargon
 * [D3 Implementation](https://github.com/revaturelabs/TrialoftheTitans/wiki/D3-Reference)
+* [GIFT Format](https://docs.moodle.org/311/en/GIFT_format)
 
 
 ### Package Supplemental

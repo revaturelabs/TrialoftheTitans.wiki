@@ -246,23 +246,58 @@ Code Coverage: 100%
 Description: Allows the Hero to take the Exam. Holder component for each type of Question
 
 Attributes:
-* exam(Exam__c) - Holds the Exam Object based on the exam that is clicked
-* titan(Titan__c) - Holds the Titan Object based on Titan related to the Exam
-* titanName(String) - Name of Titan related to the exam
-* prevQuestions(Exam_Question[]) - Holds previous questions (Can be deprecated in next iteration. Not currently being used)
-* examQuestions(Exam_Question[]) - Holds all questions for the exam
-* questionNumber(Integer) - the questionNumber the Hero is on
-* questionAmount(Integer) - the question amount in the exam
-* questionsLoaded(Boolean) - holds the true/false value based on if the exam questions are loaded
-* examId(String) - holds Id of the Exam that is being taken
+* examId(Id), accId(Id) - Currently hard-coded values telling the controller which exam to grab from the org and which account is taking the exam (handled when submitting)
+* examQuestions(Exam_Question[]) - Holds an array of all of the exam questions, pulled from the Apex class ExamInterviewApexController. For each element, contains an object with the fields
+    * Question_Text__c: Question's body
+    * Question_Type__c: Read to know how to display the question (true/false, multiple choice, etc.)
+    * Id: Id of the question within the org
+    * Options__c: The possible answer choices to the question (delimited by ||)
+    * Correct_Answer_s__c: The correct answer to the question
+* examQuestionsState(Object[]): Holds an array pertaining to the state of each question (unanswered/answered/marked for review/flagged). Each element contains an object of the following form:
+    * questionNumber: Passed to the state tracker to display the table
+    * answered: True if the question is answered, false otherwise
+    * markedForReview: True if the question is marked for review, false otherwise
+    * flagged: True if the question is flagged, false otherwise
+* examQuestionOrder: Unused, must be included due to a Salesforce bug that hasn't been fixed (https://ideas.salesforce.com/s/idea/a0B8W00000GdknvUAB/delete-non-packaged-api-variables-from-managed-lwc-components). Actual question randomization is handled by other methods.
+* examAnswers(String[]): Holds an object that contains the current user's answers to the questions. It is keyed by the question number (after randomization) and its value is the answer entered. Used to allow the user to return to questions later.
+* answer(String): User-entered answer on the current question.
+* prevButtonDisabled(Boolean)/nextButtonDisabled(Boolean): Used to prevent the user from clicking 'Previous Question' on question 1 and 'Next Question' on the last question
+* questionNumber(Integer): Tracks the current question number, *indexed from 1*.
+* numberOfQuestions(Integer): Total number of questions in the exam
+* questionNumberTitleText(String): Getter method used to set the display of the current question number in the exam interface.
+
 
 Controller Methods:
-* assignExam: Makes a call to the AssignExamHelper. Handles the TakeExxamClickedEvent
-* loadExamQuestions: On a init, makes a call to the loadExamHelper
-* nextClick: On next button click, navigates to the question after questionNumber
-* prevClick: On prev button click, navigates to the question before questionNumber
-* submitClick: on submit click, submit the exam. Now sends info to the org and stores test results and hero answers 
-* setTItan: Not being used can be deleted in the next iteration
+* wiredExamQuestions: Main initialization procedure.
+    1. Calls the examFinder method in the Apex class ExamInterviewApexController, which returns the list of questions pertaining to the exam. 
+    2. Sets the number of questions, and calls shuffleQuestions to randomize the order
+    3. Calls createBlankExamAnswersList to initialize the answer list
+    4. Calls initializeQuestionsState to initialize the question state list
+    5. Calls updateQuestionComponent to update the interface	
+* updateQuestionComponent: Main display procedure. Called every time a question is navigated to. First resets the state component in order to update the table of states, then updates the question displayed to the current question, then pulls the previous answer from handleSetAnswer.
+* createBlankExamAnswersList: Populates examAnswers with blank answers for each question loaded.
+* initializeQuestionsState: Initializes examQuestionsState to a state of {questionNumber: [current question number], answered: false, markedForReview: false, flagged: false}.
+* shuffleQuestions/shuffleQuestionOrder: Randomizes the question order according to a bag randomizer, with an order retrieved from shuffleQuestionOrder (Returns an array of integers which is a bag-randomized order from 0 to numberOfQuestions.).
+* setCurrentQuestionAnsweredState: Called before a component update to update the state tracker whether or not the question is answered or not. It checks to see if the answer is not empty, and if so, sets the state of that question to answered. Currently does not handle partial answers.
+* flagCurrentQuestion: Called upon receiving a flag event, and sets the state of the current question to flagged: true.
+* markForReviewCurrentQuestion: Called upon received a markreview event from lwcFlagForReview component, and reverses the state of the current question's markedForReview (to allow the user to unmark for review as well)
+* answerUpdated: Receives an answerupdated event from lwcQuestion and sets answer to what was entered.
+* setExamAnswerToAnswerProvided: Updated examAnswers from the currently entered answer. Also calls setCurrentQuestionAnsweredState to update state
+* setCurrentAnswerToPreviouslyAnswered: Retrieves the previously entered answer, if one exists.
+* setPrevNextDisabled: sets prevButtonDisabled/nextButtonDisabled depending on the current question number.
+* prevClicked/nextClicked/gotoQuestion/gotoQuestionNumber: Handles question navigation. gotoQuestion handles the questionchange event from examOverview, which lets the user navigate to a specific question from clicking the state tracker. nextClicked/prevClicked navigate to the next/previous question. Main navigation/update procedure handled by gotoQuestionNumber, which takes a question number to navigate to and makes the following calls in order.
+    1. setExamAnswerToAnswerProvided: Updates examAnswers to the answer provided for the current question (and updates the state in order to function correctly upon submitting an exam)
+
+    2. THEN changes the question number: THE ORDER OF THIS HAPPENING IS VERY IMPORTANT
+
+    3. setCurrentAnswerToPreviouslyAnswered: Returns the previous answer if this question was already attempted and fills it in
+
+    4. updateQuestionComponent: Updates the component to the new question
+
+    5. setPrevNextDisabled: Disables previous/next if on the first/last question.
+
+* handleSubmit: Calls the submitExam method in the Apex class ExamInterviewApexController to handle submitting the exam.
+* handleSubmitAnswers: Calls the submitAnswers method in the Apex class ExamInterviewApexController to handle submitting the user's answers to the exam.
 
 Helper Methods:
 * assignExamHelper: Gets this information from the TakeExamClickedEvent, which holds the Exam that will be taken, assigns the correct Exam that will be taken by the Hero

@@ -41,7 +41,7 @@ _Required In: All_
 ### Record Types
 | Label            | API Name        | In Package | Description                   |
 |------------------|-----------------|------------|-------------------------------|
-| Hero		   | Hero            | Core	  | Record type for Hero Account  |
+| Hero		   | Hero            | _Core_	  | Record type for Hero Account  |
 
 
 ## Cohort (Cohort__c)
@@ -90,7 +90,12 @@ _Required In: Exam, Titan_
 | Default Passing Grade  | Default_Passing_Grade__c  | percent(3,0)        | _Exam_|
 | Default Time Limit     | Default_Time_Limit__c     | double(18,0)        | _Exam_|
 
-
+| Relationship Name  | Child Object    | Field               |
+|--------------------|-----------------|---------------------|
+|Exam_Pools__r |	Exam_Pool_Assignment__c	|Exam__c|
+|Exam_Results__r|	Exam_Result__c	|Exam__c|
+|Next_Exam__r|	Exam__c|	Next_Exam__c|
+|Titans__r	|Titan__c|	First_Exam__c|
 
 ## Exam Pool Assignment
 ### API Name: Exam_Pool_Assignment__c

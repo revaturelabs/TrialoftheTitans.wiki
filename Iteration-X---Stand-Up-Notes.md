@@ -173,7 +173,7 @@ _**Overall Plan**_ : Titan Hub and Hero Hub have completed their potions of the 
 ## Feb 18, 2022
 
 _**Overall Plan**_ : We began the merging process, connecting the Hero Hub and Titan Hub branches, both to test for any conflicts/bugs and to prepare for the Exam team's package. We discovered the Apex and Object permissions we needed to assign to our Customer User, which we use to log in and demonstrate Site functionality. CSS for Hero Hub is essentially complete (barring any minor alterations). 
-For Today : we should be combining the Exam Team's work today, giving us one branch to work with (for connectivity and bug fixing). We will also be handling more Documentation and other project details like presentation setup by the end of the day.
+For Today : We have fully merged our branches, including the Exam package (we have some minor file clean up). We will also be handling more Documentation and other project details like presentation setup by the end of the day.
 
 ### _**Exam Interview**_
 * _Working On_ : &emsp; We have all of our components assembled except for 1. Aside from a few bugs everything's working fine. We also have all of our components in a package.

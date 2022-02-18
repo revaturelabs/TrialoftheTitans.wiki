@@ -46,7 +46,8 @@
 
 ***
 
-## Package Overview or Package Documentation
+## Package Overview
+  ### Package Documentation
   ### Trial of the Titans Package
   * [QC Hub + Interview Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Documentation) - **Iteration 6**
   * [Trainer Hub + Cohort Page Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Trainer-Hub-(Oracle-Hub)-and-Cohort-Page-Documentation)   - **Iteration 6**

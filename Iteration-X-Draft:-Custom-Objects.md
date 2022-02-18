@@ -1,5 +1,5 @@
 # Custom Objects
-### Alphabetical List of Custom Objects and Standard Objects with Custom Fields 
+### Alphabetical List of Custom Objects and Standard Objects with Custom Fields and Child Objects
 
 ***
 
@@ -20,16 +20,16 @@
 | Type | Type__c | Picklist | TrainerHub |
 
 
-## Account
+## _Account_
 ### API Name: Account
-Dependent Package: Core
-Required In: All
+_Dependent Package: Core _
+_Required In: All_
 
 | Label            | API Name        | Data Type           | In Package |
 |------------------|-----------------|---------------------|------------|
-| Curriculum	   | Curriculum__c   | Lookup(Curriculum)  | Core       |
-| Squad            | Squad__c	     | Lookup(Squad)	   | HeroHub    |
-| Team		   | Team__c         | Lookup(Team)	   | Titan      |
+| Curriculum	   | Curriculum__c   | Lookup(Curriculum)  | _Core _      |
+| Squad            | Squad__c	     | Lookup(Squad)	   | _HeroHub    _|
+| Team		   | Team__c         | Lookup(Team)	   | _Titan      _|
 | Project          | Project__c      | Lookup(Project)     | Trainer    |
 | Cohort           | Cohort__c       | Lookup(Cohort )     |            |
 

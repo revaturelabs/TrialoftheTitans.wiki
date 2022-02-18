@@ -16,7 +16,8 @@ This package has the pageContainer.cmp, the main container that houses the entir
 
 
 ***
-###  Previous Iterations
+#  Previous Iterations
+***
 
 ## Style Variables
 Append -primary or -secondary to retrieve the appropriate color. 

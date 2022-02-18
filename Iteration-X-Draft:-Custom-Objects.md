@@ -89,8 +89,8 @@ _Required In: Exam, Titan_
 
 | Label                  | API Name                  | Data Type           | In Package	  |
 |------------------------|---------------------------|---------------------|--------------|
-|Exam Name               | Name                      | string (80)           |-|
-| Next Exam              | Next_Exam__c              | Lookup(Exam)        | _Exam_         |
+|Exam Name               | Name                      | string (80)         |-|
+| Next Exam              | Next_Exam__c              | Lookup(Exam)        | _Exam_       |
 | Titan                  | Titan__c                  | Lookup(Titan)       | _Exam_|
 | Default Passing Grade  | Default_Passing_Grade__c  | percent(3,0)        | _Exam_|
 | Default Time Limit     | Default_Time_Limit__c     | double(18,0)        | _Exam_|
@@ -225,35 +225,34 @@ _Required In: Exam, Hero Hub_
 |--------------------|-----------------|---------------------|
 |Hero_Apex_Test_Results__r|	Hero_Apex_Test_Result__c |	Coding_Assessment__c |
 
-## QC Flag (QC_Flag__c)
+## **QC Flag (QC_Flag__c)**
 
-| Label | API Name | Data Type | In Package |
-|-|-|-|-|
-| Account | Account__c | Lookup (Account) | QCHub |
-| Description | Description__c | Long Text Area | QCHub |
-| QC Interview | QC_Interview__c | Lookup (QC Interview)| QCHub |
-| Type | Type__c | Picklist | QCHub |
+| Label            | API Name        | Data Type       		   | In Package      |
+|------------------|-----------------|-----------------------------|-----------------|
+| Account          | Account__c      | Lookup (Account) | QCHub |
+| Description      | Description__c  | Long Text Area | QCHub |
+| QC Interview     | QC_Interview__c | Lookup (QC Interview)| QCHub |
+| Type             | Type__c         | Picklist | QCHub |
+
+| Relationship Name  | Child Object    | Field               |
+|--------------------|-----------------|---------------------|
 
 
-## QC Interview
-### API Name: QC_Interview__c
+## **QC Interview (QC_Interview__c)**
 
-### Required Fields
-
-|Label|API Name|Data Type|In Package|
-|-|-|-|-|
-|N/A|
-
-### Optional Fields
-
-| Label | API Name | Data Type | In Package |
-|-|-|-|-|
-| Account | Account__c | Lookup (Account) | QCHub |
-| Cohort | Cohort__c | Lookup (Cohort) | QCHub |
-| Finalized | Finalized__c | Checkbox | QCHub |
-| QC Score | QC_Score__c | Number | QCHub |
-| Week | Week__c | Global Picklist | QCHub |
-
+| Label            | API Name        | Data Type       		   | In Package      |
+|------------------|-----------------|-----------------------------|-----------------|
+| QC Name          | Name            | Text(80)                    |                 |
+| Account          | Account__c      | Lookup (Account)            | _QCHub_         |
+| Cohort           | Cohort__c       | Master-Detail (Cohort)      | _QCHub_         |
+| Finalized        | Finalized__c    | Checkbox, required          | _QCHub_         |
+| QC Score         | QC_Score__c     | Number                      | _QCHub_         |
+| Week             | Week__c         | Picklist(255) restricted    | _QCHub_         |
+  
+| Relationship Name  | Child Object    | Field               |
+|--------------------|-----------------|---------------------|      
+| QC_Flags__r	     | QC_Flag__c      |QC_Interview__c      |
+| QC_Question_Answers__r|QC_Question_Answer__c	|QC_Interview__c|
 
 ## QC Question Answer
 ### API Name: QC_Question_Answer__c

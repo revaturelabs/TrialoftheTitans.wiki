@@ -13,7 +13,7 @@ _Core package refers to Trial of the Titans Package_
 |Description       |Description__c   |textarea (32768)     | _TrainerHub_ |
 
 
-## **Account (Account)**
+## Account (Account)
 _Dependent Package: Core_
 _Required In: All_
 
@@ -44,7 +44,7 @@ _Required In: All_
 | Hero		   | Hero            | Core	  | Record type for Hero Account  |
 
 
-## **Cohort** (Cohort__c)
+## Cohort (Cohort__c)
 
 | Label              | API Name              | Data Type           | In Package  |
 |--------------------|-----------------------|---------------------|-------------|
@@ -62,45 +62,34 @@ _Required In: All_
 |Project_Reviews__r|	Project_Review__c|	Cohort__c|
 |QC_Interviews__r|	QC_Interview__c|	Cohort__c|
 
-## Curriculum
-### API Name: Curriculum__c
+## Curriculum (Curriculum__c)
+_Dependent Package: Core_
+_Required In: Core_
 
-Dependent Package: Core
-Required In: Core
+| Label              | API Name              | Data Type           | In Package  |
+|--------------------|-----------------------|---------------------|-------------|
+|Curriculum Name     |Name                   |string (80)          |-|
+|Technology          |Technology__c          |picklist (255), restricted|-|
 
-### Required Fields
-
-|Label|API Name|Data Type|In Package|
-|-|-|-|-|
-|N/A|
-
-### Optional Fields
-
-|Label|API Name|Data Type|In Package|
-|-|-|-|-|
-|N/A|
+| Relationship Name  | Child Object    | Field               |
+|--------------------|-----------------|---------------------|
+|Accounts__r	|Account	|Curriculum__c|
+|Cohorts__r	|Cohort__c	|Curriculum__c|
+|Titans__r	|Titan__c	|Curriculum__c|
 
 
-## Exam
-### API Name: Exam__c
-
-Dependent Package: Exam
-Required In: Exam, Titan
-
-#### Required Fields
-
-|Label|API Name|Data Type|In Package|
-|-|-|-|-|
-|N/A|
-
-#### Optional Fields
+## Exam (Exam__c)
+_Dependent Package: Exam_
+_Required In: Exam, Titan_
 
 | Label                  | API Name                  | Data Type           | In Package	  |
 |------------------------|---------------------------|---------------------|--------------|
-| Next Exam              | Next_Exam__c              | Lookup(Exam)        | Exam         |
-| Titan                  | Titan__c                  | Lookup(Titan)       | Exam         |
-| Default Passing Grade  | Default_Passing_Grade__c  | Percent(3,0)        | Exam	  |
-| Default Time Limit     | Default_Time_Limit__c     | Number(18,0)        | Exam         |
+|Exam Name               | Name                      | string (80)           |-|
+| Next Exam              | Next_Exam__c              | Lookup(Exam)        | _Exam_         |
+| Titan                  | Titan__c                  | Lookup(Titan)       | _Exam_|
+| Default Passing Grade  | Default_Passing_Grade__c  | percent(3,0)        | _Exam_|
+| Default Time Limit     | Default_Time_Limit__c     | double(18,0)        | _Exam_|
+
 
 
 ## Exam Pool Assignment

@@ -1,12 +1,38 @@
-# Iteration X (New)
 ***
+# Iteration X (New)
+
+## Hero Hub LWC Component Documentation
+    - titanDisplayBar
+        - navigation functionality to the Titan Hub page & Exam 
+          Interview page
+        - updated the handleOverview() and handleAdvance() function 
+          in the .js file
+        - handleOverview() gets the titanId and accountId
+        - handleAdvance() gets the examId and accountId
+        - updated the css
+        - sideBar
+        - updated the css in accordance with the expected wireframe
+
+## Hero Hub Aura Component Documentation
+    - HeroResultsPage (Trial of the Titans Package)
+        - exposed HeroResultPage.cmp on the Experience site for it 
+          to be configured as a theme on the HeroHub page
 
 ## Hero Hub Apex Class Documentation
-## Hero Hub Aura Component Documentation
-## Notes
+    - titanDisplayController.cls
+        - updated the function getUserNextExam to get the titanId 
+          and userId
+        - SOQL was used in Exam_Result__c to pull the 
+          titanId(Titan__c) and userId(Account__c)
+        - SOQL was used in Exam__c to pull the titanId
 
-#  Previous Iterations
+## Notes
+* Iteration 6 Hero Hub dependency chart is relevant.
+* No modifications made to Communication Suite.
+* No modifications made to Portfolio Feature.
+
 ***
+#  Previous Iterations
 
 ### <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" /> ITERATION 6 <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" /> 
 ## HeroHub Dependency Chart
@@ -14,7 +40,6 @@
 This package has the pageContainer.cmp, the main container that houses the entire app.
 
 <a href="https://ibb.co/zRH0QHd"><img src="https://i.ibb.co/wWrxBrt/Hero-Hub-Dependencies.png" alt="Hero-Hub-Dependencies" border="0"></a>
-
 
 ###  Other Iterations
 

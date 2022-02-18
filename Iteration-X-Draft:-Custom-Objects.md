@@ -9,9 +9,10 @@ _Core package refers to Trial of the Titans Package_
 
 ### Required Fields
 
-| API Name | Label | Data Type | In Package |
-|-|-|-|-|
-|N/A|
+| Label          | API Name  | Data Type | In Package |
+|Assessments Name|Name	| string (80)|           |
+|Assessment Type |Type__c|picklist (255), restricted|-|
+|Description|Description__c|textarea (32768)||
 
 ### Optional Fields
 

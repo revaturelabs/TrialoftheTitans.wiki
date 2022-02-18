@@ -16,7 +16,7 @@
 
 ### Data Modeling/Relationships
 * [Data Model](https://github.com/revaturelabs/TrialoftheTitans/wiki/Data-Model)
-* [Custom Objects (In package info outdated, needs revision, & must be placed in Data Model)](https://github.com/revaturelabs/TrialoftheTitans/wiki/Custom-Objects) - Jul 15 2021
+* [Custom Objects](https://github.com/revaturelabs/TrialoftheTitans/wiki/Custom-Objects) - Jul 15 2021 (In package info outdated, needs revision, & must be placed in Data Model)
 
 ### Issues & Suggestions
 * [Known Issues](https://github.com/revaturelabs/TrialoftheTitans/wiki/Known-Issues) - **Iteration 6**

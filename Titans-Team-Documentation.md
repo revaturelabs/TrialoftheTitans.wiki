@@ -1,9 +1,9 @@
 ***
 # Iteration X (New)
 
-## Hero Hub LWC Component Documentation
-## Hero Hub Aura Component Documentation
-## Hero Hub Apex Class Documentation
+## Titan Hub LWC Component Documentation
+## Titan Hub Aura Component Documentation
+## Titan Hub Apex Class Documentation
 ## Notes
 
 ***

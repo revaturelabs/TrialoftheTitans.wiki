@@ -25,7 +25,6 @@
 * [LWC Conversion](https://github.com/revaturelabs/TrialoftheTitans/wiki/Sitewide-LWC-Functionality-Chart)
 
 ### Iteration IX
-* [ERD](https://github.com/revaturelabs/TrialoftheTitans/wiki/*Iteration-IX-ERD)
 
 ### Iteration X
 * [Stand-Up Notes](https://github.com/revaturelabs/TrialoftheTitans/wiki/Iteration-X---Stand-Up-Notes)

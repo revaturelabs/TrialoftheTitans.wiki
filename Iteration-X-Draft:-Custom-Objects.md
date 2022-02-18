@@ -22,8 +22,9 @@ _Required In: All_
 | Curriculum	   | Curriculum__c   | Lookup(Curriculum)  | _Core_     |
 | Squad            | Squad__c	     | Lookup(Squad)	   | _HeroHub_  |
 | Team		   | Team__c         | Lookup(Team)	   | _Titan_    |
-| Project          | Project__c      | Lookup(Project)     | _Trainer_  |
 | Cohort           | Cohort__c       | Lookup(Cohort )     |            |
+| Active           | Active__c       | Picklist(255)       |            |
+|Weekly Arete Number| Weekly_Arete_Number__c | Roll-Up Summary double(18,2) | | 
 
 | Relationship Name  | Child Object    | Field               |
 |--------------------|-----------------|---------------------|

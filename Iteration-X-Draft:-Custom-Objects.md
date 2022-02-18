@@ -146,25 +146,26 @@ _Required In: Exam, Hero Hub_
 |Question_Assignments__r |	Question_Assignment__c |Exam_Question__c|
 
 
-## Exam Result (Exam_Result__c_
+## Exam Result (Exam_Result__c)
 _Dependent Package: Exam_
 _Required In: Hero Hub, Exam, Titan Page_
 
-START COPY HERE
 
 | Label                    | API Name                    | Data Type                           | In Package          |
 |--------------------------|-----------------------------|-------------------------------------|---------------------|
-| Account                  | Account__c                  | Lookup(Account)                     | Exam                |
+| Exam Result Number       | Name                        | string(80), auto number, required   | 
+|
+| Account                  | Account__c                  | Lookup(Account)                     | _Exam_                |
 | Exam                     | Exam__c                     | Lookup(Exam)                        | Exam                |
-| Graded                   | Graded__c	 	         | Checkbox                            | Exam                |
-| Pass                     | Pass__c	 	         | Formula(Checkbox)                   | Exam                |
+| Graded                   | Graded__c	 	         | Checkbox, required                  | Exam                |
+| Pass                     | Pass__c	 	         | Checkbox, required                  | Exam                |
 | Passing Grade Override   | Passing_Grade_Override__c   | Percent(3,0)                        | Exam                |
-| Score                    | Score__c	 	         | Formula(Percent)                    | Exam                |
-| Show Answer Explanations | Show_Answer_Explanations__c | Checkbox                            | Exam                |
-| Status                   | Status__c                   | Picklist                            | Exam                |
-| Time Limit Override      | Time_Limit_Override__c      | Number(18,0)                        | Exam                |
-| Total Answers            | Total_Answers__c            | Roll-Up Summary (COUNT Hero Answer) | Exam                |
-| Total Correct            | Total_Correct__c            | Roll-Up Summary (COUNT Hero Answer) | Exam                |
+| Score                    | Score__c	 	         | Formula, Percent(18,2)              | Exam                |
+| Show Answer Explanations | Show_Answer_Explanations__c | Checkbox, required                  | Exam                |
+| Status                   | Status__c                   | Picklist(255), restricted           | Exam                |
+| Time Limit Override      | Time_Limit_Override__c      | double(18,0)                        | Exam                |
+| Total Answers            | Total_Answers__c            | Roll-Up Summary (COUNT Hero Answer), double(18,0) | Exam                |,
+| Total Correct            | Total_Correct__c            | Roll-Up Summary (COUNT Hero Answer), double(18,0)| Exam                |
 
 
 ## Hero Answer

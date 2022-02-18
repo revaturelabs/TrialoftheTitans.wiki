@@ -2,11 +2,13 @@
 # Iteration X (New)
 
 ## Exam Interview LWC Component Documentation
+   * ## [Lightning Web Components](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components)
 
 ## Exam Interview Aura Component Documentation
+   * ## [Lightning Aura Components](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Aura-Components) _depricated?_
 
 ## Exam Interview Apex Class Documentation
-   * ## [Apex Classes](https://github.com/revaturelabs/TrialoftheTitans/wiki/Question-Flag-Apex-Classes)
+   * ## [Apex Classes](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Apex-Classes)
 
 ## Notes
 

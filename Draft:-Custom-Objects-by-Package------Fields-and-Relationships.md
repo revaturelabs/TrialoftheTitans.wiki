@@ -17,7 +17,7 @@ _Required In: All_
 | Active           | Active__c       | Picklist(255)       |            |
 |Weekly Arete Number| Weekly_Arete_Number__c | Roll-Up Summary double(18,2) | | 
 
-
+_Child Relationships_
 | Child Relationship Name  | Child Object    | Field               |
 |--------------------|-----------------|---------------------|
 | Contacts	     | Contact         | AccountId           | 
@@ -30,7 +30,7 @@ _Required In: All_
 | QC_Interviews__r    |	QC_Interview__c|	Account__c
 | Weekly_Aretes__r    |	Weekly_Arete__c	|Weekly_Arete_Number__c|
 
-### _Record Types_
+_Record Types_
 | Field Label      | API Name        | In Package | Description                   |
 |------------------|-----------------|------------|-------------------------------|
 | Hero		   | Hero            | _Core_	  | Record type for Hero Account  |
@@ -44,7 +44,7 @@ _Required In: All_
 |Assessment Type   |Type__c          | Picklist (255), restricted| _TrainerHub_ |
 |Description       |Description__c   | textarea (32768)     | _TrainerHub_ |
 
-### _Child Objects_
+_Child Relationships_
 | Relationship Name  | Child Object    | Field               |
 |--------------------|-----------------|---------------------|
 |Hero_Assessments__r |	Hero_Assessment__c|	Assessment__c|
@@ -61,7 +61,7 @@ _Required In: All_
 | QC Interview Count | QC_Interview_Count__c | Roll-up Summary double (18, 0)| _QCHub_ |
 | QC Interview Sum   | QC_Interview_Sum__c | Roll-up Summary double (5, 2)| _QCHub_ |
 
-### _Child Objects_
+_Child Relationships_
 | Relationship Name  | Child Object    | Field               |
 |--------------------|-----------------|---------------------|
 |Accounts__r|	Account|	Cohort__c|
@@ -96,7 +96,7 @@ _Required In: Core_
 | Passed           | Passed__c | Roll-Up Summary(COUNT Hero Apex Test Result), double(18,0) | _ExamHub_      |
 | Failed           | Failed__c | Roll-Up Summary(COUNT Hero Apex Test Result), double(18,0) | _ExamHub_      |
 
-### _Child Objects_
+_Child Relationships_
 | Relationship Name  | Child Object    | Field               |
 |--------------------|-----------------|---------------------|
 |Hero_Apex_Test_Results__r|	Hero_Apex_Test_Result__c |	Coding_Assessment__c |
@@ -319,26 +319,22 @@ _Required In: Exam_
 | Skill Type       | Skill_Type__c       | Multi-picklist(4,0), required, restricted|
 | Assignments      | Assignments__c      | Text(255), required   
 
+_Child Relationships_
 | Child Relationship Name  | Child Object           | Field               |
 |--------------------|------------------------|---------------------| 
 |Equivalencies__r    | Equivalency__c	      | Skill__c            |
 |Question_Assignments__r | Question_Assignment__c | Question_Pool__c|
 |Exam_Questions__r   | Exam_Question__c	      | Skill__c            |
 
-## Squad
-### API Name: Squad__c
+## Squad (API Name: Squad__c)
  
-### Required Fields
+| Field Label      | API Name            | Data Type       | In Package |
+|------------------|---------------------|-----------------|------------|
+| Squad Name       | Name                | Text(80)        |- |
+| Team             | Team__c             | Master-Detail(Team)| -|
+| Score            | Score__c            | Double(18,0)    | -|
 
-| Label            | API Name        | Data Type          |
-|------------------|-----------------|--------------------|
-| Team             | Team__c         | Master-Detail(Team)|
 
-### Optional Fields
-
-| Label                  | API Name                  | Data Type           |
-|------------------------|---------------------------|---------------------|
-| Score                  | Score__c                  | Number              |
 
 
 ## Team

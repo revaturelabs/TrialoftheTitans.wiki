@@ -112,7 +112,7 @@ _Required In: Exam, Titan_
 | Next Exam              | Next_Exam__c              | Lookup(Exam)        | _Exam_       |
 | Titan                  | Titan__c                  | Lookup(Titan)       | _Exam_|
 | Default Passing Grade  | Default_Passing_Grade__c  | percent(3,0)        | _Exam_|
-| Default Time Limit     | Default_Time_Limit__c     | double(18,0)        | _Exam_|
+| Default Time Limit     | Default_Time_Limit__c     | double(18,0)        | _xam_|
 
 | Relationship Name  | Child Object    | Field               |
 |--------------------|-----------------|---------------------|
@@ -471,20 +471,6 @@ Required In: Trainer
 |Notes | Notes__c | Text | Trainer |
 |Overall Score | Overall_Score__c | Percent | Trainer |
 
-## Coding Assessment
-### Coding_Assessment__c
-
-Dependent Package: Trainer
-Required In: Trainer
-
-### Fields
-
-|Label|API Name|Data Type|In Package|
-|-|-|-|-|
-|Passed | Passed__c | Summary | Trainer |
-|Failed | Failed__c | Summary | Trainer |
-|Percent Passed | Percent_Passed__c | Percent | Trainer |
-|Titan | Titan__c | Lookup(Titan) | Trainer |
 
 ## Hero Apex Test Results
 ### Hero_Apex_Test_Results__c

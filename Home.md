@@ -1,6 +1,6 @@
 # Welcome to the TrialoftheTitans wiki!
 
-# Installation Instructions
+### Installation Instructions
 * [Development Environment Instructions](https://github.com/revaturelabs/TrialoftheTitans/wiki/Development-Environment-Instructions) (update, out-of-date)
 
 ### Site Setup

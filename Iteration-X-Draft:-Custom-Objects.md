@@ -12,6 +12,10 @@ _Core package refers to Trial of the Titans Package_
 |Assessment Type   |Type__c          |picklist (255), restricted| _TrainerHub_ |
 |Description       |Description__c   |textarea (32768)     | _TrainerHub_ |
 
+| Relationship Name  | Child Object    | Field               |
+|--------------------|-----------------|---------------------|
+|Hero_Assessments__r |	Hero_Assessment__c|	Assessment__c|
+
 
 ## Account (Account)
 _Dependent Package: Core_

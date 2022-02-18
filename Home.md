@@ -44,7 +44,7 @@
   ### Chart Package
   ### Hero Hub Package
   * [Hero Hub Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Hero-Hub-Documentation) - **Iteration 6**
-  * Titan Hub Package
+  ### Titan Hub Package
   * [Titans Team Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Titans-Team-Documentation) - **Iteration 6**
   * [Trainer Hub + Cohort Page Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Trainer-Hub-(Oracle-Hub)-and-Cohort-Page-Documentation)   - **Iteration 6**
   * [Mock Interview Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Mock-Interview) - **Iteration 6**

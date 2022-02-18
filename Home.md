@@ -16,6 +16,10 @@
 * [Data Model](https://github.com/revaturelabs/TrialoftheTitans/wiki/Data-Model)
 * [Custom Objects (In package info outdated, needs revision, & must be placed in Data Model)](https://github.com/revaturelabs/TrialoftheTitans/wiki/Custom-Objects) - Jul 15 2021
 
+***
+
+## Resources
+
 ### Technical Jargon
 * [D3 Implementation](https://github.com/revaturelabs/TrialoftheTitans/wiki/D3-Reference)
 * [Data Factory Implementation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Data-Factory-Implementation) - **Iteration 6**

@@ -156,7 +156,7 @@ _Required In: Exam, Hero Hub_
 | Is Active              | ?                         | Checkbox            | _Exam Question Flag Package_ |
 | isFlagged              | isFlagged__c              | Checkbox            | _Exam Question Flag Package_ |
 
-###_Child Objects_
+### _Child Objects_
 | Relationship Name  | Child Object    | Field               |
 |--------------------|-----------------|---------------------|
 |Hero_Answers__r     |	Hero_Answer__c |Exam_Question__c     |

@@ -199,7 +199,7 @@ _Required In: Exam, Hero Hub_
 | Relationship Name  | Child Object    | Field               |
 |--------------------|-----------------|---------------------|
 
-## Hero Apex Test Result (Hero_Apex_Test_Result__c)
+## **Hero Apex Test Result (Hero_Apex_Test_Result__c)**
 
 | Label            | API Name        | Data Type       		   | In Package      |
 |------------------|-----------------|-----------------------------|-----------------|
@@ -208,16 +208,14 @@ _Required In: Exam, Hero Hub_
 | Method Name      | Method_Name__c  | Text(100)                   | _ExamHub_       |
 | Passed           | Passed__c       | Checkbox required           | _ExamHub_b      |
 
+| Relationship Name  | Child Object    | Field               |
+|--------------------|-----------------|---------------------|
+
 ## Coding Assessment (Coding_Assessment__c)
 
-### Required Fields
-|Label|API Name|Data Type|In Package|
-|Titan|Titan__c|Lookup(Titan)|ExamHub|
-
-### Optional Fields
-
-| Label | API Name | Data Type | In Package |
-|-|-|-|-|
+| Label            | API Name        | Data Type       		   | In Package      |
+|------------------|-----------------|-----------------------------|-----------------|
+|Titan             |Titan__c          |Lookup(Titan)               |_ExamHub_        |
 | Percent Passed | Percent_Passed__c | Formula(Percent) | ExamHub |
 | Passed | Passed__c | Roll-Up Summary(COUNT Hero Apex Test Result) | ExamHub |
 | Failed | Failed__c | Roll-Up Summary(COUNT Hero Apex Test Result) | ExamHub |

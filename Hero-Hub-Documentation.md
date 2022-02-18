@@ -2,7 +2,7 @@
 # Iteration X (New)
 
 ## Hero Hub LWC Component Documentation
-    - titanDisplayBar
+    * titanDisplayBar
         - navigation functionality to the Titan Hub page & Exam 
           Interview page
         - updated the handleOverview() and handleAdvance() function 
@@ -14,12 +14,12 @@
         - updated the css in accordance with the expected wireframe
 
 ## Hero Hub Aura Component Documentation
-    - HeroResultsPage (Trial of the Titans Package)
+    * HeroResultsPage (Trial of the Titans Package)
         - exposed HeroResultPage.cmp on the Experience site for it 
           to be configured as a theme on the HeroHub page
 
 ## Hero Hub Apex Class Documentation
-    - titanDisplayController.cls
+    * titanDisplayController.cls
         - updated the function getUserNextExam to get the titanId 
           and userId
         - SOQL was used in Exam_Result__c to pull the 
@@ -27,9 +27,9 @@
         - SOQL was used in Exam__c to pull the titanId
 
 ## Notes
-* Iteration 6 Hero Hub dependency chart is relevant.
-* No modifications made to Communication Suite.
-* No modifications made to Portfolio Feature.
+   * Iteration 6 Hero Hub dependency chart is relevant.
+   * No modifications made to Communication Suite.
+   * No modifications made to Portfolio Feature.
 
 ***
 #  Previous Iterations

@@ -17,7 +17,7 @@ _Core package refers to Trial of the Titans Package_
 |Hero_Assessments__r |	Hero_Assessment__c|	Assessment__c|
 
 
-## Account (Account)
+##** Account (Account)**
 _Dependent Package: Core_
 _Required In: All_
 
@@ -196,23 +196,19 @@ _Required In: Exam, Hero Hub_
 | Notes            | Notes__c        | HTML                        | _TrainerHub_  |
 | Overall Score    | Overall_Score__c| Percent                     | _TrainerHub_  |
 
-## Hero Apex Test Result
-### API Name: Hero_Apex_Test_Result__c
+| Relationship Name  | Child Object    | Field               |
+|--------------------|-----------------|---------------------|
 
-### Required Fields
-|Label|API Name|Data Type|In Package|
-|-|-|-|-|
-|Coding Assessment|Coding_Assessment__c|Master-Detail(Coding Assessment)|ExamHub|
+## Hero Apex Test Result (Hero_Apex_Test_Result__c)
 
-### Optional Fields
+| Label            | API Name        | Data Type       		   | In Package      |
+|------------------|-----------------|-----------------------------|-----------------|
+|Hero Apex Test Result Name| Name    |string (80), auto number, required|            |
+|Coding Assessment |Coding_Assessment__c|Master-Detail(Coding Assessment)| _ExamHub_ |
+| Method Name      | Method_Name__c  | Text(100)                   | _ExamHub_       |
+| Passed           | Passed__c       | Checkbox required           | _ExamHub_b      |
 
-| Label | API Name | Data Type | In Package |
-|-|-|-|-|
-| Method Name | Method_Name__c | Text(100) | ExamHub |
-| Passed | Passed__c | Checkbox | ExamHub |
-
-## Coding Assessment
-### API Name: Coding_Assessment__c
+## Coding Assessment (Coding_Assessment__c)
 
 ### Required Fields
 |Label|API Name|Data Type|In Package|

@@ -16,7 +16,7 @@
 
 ### Data Modeling/Relationships
 * [Data Model](https://github.com/revaturelabs/TrialoftheTitans/wiki/Data-Model)
-* [Custom Objects & Fields](https://github.com/revaturelabs/TrialoftheTitans/wiki/Iteration-X-Draft:-Custom-Objects-by-Package---Fields-and-Relationships)
+* [Custom Objects & Fields](https://github.com/revaturelabs/TrialoftheTitans/wiki/Draft:-Custom-Objects-by-Package------Fields-and-Relationships)
 
 ### Issues & Suggestions
 * [Known Issues](https://github.com/revaturelabs/TrialoftheTitans/wiki/Known-Issues) - **Iteration 6** (Update or Archive?)

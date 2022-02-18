@@ -34,3 +34,4 @@
 
 * [Entity Relationship Diagram](https://github.com/revaturelabs/TrialoftheTitans/wiki/Entity-Relationship-Diagram)
 * [Package Object + Fields](https://github.com/revaturelabs/TrialoftheTitans/wiki/Package---Objects-&-Fields)
+* [Custom Objects](https://github.com/revaturelabs/TrialoftheTitans/wiki/Custom-Objects) - Jul 15 2021

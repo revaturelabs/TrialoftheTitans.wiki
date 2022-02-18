@@ -62,7 +62,7 @@
   * [Titans Team Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Titans-Team-Documentation) - **Iteration 6**
 
   ### Exam Interview Hub Package
-  * [Exam Hub Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Documentation) - **Iteration 6**
+  * [Exam Interview Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Documentation) - **Iteration 6**
   * [Exam Question Flag Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Question-Flag-Documentation) - **Iteration 8**
 
 ***

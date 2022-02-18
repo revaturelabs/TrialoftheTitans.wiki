@@ -46,25 +46,17 @@ _Required In: All_
 | Hero		   | Hero            | Core	  | Record type for Hero Account  |
 
 
-## Cohort
+## **Cohort**
 ### API Name: Cohort__c
-
-### Required Fields
-
-|Label|API Name|Data Type|In Package|
-|-|-|-|-|
-|N/A|
-
-### Optional Fields
 
 | Label              | API Name              | Data Type           | In Package  |
 |--------------------|-----------------------|---------------------|-------------|
-| Curriculum         | Curriculum__c         | Lookup(Curriculum)  | Core        |
-| Active | Active__c | Checkbox| QCHub |
-| Average Score | Average_Score__c | Number | QCHub |
-| QC Interview Count | QC_Interview_Count__c | Roll-up Summary| QCHub |
-| QC Interview Sum | QC_Interview_Sum__c | Roll-up Summary | QCHub |
-|Project| Project__c | Lookup(Project) | TrainerHub
+|Cohort Name         |Name                   |string (80)          |             |
+|Curriculum          | Curriculum__c         | Lookup(Curriculum)  | _Core_      |
+|Currently Active    | Active__c             | Checkbox, required  | _QCHub_     |
+| Average Score      | Average_Score__c      | Formula double (18, 2) | _QCHub_  |
+| QC Interview Count | QC_Interview_Count__c | Roll-up Summary double (18, 0)| _QCHub_ |
+| QC Interview Sum | QC_Interview_Sum__c | Roll-up Summary double (5, 2)| _QCHub_ |
 
 
 ## Curriculum

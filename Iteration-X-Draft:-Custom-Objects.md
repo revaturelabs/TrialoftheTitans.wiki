@@ -8,7 +8,7 @@
 
 ### Required Fields
 
-| Label | API Name | Data Type | In Package |
+| API Name | Label | Data Type | In Package |
 |-|-|-|-|
 |N/A|
 

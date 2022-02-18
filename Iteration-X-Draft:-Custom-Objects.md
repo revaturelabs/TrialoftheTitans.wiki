@@ -13,8 +13,7 @@ _Core package refers to Trial of the Titans Package_
 |Description       |Description__c   |textarea (32768)     | _TrainerHub_ |
 
 
-## **Account**
-### API Name: Account
+## **Account (Account)**
 _Dependent Package: Core_
 _Required In: All_
 
@@ -45,8 +44,7 @@ _Required In: All_
 | Hero		   | Hero            | Core	  | Record type for Hero Account  |
 
 
-## **Cohort**
-### API Name: Cohort__c
+## **Cohort** (Cohort__c)
 
 | Label              | API Name              | Data Type           | In Package  |
 |--------------------|-----------------------|---------------------|-------------|

@@ -58,7 +58,7 @@ _Required In: All_
 |Currently Active    | Active__c             | Checkbox, required  | _QCHub_     |
 | Average Score      | Average_Score__c      | Formula double (18, 2) | _QCHub_  |
 | QC Interview Count | QC_Interview_Count__c | Roll-up Summary double (18, 0)| _QCHub_ |
-| QC Interview Sum | QC_Interview_Sum__c | Roll-up Summary double (5, 2)| _QCHub_ |
+| QC Interview Sum   | QC_Interview_Sum__c | Roll-up Summary double (5, 2)| _QCHub_ |
 
 | Relationship Name  | Child Object    | Field               |
 |--------------------|-----------------|---------------------|
@@ -146,7 +146,7 @@ _Required In: Exam, Hero Hub_
 |Question_Assignments__r |	Question_Assignment__c |Exam_Question__c|
 
 
-## Exam Result (Exam_Result__c)
+## **Exam Result (Exam_Result__c)**
 _Dependent Package: Exam_
 _Required In: Hero Hub, Exam, Titan Page_
 
@@ -166,43 +166,35 @@ _Required In: Hero Hub, Exam, Titan Page_
 | Total Answers            | Total_Answers__c            | Roll-Up Summary (COUNT Hero Answer), double(18,0) | _Exam_                |
 | Total Correct            | Total_Correct__c            | Roll-Up Summary (COUNT Hero Answer), double(18,0)| _Exam_                |
 
+| Relationship Name  | Child Object    | Field               |
+|--------------------|-----------------|---------------------|
+|Hero_Answers__r     |	Hero_Answer__c | Exam_Result__c      |
 
-## Hero Answer (Hero_Answer__c)
- 
-Dependent Package: Exam
-Required In: Exam, Hero Hub
-
-#### Required Fields
+## **Hero Answer (Hero_Answer__c)**
+_Dependent Package: Exam_
+_Required In: Exam, Hero Hub_
 
 | Label            | API Name        | Data Type       		   | In Package      |
 |------------------|-----------------|-----------------------------|-----------------|
-| Exam Question    | Exam_Question__c| Master-Detail(Exam Question)| Exam	     |
-| Exam Result      | Exam_Result__c  | Master-Detail(Exam Result)  | Exam      	     |
+| Name	           |Hero Answer Number |string (80) auto number required |           |
+| Answer Choice    |Answer_Choice__c |textarea (32768)             |                 |
+| Exam Question    | Exam_Question__c| Master-Detail(Exam Question)| _Exam_	     |
+| Exam Result      | Exam_Result__c  | Master-Detail(Exam Result)  | _Exam_          |  
+| Correct          | Correct__c      | Checkbox required           | _Exam_          |
 
-#### Optional Fields
-
-| Label                  | API Name                  | Data Type           | In Package          |
-|------------------------|---------------------------|---------------------|---------------------|
-| Correct                | Correct__c                | Checkbox            | Exam                |
+| Relationship Name  | Child Object    | Field               |
+|--------------------|-----------------|---------------------|
 
 
-## Hero Assessment
-### API Name: Hero_Assessment__c
+## **Hero Assessment (Hero_Assessment__c)**
 
-### Required Fields
-
-|Label|API Name|Data Type|In Package|
-|-|-|-|-|
-|N/A|
-
-### Optional Fields
-
-| Label | API Name | Data Type | In Package |
-|-|-|-|-|
-| Assessment | Assessment__c | Master-Detail | TrainerHub  |
-| Hero | Hero__c | Master-Detail | TrainerHub  |
-| Notes | Notes__c | HTML | TrainerHub  |
-| Overall Score | Overall_Score__c | Percent | TrainerHub  |
+| Label            | API Name        | Data Type       		   | In Package      |
+|------------------|-----------------|-----------------------------|-----------------|
+| Hero Assessment Name | Name        | string (80), auto number, required|         |
+| Assessment       | Assessment__c   | Master-Detail               | _TrainerHub_  |
+| Hero             | Hero__c         | Master-Detail               | _TrainerHub_  |
+| Notes            | Notes__c        | HTML                        | _TrainerHub_  |
+| Overall Score    | Overall_Score__c| Percent                     | _TrainerHub_  |
 
 ## Hero Apex Test Result
 ### API Name: Hero_Apex_Test_Result__c

@@ -37,7 +37,7 @@ This package has the pageContainer.cmp, the main container that houses the entir
 
 <a href="https://ibb.co/zRH0QHd"><img src="https://i.ibb.co/wWrxBrt/Hero-Hub-Dependencies.png" alt="Hero-Hub-Dependencies" border="0"></a>
 
-##  Other Iterations
+##  OTHER ITERATIONS
 
 ## Style Variables
 Append -primary or -secondary to retrieve the appropriate color. 

@@ -1,7 +1,3 @@
-Directory of old / deprecated notes 
-
-(in progress>
-
 ### Iteration I 
 * n/a
 

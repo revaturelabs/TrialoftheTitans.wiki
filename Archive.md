@@ -6,7 +6,6 @@
 
 ### Iteration III
 * [Mock Interview](https://github.com/revaturelabs/TrialoftheTitans/wiki/Mock-Interview)
-* [Entity Relationship Diagram](https://github.com/revaturelabs/TrialoftheTitans/wiki/Entity-Relationship-Diagram)
 
 ### Iteration IV
 * n/a 
@@ -29,5 +28,8 @@
 ### Iteration X
 * [Stand-Up Notes](https://github.com/revaturelabs/TrialoftheTitans/wiki/Iteration-X---Stand-Up-Notes)
 
+***
 
-![ERD 9](https://user-images.githubusercontent.com/95704756/154524816-ebd2343f-de6a-499a-8488-ab85ee9fc1f3.JPG)
+### Other
+
+* [Entity Relationship Diagram](https://github.com/revaturelabs/TrialoftheTitans/wiki/Entity-Relationship-Diagram)

@@ -80,6 +80,7 @@ _Required In: Core_
 |Curriculum Name     |Name                   |Text(80)          |-|
 |Technology          |Technology__c          |picklist (255), restricted|-|
 
+_Child Relationships_
 | Relationship Name  | Child Object    | Field               |
 |--------------------|-----------------|---------------------|
 |Accounts__r	|Account	|Curriculum__c|
@@ -114,6 +115,7 @@ _Required In: Exam, Titan_
 | Default Passing Grade  | Default_Passing_Grade__c  | percent(3,0)        | _Exam_|
 | Default Time Limit     | Default_Time_Limit__c     | double(18,0)        | _xam_|
 
+_Child Relationships_
 | Relationship Name  | Child Object    | Field               |
 |--------------------|-----------------|---------------------|
 |Exam_Pools__r       |	Exam_Pool_Assignment__c	|Exam__c|
@@ -183,6 +185,7 @@ _Required In: Hero Hub, Exam, Titan Page_
 | Total Answers            | Total_Answers__c            | Roll-Up Summary (COUNT Hero Answer), double(18,0) | _Exam_  |
 | Total Correct            | Total_Correct__c            | Roll-Up Summary (COUNT Hero Answer), double(18,0)| _Exam_   |
 
+_Child Relationships_
 | Relationship Name  | Child Object    | Field               |
 |--------------------|-----------------|---------------------|
 |Hero_Answers__r     |	Hero_Answer__c | Exam_Result__c      |
@@ -209,8 +212,8 @@ _Required In: Exam, Hero Hub_
 | Passed           | Passed__c         | Checkbox required                 | _ExamHub_       |
 
 ## **Hero Assessment (API Name: Hero_Assessment__c)**
-_Dependent Package: Trainer_
-_Required In: Trainer_
+_Dependent Package: TrainerHub_
+_Required In: TrainerHub_
 
 | Field Label            | API Name        | Data Type       		   | In Package      |
 |------------------|-----------------|-----------------------------|-----------------|
@@ -225,10 +228,10 @@ _Required In: Trainer_
 
 | Field Label            | API Name        | Data Type       		   | In Package      |
 |------------------|-----------------|-----------------------------|-----------------|
-| Account          | Account__c      | Lookup (Account) | QCHub |
-| Description      | Description__c  | Long Text Area | QCHub |
-| QC Interview     | QC_Interview__c | Lookup (QC Interview)| QCHub |
-| Type             | Type__c         | Picklist | QCHub |
+| Account          | Account__c      | Lookup (Account)            | QCHub |
+| Description      | Description__c  | Long Text Area              | QCHub |
+| QC Interview     | QC_Interview__c | Lookup (QC Interview)       | QCHub |
+| Type             | Type__c         | Picklist(255), restricred   | QCHub |
 
 
 ## **QC Interview (API Name: QC_Interview__c)**

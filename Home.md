@@ -18,11 +18,11 @@
 ### Technical Jargon
 * [D3 Implementation](https://github.com/revaturelabs/TrialoftheTitans/wiki/D3-Reference)
 
-## Package Supplemental
+### Package Supplemental
 
 * [Package-Based Development Rundown](https://github.com/revaturelabs/TrialoftheTitans/wiki/Package-Based-Development-Rundown) - June 4 2021
 
-## Styling Standards
+### Styling Standards
 - [Apex Style Guide](https://hackmd.io/-PO2OOr1Q3ipaWF4rLBnlg) - May 2021
 - [Aura Components Style Guide](https://hackmd.io/_8Xio2EFQTCH40d6IbsCCQ) - May 2021
 - [HTML/CSS Style Guide](https://hackmd.io/aP0GiMi_Q8S-zWPrl8d7EQ) - May 2021

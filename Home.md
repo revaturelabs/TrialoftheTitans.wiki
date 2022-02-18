@@ -18,6 +18,17 @@
 ### Technical Jargon
 * [D3 Implementation](https://github.com/revaturelabs/TrialoftheTitans/wiki/D3-Reference)
 
+## Package Supplemental
+
+* [Package-Based Development Rundown](https://github.com/revaturelabs/TrialoftheTitans/wiki/Package-Based-Development-Rundown) - June 4 2021
+
+## Styling Standards
+- [Apex Style Guide](https://hackmd.io/-PO2OOr1Q3ipaWF4rLBnlg) - May 2021
+- [Aura Components Style Guide](https://hackmd.io/_8Xio2EFQTCH40d6IbsCCQ) - May 2021
+- [HTML/CSS Style Guide](https://hackmd.io/aP0GiMi_Q8S-zWPrl8d7EQ) - May 2021
+- [JavaScript Style Guide](https://hackmd.io/8NvumSgkRA29Azga37eEeQ) - May 2021
+- [LWC Style Guide](https://hackmd.io/DnA9o-kmSxKj9jh6eNehzg) - May 2021
+
 ### out-of-date
 * [Known Issues](https://github.com/revaturelabs/TrialoftheTitans/wiki/Known-Issues) - **Iteration 6**
 * [Data Factory Implementation (Do not archive belongs to Trial of The Titans package)](https://github.com/revaturelabs/TrialoftheTitans/wiki/Data-Factory-Implementation) - **Iteration 6**
@@ -42,19 +53,6 @@
 * [Trainer Hub + Cohort Page Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Trainer-Hub-(Oracle-Hub)-and-Cohort-Page-Documentation)   - **Iteration 6**
 * [Mock Interview Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Mock-Interview) - **Iteration 6**
 * [Exam Question Flag Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Question-Flag-Documentation) - **Iteration 8**
-
-***
-
-## Package Supplemental
-
-* [Package-Based Development Rundown](https://github.com/revaturelabs/TrialoftheTitans/wiki/Package-Based-Development-Rundown) - June 4 2021
-
-## Styling Standards
-- [Apex Style Guide](https://hackmd.io/-PO2OOr1Q3ipaWF4rLBnlg) - May 2021
-- [Aura Components Style Guide](https://hackmd.io/_8Xio2EFQTCH40d6IbsCCQ) - May 2021
-- [HTML/CSS Style Guide](https://hackmd.io/aP0GiMi_Q8S-zWPrl8d7EQ) - May 2021
-- [JavaScript Style Guide](https://hackmd.io/8NvumSgkRA29Azga37eEeQ) - May 2021
-- [LWC Style Guide](https://hackmd.io/DnA9o-kmSxKj9jh6eNehzg) - May 2021
 
 ***
 

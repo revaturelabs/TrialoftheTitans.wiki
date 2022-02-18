@@ -156,20 +156,19 @@ _Required In: Hero Hub, Exam, Titan Page_
 | Exam Result Number       | Name                        | string(80), auto number, required   | 
 |
 | Account                  | Account__c                  | Lookup(Account)                     | _Exam_                |
-| Exam                     | Exam__c                     | Lookup(Exam)                        | Exam                |
-| Graded                   | Graded__c	 	         | Checkbox, required                  | Exam                |
-| Pass                     | Pass__c	 	         | Checkbox, required                  | Exam                |
-| Passing Grade Override   | Passing_Grade_Override__c   | Percent(3,0)                        | Exam                |
-| Score                    | Score__c	 	         | Formula, Percent(18,2)              | Exam                |
-| Show Answer Explanations | Show_Answer_Explanations__c | Checkbox, required                  | Exam                |
-| Status                   | Status__c                   | Picklist(255), restricted           | Exam                |
-| Time Limit Override      | Time_Limit_Override__c      | double(18,0)                        | Exam                |
-| Total Answers            | Total_Answers__c            | Roll-Up Summary (COUNT Hero Answer), double(18,0) | Exam                |,
-| Total Correct            | Total_Correct__c            | Roll-Up Summary (COUNT Hero Answer), double(18,0)| Exam                |
+| Exam                     | Exam__c                     | Lookup(Exam)                        | _Exam_                |
+| Graded                   | Graded__c	 	         | Checkbox, required                  | _Exam_                |
+| Pass                     | Pass__c	 	         | Checkbox, required                  | _Exam_                |
+| Passing Grade Override   | Passing_Grade_Override__c   | Percent(3,0)                        | _Exam_                |
+| Score                    | Score__c	 	         | Formula, Percent(18,2)              | _Exam_                |
+| Show Answer Explanations | Show_Answer_Explanations__c | Checkbox, required                  | _Exam_                |
+| Status                   | Status__c                   | Picklist(255), restricted           | _Exam_                |
+| Time Limit Override      | Time_Limit_Override__c      | double(18,0)                        | _Exam_                |
+| Total Answers            | Total_Answers__c            | Roll-Up Summary (COUNT Hero Answer), double(18,0) | _Exam_                |
+| Total Correct            | Total_Correct__c            | Roll-Up Summary (COUNT Hero Answer), double(18,0)| _Exam_                |
 
 
-## Hero Answer
-### API Name: Hero_Answer__c
+## Hero Answer (Hero_Answer__c)
  
 Dependent Package: Exam
 Required In: Exam, Hero Hub

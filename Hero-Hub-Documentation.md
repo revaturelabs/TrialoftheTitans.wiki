@@ -23,7 +23,7 @@
         - SOQL was used in Exam__c to pull the titanId.
 
 ## Notes
-   * Iteration 6 Hero Hub dependency chart is relevant.
+   * Iteration 6 Hero Hub dependency chart is relevant. View Previous Iterations section below.
    * No modifications made to Communication Suite.
    * No modifications made to Portfolio Feature.
 

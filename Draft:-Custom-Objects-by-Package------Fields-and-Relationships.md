@@ -354,12 +354,16 @@ _Child Relationships_
 |--------------------|------------------------|---------------------| 
 | Squads__r          | Squad__c               | Team__c             |
 
-#RESUME HERE
+
 ## **Titan (API Name: Titan__c)**            
 
-| Label            | API Name        | Data Type         |
-|------------------|-----------------|-------------------|
-| Technology       | Technology__c   | Global Picklist   | 
+| Field Label      | API Name        | Data Type         | In Package |
+|------------------|-----------------|-------------------|-------------------|
+| Titan Name       | Name            | Text(80)          ||
+| Technology       | Technology__c   | Picklist(255), required, restricted   | |
+| Curriculum | Curriculum__c | Lookup ||
+| First Exam | First_Exam__c | Lookup ||
+
 
 
 ### Optional Fields

@@ -135,7 +135,7 @@ _Required In: Exam, Hero Hub_
 | Number To Pull   | Number_To_Pull__c  | double (18, 0)           | _Exam_	     |
 
 
-## **Exam Question (API Name: Exam_Question__c)  **
+## **Exam Question (API Name: Exam_Question__c)**
 _Dependent Package: Exam_
 _Required In: Exam, Hero Hub_
 

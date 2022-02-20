@@ -375,10 +375,15 @@ _Child Relationships_
 | Skills__r              | Skill__c              | Titan__c         |
 | Titan_Topics__r        | Titan_Topic__c        | Titan__c         |
 
+## Titan Topic (API Name: Titan_Topic__c)
+| Field Label      | API Name        | Data Type         | In Package |
+|------------------|-----------------|-------------------|-------------------|
+| Titan Topic Name | Name            | Text(80) Auto Number, required | |
+| Exam Topic       | Exam_Topic__c   | Lookup(Exam_Topic__c) ||
+| Titan            | Titan__c        | Lookup(Titan__c) ||
 
 
-## Project
-### API Name: Project__c
+## Project (API Name: Project__c)
 
 Dependent Package: Trainer
 Required In: Trainer

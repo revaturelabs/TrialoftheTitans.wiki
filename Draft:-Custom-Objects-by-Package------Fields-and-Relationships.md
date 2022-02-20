@@ -360,19 +360,22 @@ _Child Relationships_
 | Field Label      | API Name        | Data Type         | In Package |
 |------------------|-----------------|-------------------|-------------------|
 | Titan Name       | Name            | Text(80)          ||
-| Technology       | Technology__c   | Picklist(255), required, restricted   | |
-| Curriculum | Curriculum__c | Lookup ||
-| First Exam | First_Exam__c | Lookup ||
+| Technology       | Technology__c   | Picklist(255), required, restricted   ||
+| Curriculum       | Curriculum__c   | Lookup(Curriculum)||
+| First Exam       | First_Exam__c   | Lookup(Exam) || 
+| Number of Skills | Number_of_Skills__c | Roll-Up Summary (COUNT Skill), Double(18,0) ||
+| Required Titan | Required_Titan__c | Lookup(Titan) ||
+
+_Child Relationships_
+| Relationship Name  | Child Object           | Field of Child Object |
+|--------------------|------------------------|---------------------| 
+| Coding_Assessments__r  | Coding_Assessment__c  | Titan__c         |
+| Exam_Questions__r      | Exam_Question__c      | Titan__c         |
+| Exams__r               | Exam__c               | Titan__c         |
+| Skills__r              | Skill__c              | Titan__c         |
+| Titan_Topics__r        | Titan_Topic__c        | Titan__c         |
 
 
-
-### Optional Fields
-
-| Label                  | API Name                  | Data Type                     |
-|------------------------|---------------------------|-------------------------------|
-| Curriculum             | Curriculum__c             | Lookup(Curriculum)            |
-| First Exam             | First_Exam__c             | Lookup(Exam)                  |
-| Number of Skills       | Number_of_Skills__c       | Roll-Up Summary (COUNT Skill) |
 
 ## Project
 ### API Name: Project__c

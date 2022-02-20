@@ -223,6 +223,23 @@ _Required In: TrainerHub_
 | Notes            | Notes__c        | HTML                        | _TrainerHub_  |
 | Overall Score    | Overall_Score__c| Percent                     | _TrainerHub_  |
 
+## Project (API Name: Project__c)
+_Dependent Package: Trainer_
+_Required In: Trainer_
+| Field Label      | API Name        | Data Type         | In Package |
+|------------------|-----------------|-------------------|-------------------|
+| Project Name     | Name            | Text(80)          | |
+| Description      | Description__c  | textarea (32768), html ||
+| Roles and Responsibilities | Roles_Responsibilities__c | textarea (32768), html |
+| Technologies     | Technologies__c | textarea (32768), html ||
+| User             | User__c         | Lookup(User__c)   | |
+
+_Child Relationships_
+| Relationship Name  | Child Object           | Field of Child Object |
+|--------------------|------------------------|---------------------| 
+| Equivalencies__r   | Equivalency__c         | Project__c |
+| Project_Reviews__r | Project_Review__c      | Project__c |
+
 
 ## **QC Flag (API Name: QC_Flag__c)**
 
@@ -383,18 +400,8 @@ _Child Relationships_
 | Titan            | Titan__c        | Lookup(Titan__c) ||
 
 
-## Project (API Name: Project__c)
 
-Dependent Package: Trainer
-Required In: Trainer
 
-### Required Fields
-
-|Label|API Name|Data Type|In Package|
-|-----|--------|---------|----------|
-|Project Id|Project_Id__c|Id|Trainer|
-|Name|Name|Text|Trainer|
-|Description|Description__c|Text Area(long)|Trainer
 
 ## Equivalency
 ### API Name: Equivalency__c

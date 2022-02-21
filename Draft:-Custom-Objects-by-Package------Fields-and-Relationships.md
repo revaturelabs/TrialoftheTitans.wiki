@@ -5,18 +5,16 @@ _Core package refers to the Trial of the Titans Package_
 ***
 
 ## Account (API Name: Account)
-_Dependent Package: Core_
-_Required In: All_
 
 | Field Label      | API Name        | Data Type           | In Package |
 |------------------|-----------------|---------------------|------------|
 | Account Name     | Name            | Text(255), required | |
-| Active           | Active__c       | Picklist            |              |
-| Cohort           | Cohort__c       | Lookup              | Core         |
-| Curriculum	   | Curriculum__c   | Lookup              | Core         |
-| Squad            | Squad__c	     | Lookup    	   | Core, HeroHub|
-| Team		   | Team__c         | Lookup    	   | Core         |
-| Weekly Arete Number| Weekly_Arete_Number__c | Roll-Up Summary,Number(16,2) | HeroHub| 
+| Active           | Active__c       | Picklist            |            |
+| Cohort           | Cohort__c       | Lookup              | Core       |
+| Curriculum	   | Curriculum__c   | Lookup              | Core       |
+| Squad            | Squad__c	     | Lookup    	   | Core       |
+| Team		   | Team__c         | Lookup    	   | Core       |
+| Weekly Arete Number| Weekly_Arete_Number__c | Roll-Up Summary(SUM),Number(16,2) | HeroHub| 
 
 _Child Relations_
 | Child Relationship Name  | Child Object          | Field         |
@@ -157,10 +155,10 @@ _Child Relations_
 | Field Label      | API Name        | Data Type         | In Package |
 |------------------|-----------------|-------------------|------------|
 | Education Name   | Name            | Text(80)          | |
-| DateGraduate     | DateGraduate__c | Date              |Core        |
+| DateGraduate     | DateGraduate__c | Date              |Core |
 | Degree           | Degree__c       | Text(40)          |Core |
-| Gpa              | Gpa__c          | Number(4,2)       |Core  |
-| Image URL        | Image_URL__c    | Text(200)         |Core|
+| Gpa              | Gpa__c          | Number(4,2)       |Core |
+| Image URL        | Image_URL__c    | Text(200)         |Core |
 | Major            | Major__c        | Text(40)          |Core |
 | Portfolio Status | Portfolio_Status__c| picklist (255) |Core, HeroHub|
 | User             | User__c         | Lookup(User)      |Core |
@@ -179,16 +177,15 @@ _Required In: Trainer_
 
 
 ## **Exam (API Name: Exam__c)**
-_Dependent Package: Exam_
-_Required In: Exam, Titan_
 
-| Field Label                  | API Name            | Data Type         | In Package	  |
-|------------------------|---------------------------|-------------------|--------------|
+| Field Label                  | API Name            | Data Type         | In Package  |
+|------------------------|---------------------------|-------------------|-------------|
 | Exam Name               | Name                     | Text(80)          |-|
-| Next Exam              | Next_Exam__c              | Lookup(Exam)      | Core, _Exam_       |
+| Next Exam              | Next_Exam__c              | Lookup(Exam)      | Core, _Exam_|
 | Titan                  | Titan__c                  | Lookup(Titan)     | Core, _Exam_|
 | Default Passing Grade  | Default_Passing_Grade__c  | Percent(3,0)      | Core, _Exam_|
-| Default Time Limit     | Default_Time_Limit__c     | double(18,0)      | Core, _xam_|
+| Default Time Limit     | Default_Time_Limit__c     | Number(18,0)      | Core, _Exam_|
+
 
 _Child Relations_
 | Relationship Name  | Child Object    | Field               |
@@ -196,7 +193,7 @@ _Child Relations_
 |Exam_Pools__r       |	Exam_Pool_Assignment__c	|Exam__c|
 |Exam_Results__r     |	Exam_Result__c	        |Exam__c|
 |Next_Exam__r        |	Exam__c                 |Next_Exam__c|
-|Titans__r	     |Titan__c                  |First_Exam__c|
+|Titans__r	     |  Titan__c                |First_Exam__c|
 
 ## **Exam Pool Assignment (API Name: Exam_Pool_Assignment__c)**
 _Dependent Package: Exam_
@@ -204,9 +201,9 @@ _Required In: Exam, Hero Hub_
 
 | Field Label      | API Name        | Data Type                   | In Package      |
 |------------------|-----------------|-----------------------------|-----------------|
-| Name             |Exam Pool Assignment Name |Text(80),Auto Number,required|  -|
-| Question Pool    | Question_Pool__c| Master_Detail(Exam Question)| Core, _Exam_    |
-| Exam             | Exam__c         | Master-Detail(Exam Result)  | Core, _Exam_    |
+| Name             |Exam Pool Assignment Name |Text(80),AutoNumber,required|  -|
+| Question Pool    |Question_Pool__c | Master_Detail(Exam Question)| Core, _Exam_    |
+| Exam             |Exam__c          | Master-Detail(Exam Result)  | Core, _Exam_    |
 | Number To Pull   |Number_To_Pull__c| Number(18, 0)               | Core, _Exam_    |
 
 

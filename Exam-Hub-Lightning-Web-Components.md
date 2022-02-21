@@ -1,4 +1,7 @@
 #  LWC Components Updated by Iteration X
+
+[Back to ExamHub](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Documentation)
+
 ```
 KEY: 
 ✔️: Documentation up to date    
@@ -458,8 +461,6 @@ To view the component you must add to your org:
 **Note:** if the name doesn't have lwc in front of it, it's possible the documentation was not updated
 
 **Note to any editor:** if you change a header name you should change the quick access links accordingly
-
-[⇮Back to ExamHub⇮](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Documentation)
 
 ***
 

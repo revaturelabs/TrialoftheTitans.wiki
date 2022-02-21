@@ -285,12 +285,11 @@ Attributes:
 
 Controller Methods:
 * wiredExamQuestions: Main initialization procedure.
-Steps:
-1. Calls the examFinder method in the Apex class ExamInterviewApexController, which returns the list of questions pertaining to the exam. 
-2. Sets the number of questions, and calls shuffleQuestions to randomize the order
-3. Calls createBlankExamAnswersList to initialize the answer list
-4. Calls initializeQuestionsState to initialize the question state list
-5. Calls updateQuestionComponent to update the interface	
+⋅⋅1. Calls the examFinder method in the Apex class ExamInterviewApexController, which returns the list of questions pertaining to the exam. 
+⋅⋅2. Sets the number of questions, and calls shuffleQuestions to randomize the order
+⋅⋅3. Calls createBlankExamAnswersList to initialize the answer list
+⋅⋅4. Calls initializeQuestionsState to initialize the question state list
+⋅⋅5. Calls updateQuestionComponent to update the interface	
 * updateQuestionComponent: Main display procedure. Called every time a question is navigated to. First resets the state component in order to update the table of states, then updates the question displayed to the current question, then pulls the previous answer from handleSetAnswer.
 * createBlankExamAnswersList: Populates examAnswers with blank answers for each question loaded.
 * initializeQuestionsState: Initializes examQuestionsState to a state of {questionNumber: [current question number], answered: false, markedForReview: false, flagged: false}.

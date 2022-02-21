@@ -50,6 +50,23 @@ _Child Relationships_
 |Hero_Assessments__r |	Hero_Assessment__c|	Assessment__c|
 
 
+## **Coding Assessment (API Name: Coding_Assessment__c)**
+
+| Field Label      | API Name        | Data Type       		   | In Package      |
+|------------------|-----------------|-----------------------------|-----------------|
+|Coding Assessment Name| Name        | Text(80), auto number, required |             |
+|Titan             |Titan__c          |Lookup(Titan)               |_ExamHub_        |
+| Percent Passed   | Percent_Passed__c| Formula, Percent(18,2)     | _ExamHub_       |
+| Passed           | Passed__c | Roll-Up Summary(COUNT Hero Apex Test Result), double(18,0) | _ExamHub_      |
+| Failed           | Failed__c | Roll-Up Summary(COUNT Hero Apex Test Result), double(18,0) | _ExamHub_      |
+
+_Child Relationships_
+| Relationship Name  | Child Object    | Field               |
+|--------------------|-----------------|---------------------|
+|Hero_Apex_Test_Results__r|	Hero_Apex_Test_Result__c |	Coding_Assessment__c |
+
+
+
 ## **Cohort (API Name: Cohort__c)**
 
 | Field Label              | API Name              | Data Type           | In Package  |
@@ -86,21 +103,6 @@ _Child Relationships_
 |Accounts__r	|Account	|Curriculum__c|
 |Cohorts__r	|Cohort__c	|Curriculum__c|
 |Titans__r	|Titan__c	|Curriculum__c|
-
-## **Coding Assessment (API Name: Coding_Assessment__c)**
-
-| Field Label      | API Name        | Data Type       		   | In Package      |
-|------------------|-----------------|-----------------------------|-----------------|
-|Coding Assessment Name| Name        | Text(80), auto number, required |             |
-|Titan             |Titan__c          |Lookup(Titan)               |_ExamHub_        |
-| Percent Passed   | Percent_Passed__c| Formula, Percent(18,2)     | _ExamHub_       |
-| Passed           | Passed__c | Roll-Up Summary(COUNT Hero Apex Test Result), double(18,0) | _ExamHub_      |
-| Failed           | Failed__c | Roll-Up Summary(COUNT Hero Apex Test Result), double(18,0) | _ExamHub_      |
-
-_Child Relationships_
-| Relationship Name  | Child Object    | Field               |
-|--------------------|-----------------|---------------------|
-|Hero_Apex_Test_Results__r|	Hero_Apex_Test_Result__c |	Coding_Assessment__c |
 
 
 ## Equivalency (API Name: Equivalency__c)

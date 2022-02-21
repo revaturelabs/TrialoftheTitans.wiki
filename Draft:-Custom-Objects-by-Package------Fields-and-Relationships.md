@@ -249,7 +249,22 @@ _Required In: Hero Hub, Exam, Titan Page_
 _Child Relationships_
 | Relationship Name  | Child Object    | Field               |
 |--------------------|-----------------|---------------------|
-|Hero_Answers__r     |	Hero_Answer__c | Exam_Result__c      |
+| Hero_Answers__r    |	Hero_Answer__c | Exam_Result__c      |
+
+
+
+## Exam Topic (API Name: Exam_Topic__c)
+
+| Field Label      | API Name        | Data Type         | In Package |
+|------------------|-----------------|-------------------|-------------------|
+| Exam Topic Name  | Name            | Text(80)          ||
+| Certification Exam| Certification_Exam__c| Master-Detail(Certification_Exam__c)||
+| Weight           | Weight__c       | Percent(3,0)      ||
+
+_Child Relationships_
+| Relationship Name  | Child Object    | Field               |
+|--------------------|-----------------|---------------------|
+| Titan_Topics__r    | Titan_Topic__c  | Exam_Topic__c       |
 
 ## Feedback (API Name: Feedback__c)
 _Dependent Package: Trainer_

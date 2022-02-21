@@ -2,6 +2,10 @@
 ***
 # Iteration X (New)
 
+## Exam Interview
+* Confetti may overwork computer
+* Submitting the exam only works for assigned exams
+
 ***
 
 #  Previous Iterations

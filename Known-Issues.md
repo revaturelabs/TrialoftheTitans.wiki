@@ -6,6 +6,11 @@
 * Confetti may overwork computer
 * Submitting the exam only works for assigned exams
 
+
+# Data Model
+
+![Data Model Suggestion](https://user-images.githubusercontent.com/95704756/154524129-3d8ebea4-25b1-4e89-98b6-3e01c8f70417.png)
+
 ***
 
 #  Previous Iterations

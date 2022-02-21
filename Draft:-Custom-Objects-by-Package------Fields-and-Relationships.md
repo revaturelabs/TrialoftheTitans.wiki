@@ -62,6 +62,18 @@ _Child Relationships_
 | Verification Site   | Verification_Site__c | Text(60)    ||
 
 
+## **Certification Exam (API Name: Certification_Exam__c)**
+| Field Label      | API Name        | Data Type           | In Package |
+|------------------|-----------------|---------------------|------------|
+| Certification Exam Name | Name     | Text(80)            ||
+
+_Child Relations_
+| Relationship Name  | Child Object    | Field               |
+|--------------------|-----------------|---------------------|
+| Certifications__r  | Certification__c| Certification_Exam__c |
+| Exam_Topics__r     | Certification__c| Certification_Exam__c |
+
+
 ## **Coding Assessment (API Name: Coding_Assessment__c)**
 
 | Field Label      | API Name        | Data Type       		   | In Package      |

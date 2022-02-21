@@ -359,14 +359,34 @@ _Child Relationships_
 | Feedbacks__r       | Feedback__c            | Mock_Interview_Self__c |
 
 
-## Project (API Name: Project__c)
+## **One on One (API Name: One_on_One__c)**
+
+| Field Label      | API Name        | Data Type         | In Package |
+|------------------|-----------------|-------------------|-------------------|
+| One on One Name  | Name            | Text(80)          ||
+| Hero             | Hero__c         | Master-Detail(Account) ||
+| Internal Comments| Internal_Comments__c | textarea (32768) ||
+| Personal Comments| Personal_Comments__c | textarea (32768) ||
+| Professionalism  | Professionalism__c   | double (2, 0), required ||
+| Skill Average    | Skill_Average__c     | Formula, double (18, 1)* ||
+| Soft Skill Confidence| Soft_Skill_Confidence__c| double (2, 0), required ||
+| Soft Skill Fluency| Soft_Skill_Fluency__c| double (2, 0), required ||
+| Technical Accuracy| Technical_Accuracy__c| double (2, 0), required ||
+| Technical Fluency | Technical_Fluency__c | double (2, 0), required ||
+| Trainer           | Trainer__c           | Lookup(User) ||
+| Week              | Week__c              | Picklist(255, required, restricted ||
+
+
+
+
+## **Project (API Name: Project__c)**
 _Dependent Package: Trainer_
 _Required In: Trainer_
 | Field Label      | API Name        | Data Type         | In Package |
 |------------------|-----------------|-------------------|-------------------|
 | Project Name     | Name            | Text(80)          | |
 | Description      | Description__c  | textarea (32768), html ||
-| Roles and Responsibilities | Roles_Responsibilities__c | textarea (32768), html |
+| Roles and Responsibilities | Roles_Responsibilities__c | Text Area(32768), html ||
 | Technologies     | Technologies__c | textarea (32768), html ||
 | User             | User__c         | Lookup(User__c)   | |
 

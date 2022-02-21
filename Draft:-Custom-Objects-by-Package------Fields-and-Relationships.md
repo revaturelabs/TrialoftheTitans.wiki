@@ -254,6 +254,25 @@ _Required In: TrainerHub_
 | Notes            | Notes__c        | HTML                        | _TrainerHub_  |
 | Overall Score    | Overall_Score__c| Percent                     | _TrainerHub_  |
 
+## MI Question Pool (API Name: MI_Question_Pool__c)
+Dependent Package: Trainer
+Required In: MockInterviewPackage
+| Field Label      | API Name        | Data Type         | In Package |
+|------------------|-----------------|-------------------|-------------------|
+| ID               | Name            | Text(80), auto number, required | |
+| Question         | Question__c     | Text(255)         | MockInterviewPackage |
+| Suggested Answer | Suggested_Answer__c | Text Area(255) | MockInterviewPackage|
+| Type             | Type__c         | Picklist(255), restrictesd | MockInterviewPackage |
+
+_Child Relationships_
+| Relationship Name  | Child Object           | Field of Child Object |
+|--------------------|------------------------|---------------------| 
+| Mock_Interview_Selves__r  | Mock_Interview_Self__c | MI_Question_Pool_Soft_Skill__c |
+| Mock_Interview_Selves1__r | Mock_Interview_Self__c | MI_Question_Pool_Tech_Skill__c |
+| Mock_Interview_Selves2__r | Mock_Interview_Self__c | MI_Question_Pool_Other__c |
+| Mock_Interview_Selves3__r | Mock_Interview_Self__c | MI_Question_Pool__c |
+
+
 ## Mock Interview Self (API Name: Mock_Interview_Self__c)
 _Dependent Package: Trainer_
 _Required In: MockInterviewPackage_
@@ -454,24 +473,6 @@ _Child Relationships_
 | Titan            | Titan__c        | Lookup(Titan__c) ||
 
 
-
-
-
-
-## MI Question Pool
-### MI_Question_Pool__c
-
-Dependent Package: Trainer
-Required In: MockInterviewPackage
-### Fields
-
-|Label|API Name|Data Type|In Package|
-|-|-|-|-|
-|Id | Id | Id | Hero |
-|Mock Interview Self| Mock_Interview_Self__c | Master-Detail(Account) | MockInterviewPackage|
-|Type| Type__c | Picklist | MockInterviewPackage |
-|Question | Question__c | Text | MockInterviewPackage |
-|Suggested Answer | Suggested_Answer__c | Text Area | MockInterviewPackage|
 
 
 

@@ -556,8 +556,8 @@ _Child Relationships_
 | Number of Skills | Number_of_Skills__c | Roll-Up Summary (COUNT Skill), Double(18,0) ||
 | Required Titan | Required_Titan__c | Lookup(Titan) ||
 
-_Child Relationships_
-| Relationship Name  | Child Object           | Field of Child Object |
+_Child Relations_
+| Relationship Name  | Child Object           | Field               |
 |--------------------|------------------------|---------------------| 
 | Coding_Assessments__r  | Coding_Assessment__c  | Titan__c         |
 | Exam_Questions__r      | Exam_Question__c      | Titan__c         |
@@ -566,17 +566,17 @@ _Child Relationships_
 | Titan_Topics__r        | Titan_Topic__c        | Titan__c         |
 
 ## Titan Topic (API Name: Titan_Topic__c)
-| Field Label      | API Name        | Data Type         | In Package |
-|------------------|-----------------|-------------------|-------------------|
-| Titan Topic Name | Name            | Text(80) Auto Number, required | |
-| Exam Topic       | Exam_Topic__c   | Lookup(Exam_Topic__c) ||
-| Titan            | Titan__c        | Lookup(Titan__c) ||
+| Field Label      | API Name        | Data Type                     | In Package |
+|------------------|-----------------|-------------------------------|------------|
+| Titan Topic Name | Name            | Text(80) Auto Number,required |            |
+| Exam Topic       | Exam_Topic__c   | Lookup(Exam_Topic__c)         |   TitanHub |
+| Titan            | Titan__c        | Lookup(Titan__c)              |   TitanHub |
 
 ## User (API Name: User)
 
 _Child Relations_
-| Relationship Name  | Child Object           | Field of Child Object |
-|--------------------|------------------------|---------------------| 
+| Relationship Name  | Child Object           | Field   |
+|--------------------|------------------------|---------| 
 | Certifications__r  | Certification__c       | User__c |
 | Educations__r      | Education__c           | User__c |
 | Equivalencies__r   | Equivalency__c         | User__c |
@@ -585,17 +585,17 @@ _Child Relations_
 | Projects__r        | Project__c             | User__c |
  
 ## Video (API Name: Video__c)
-| Field Label      | API Name             | Data Type                 | In Package |
-|------------------|----------------------|---------------------------|-------------------|
-| Video Title      | Name                 | Text(80)                  | |
+| Field Label      | API Name             | Data Type                 |      In Package |
+|------------------|----------------------|---------------------------|-----------------|
+| Video Title      | Name                 | Text(80)                  |                 |
 | Difficulty       | Difficulty__c        | Picklist(255),required,restricted | TitanHub|
-| IsCurrentVideo   | IsCurrentVideo__c    | Checkbox, required        | TitanHub|
-| YoutubeThumbnailLink| YoutubeThumbnailLink__c| url (255), required  | TitanHub|
-| YoutubeVideoLink | YoutubeVideoLink__c  | url (255), required       | TitanHub|
+| IsCurrentVideo   | IsCurrentVideo__c    | Checkbox, required        |         TitanHub|
+| YoutubeThumbnailLink| YoutubeThumbnailLink__c| url (255), required  |         TitanHub|
+| YoutubeVideoLink | YoutubeVideoLink__c  | url (255), required       |         TitanHub|
 
 ## Weekly Arete (API Name: Weekly_Arete__c)
 
-| Field Label      | API Name        | Data Type               | In Package |
+| Field Label      | API Name        | Data Type               | In Package   |
 |------------------|-----------------|-------------------------|--------------|
 | Arete            | Name            | Text(80)                |              |
 | Active Week      | Active_Week__c  | Checkbox, required      |       HeroHub|

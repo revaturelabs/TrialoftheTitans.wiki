@@ -17,10 +17,6 @@
 
 ![Project Portfolio ERD](https://user-images.githubusercontent.com/95704756/154521698-6b7311aa-5cab-4432-b798-dae9d061c23a.png)
 
-# Suggestions For Future Projects
-
-![Data Model Suggestion](https://user-images.githubusercontent.com/95704756/154524129-3d8ebea4-25b1-4e89-98b6-3e01c8f70417.png)
-
 
 
 

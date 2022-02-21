@@ -1,5 +1,7 @@
 # Aura Components
 
+[Back to Exam Hub](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Documentation)
+
 Quick Access
 * [EssayTypeQuestion](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#essaytypequestion)
 * [Exam Creation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#exam-creation)
@@ -372,7 +374,5 @@ Helper Methods:
 ***
 # Notes
 * **Note:** these were all _hopefully_ converted to Lightning Web Components and so are _probably_ depricated
-
-[Back to Exam Hub](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Documentation)
 
 ***

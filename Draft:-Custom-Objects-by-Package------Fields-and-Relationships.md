@@ -47,10 +47,10 @@ _Child Relations_
 |--------------------|-----------------  |---------------------|
 |Hero_Assessments__r | Hero_Assessment__c|	Assessment__c|
 
-## **Certification (API Name: Certification__c)**
+## Certification (API Name: Certification__c)
 
 | Field Label        | API Name             | Data Type              | In Package |
-|--------------------|----------------------|--------------------   -|------------|
+|--------------------|----------------------|------------------------|------------|
 | Certification Name | Name	            | Text(80)               |            |
 | Assessor           | Assessor__c          | Text(40)               | Core       |
 | Candidate          | Candidate__c         | Master-Detail(Contact) |TitanHub|
@@ -61,13 +61,14 @@ _Child Relations_
 | Verification Site  | Verification_Site__c | Text(60)               |Core, TitanHub|
 
 
-## **Certification Exam (API Name: Certification_Exam__c)**
+## Certification Exam (API Name: Certification_Exam__c)
+
 | Field Label      | API Name        | Data Type           | In Package |
 |------------------|-----------------|---------------------|------------|
 | Certification Exam Name | Name     | Text(80)            | TitanHub   |
 
 _Child Relations_
-| Relationship Name  | Child Object    | Field               |
+| Relationship Name  |  Object    | Field               |
 |--------------------|-----------------|---------------------|
 | Certifications__r  | Certification__c| Certification_Exam__c |
 | Exam_Topics__r     | Certification__c| Certification_Exam__c |
@@ -134,8 +135,7 @@ _Child Relations_
 
 
 ## **Curriculum (API Name: Curriculum__c)**
-_Dependent Package: Core_
-_Required In: Core_
+
 
 | Field Label              | API Name        | Data Type     | In Package |
 |--------------------|-----------------------|---------------|------------|
@@ -183,10 +183,10 @@ _Required In: Trainer_
 | Field Label            | API Name                  | Data Type         | In Package  |
 |------------------------|---------------------------|-------------------|-------------|
 | Exam Name              | Name                      | Text(80)          |-|
-| Next Exam              | Next_Exam__c              | Lookup(Exam)      | Core, _Exam_|
-| Titan                  | Titan__c                  | Lookup(Titan)     | Core, _Exam_|
-| Default Passing Grade  | Default_Passing_Grade__c  | Percent(3,0)      | Core, _Exam_|
-| Default Time Limit     | Default_Time_Limit__c     | Number(18,0)      | Core, _Exam_|
+| Next Exam              | Next_Exam__c              | Lookup(Exam)      | Core |
+| Titan                  | Titan__c                  | Lookup(Titan)     | Core |
+| Default Passing Grade  | Default_Passing_Grade__c  | Percent(3,0)      | Core |
+| Default Time Limit     | Default_Time_Limit__c     | Number(18,0)      | Core |
 
 
 _Child Relations_
@@ -204,14 +204,13 @@ _Required In: Exam, Hero Hub_
 | Field Label      | API Name        | Data Type                   | In Package      |
 |------------------|-----------------|-----------------------------|-----------------|
 | Name             |Exam Pool Assignment Name |Text(80),AutoNumber,required|  -|
-| Question Pool    |Question_Pool__c | Master_Detail(Exam Question)| Core, _Exam_    |
-| Exam             |Exam__c          | Master-Detail(Exam Result)  | Core, _Exam_    |
-| Number To Pull   |Number_To_Pull__c| Number(18, 0)               | Core, _Exam_    |
+| Question Pool    |Question_Pool__c | Master_Detail(Exam Question)| Core    |
+| Exam             |Exam__c          | Master-Detail(Exam Result)  | Core    |
+| Number To Pull   |Number_To_Pull__c| Number(18, 0)               | Core    |
 
 
-## **Exam Question (API Name: Exam_Question__c)**
-_Dependent Package: Exam_
-_Required In: Exam, Hero Hub_
+## Exam Question (API Name: Exam_Question__c)
+
 
 | Field Label            | API Name                  | Data Type           | In Package    |
 |------------------------|---------------------------|---------------------|---------------|
@@ -225,16 +224,16 @@ _Required In: Exam, Hero Hub_
 | Question Type          | Question_Type__c          | Picklist            | Core          |  
 | Technology             | Technology__c             | Formula, Text(1300) | Core          |
 | Titan                  | Titan__c                  | Lookup(Titan)       | Core          |
-| Explanation            | Flag_Notes__c             | Lookup(Titan)       | ExamQuestionFlagPackage(Iter IX) |
-| Flag Categories        | Flag_Category__c          | Picklist            | ExamQuestionFlagPackage(Iter IX) |
-| Flag Notes             | Flag_Notes__c             | Text Area(255)      | ExamQuestionFlagPackage(Iter IX) |
-| Flag Sub-Categories    | Flag_Subcategory__c       | Picklist            | ExamQuestionFlagPackage(Iter IX) |
-| IsActive               | IsActive__c               | Checkbox            | ExamQuestionFlagPackage(Iter IX) |
-| isFlagged              | isFlagged__c              | Checkbox            | ExamQuestionFlagPackage(Iter IX) |
+| Explanation            | Flag_Notes__c             | Lookup(Titan)       | Core          |
+| Flag Categories        | Flag_Category__c          | Picklist            | Core          |
+| Flag Notes             | Flag_Notes__c             | Text Area(255)      | Core          |
+| Flag Sub-Categories    | Flag_Subcategory__c       | Picklist            | Core          |
+| IsActive               | IsActive__c               | Checkbox            | Core          |
+| isFlagged              | isFlagged__c              | Checkbox            | Core          |
 
 _Comments:_
-_1. Question_Type__c is not a required field and has no set default value._
-_2. Missing_Word__c is a required field, unchecked by default. It is listed as an inactive option of the Question Type picklist. This could be a misplaced field. It could mean a "fill-in-the-blank" question type._
+1. Question_Type__c is not a required field and has no set default value.
+2. Missing_Word__c is a required field, unchecked by default. It is listed as an inactive option of the Question Type picklist. This could be a misplaced field. It could mean a "fill-in-the-blank" question type.
 
 _Child Relations_
 | Relationship Name  | Child Object    | Field               |

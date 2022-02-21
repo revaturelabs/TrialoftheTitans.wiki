@@ -33,10 +33,7 @@ Apex Classes
 * updatedCohortLeaderboardHandler.cls
 * updatedSquadLeaderboardHandler.cls
 * updatedTeamLeaderboardHandler.cls        
-
-These 2 classes are located in TrialoftheTitansPackage/classes
-
-* D3GrpChartController.cls
+* D3GrpChartController.cls (located in TrialoftheTitansPackage/classes)
 
 Objects (Read, View All)
 * Account

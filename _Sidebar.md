@@ -1,8 +1,8 @@
 [**TRIAL OF THE TITANS** ](https://github.com/revaturelabs/TrialoftheTitans/wiki)
 
-├─<kbd>Installation Instructions</kbd><br>
+├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki#Installation-Instructions"><kbd>Installation Instructions</kbd></a><br>
 │ &nbsp; ├<kbd>Site Setup</kbd><br>
-├─<kbd>General Documentation</kbd><br>
+├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki#General-Documentation"><kbd>General Documentation</kbd><br>
 │ &nbsp; ├<kbd>Data Modeling/relationships</kbd><br>
 │ &nbsp; &nbsp; &nbsp; &nbsp; ├<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Data-Model"><kbd>Data Model</kbd></a><br>
 │ &nbsp; &nbsp; &nbsp; &nbsp; ├<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Draft:-Custom-Objects-by-Package------Fields-and-Relationships "><kbd>Custom Objects & Fields</kbd></a><br> 

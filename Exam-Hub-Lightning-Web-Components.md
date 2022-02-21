@@ -252,7 +252,7 @@ Code Coverage: 100%
 Updated: Iteration X
 Description: Allows the Hero to take the Exam. Holder component for each type of Question
 
-Attributes:
+Variables:
 * examName: The name of the exam used in the exam details header
 * titan: The name of the titan used in the exam details header
 * examTimeLimit: The time limit associated with the exam used in the exam timer for the exam details header
@@ -286,37 +286,39 @@ Attributes:
 * countMarked: Number of questions marked for review to display in exam submission confirmation message
 * countUnanswered: Number of unanswered questions to display in exam submission confirmation message
 
-Controller Methods:
+Methods:
+* questionNumberTitleText: Creates the question title to be displayed
 * wiredExamQuestions: Main initialization procedure.
-⋅⋅1. Calls the examFinder method in the Apex class ExamInterviewApexController, which returns the list of questions pertaining to the exam. 
-⋅⋅2. Sets the number of questions, and calls shuffleQuestions to randomize the order
-⋅⋅3. Calls createBlankExamAnswersList to initialize the answer list
-⋅⋅4. Calls initializeQuestionsState to initialize the question state list
-⋅⋅5. Calls updateQuestionComponent to update the interface	
-* updateQuestionComponent: Main display procedure. Called every time a question is navigated to. First resets the state component in order to update the table of states, then updates the question displayed to the current question, then pulls the previous answer from handleSetAnswer.
+  1. Calls the examFinder method in the Apex class ExamInterviewApexController, which returns the list of questions pertaining to the exam and the exam's details
+  2. Sets the number of questions, and calls shuffleQuestions to randomize the order
+  3. Sets the exam details
+  4. Calls createBlankExamAnswersList to initialize the answer list
+  5. Calls initializeQuestionsState to initialize the question state list
+  6. Calls updateQuestionComponent to update the interface
+* updateQuestionComponent: Main display procedure. Called everytime a question is navigated to. First resets the state component in order to update the table of states, then updates the question displayed to the current question, then pulls the previous answer from handleSetAnswer.
 * createBlankExamAnswersList: Populates examAnswers with blank answers for each question loaded.
 * initializeQuestionsState: Initializes examQuestionsState to a state of {questionNumber: [current question number], answered: false, markedForReview: false, flagged: false}.
 * shuffleQuestions/shuffleQuestionOrder: Randomizes the question order according to a bag randomizer, with an order retrieved from shuffleQuestionOrder (Returns an array of integers which is a bag-randomized order from 0 to numberOfQuestions.).
 * setCurrentQuestionAnsweredState: Called before a component update to update the state tracker whether or not the question is answered or not. It checks to see if the answer is not empty, and if so, sets the state of that question to answered. Currently does not handle partial answers.
 * flagCurrentQuestion: Called upon receiving a flag event, and sets the state of the current question to flagged: true.
-* markForReviewCurrentQuestion: Called upon received a markreview event from lwcFlagForReview component, and reverses the state of the current question's markedForReview (to allow the user to unmark for review as well)
+* markForReviewCurrentQuestion: Called upon received a markreview event from lwcFlagForReview component, and reverses the state of the current question's markedForReview (to allow the user to unmakr for review as well)
 * answerUpdated: Receives an answerupdated event from lwcQuestion and sets answer to what was entered.
-* setExamAnswerToAnswerProvided: Updated examAnswers from the currently entered answer. Also calls setCurrentQuestionAnsweredState to update state
+* setExamAnswerToAnswerProvided: Updated examAnswers from the currently entered answer.
 * setCurrentAnswerToPreviouslyAnswered: Retrieves the previously entered answer, if one exists.
 * setPrevNextDisabled: sets prevButtonDisabled/nextButtonDisabled depending on the current question number.
 * prevClicked/nextClicked/gotoQuestion/gotoQuestionNumber: Handles question navigation. gotoQuestion handles the questionchange event from examOverview, which lets the user navigate to a specific question from clicking the state tracker. nextClicked/prevClicked navigate to the next/previous question. Main navigation/update procedure handled by gotoQuestionNumber, which takes a question number to navigate to and makes the following calls in order.
-    1. setExamAnswerToAnswerProvided: Updates examAnswers to the answer provided for the current question (and updates the state in order to function correctly upon submitting an exam)
-
-    2. THEN changes the question number: THE ORDER OF THIS HAPPENING IS VERY IMPORTANT
-
-    3. setCurrentAnswerToPreviouslyAnswered: Returns the previous answer if this question was already attempted and fills it in
-
-    4. updateQuestionComponent: Updates the component to the new question
-
-    5. setPrevNextDisabled: Disables previous/next if on the first/last question.
-
-* handleSubmit: Calls the submitExam method in the Apex class ExamInterviewApexController to handle submitting the exam.
+  1. setExamAnswerToAnswerProvided: Updates examAnswers to the answer provided for the current question
+  2. setCurrentQuestionAnsweredState: Updates the state of the current question accordingly
+  3. THEN changes the question number (Note*: THE ORDER OF THIS HAPPENING IS VERY IMPORTANT!)
+  4. setCurrentAnswerToPreviouslyAnswered: Returns the previous answer if this question was already attempted and fills it in
+  5. updateQuestionComponent: Updates the component to the new question
+  6. setPrevNextDisabled: Disables previous/next if on the first/last question.
+* pluralize: Used to add appropriate suffix to words when number is greater than 1
+* handleSubmit: Creates the submit confirmation message for the submit modal to display
+* handleConfirmSubmit: Calls the submitExam method in the Apex class ExamInterviewApexController to handle submitting the exam.
 * handleSubmitAnswers: Calls the submitAnswers method in the Apex class ExamInterviewApexController to handle submitting the user's answers to the exam.
+* connectedCallback: When component inserted into DOM, load confetti
+* fireworks: Displays confetti fireworks when exam is submitted
 
 Helper Methods:
 * assignExamHelper: Gets this information from the TakeExamClickedEvent, which holds the Exam that will be taken, assigns the correct Exam that will be taken by the Hero

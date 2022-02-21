@@ -2,9 +2,68 @@
 # Iteration X (New)
 
 ## Titan Hub LWC Component Documentation
-## Titan Hub Aura Component Documentation
+   * **titanHubPage** _(Iteration 10)_
+        - Container component for Titan Hub, holds all components listed below
+        - Receives record Ids for Titan and current User
+        - Handles passing navigation information to Exam Page
+
+   * **examComparison** _(Iteration 9)_
+        - Displays a chart of recently taken exams and their results
+        - Contains mouse hover effects
+        - Implements the D3 data package for displaying results
+
+   * **titanHubCertDetails** _(Iteration 9)_
+        - Displays the current User's Certification Details
+
+   * **titanPagePortDetails** _(Iteration 9)_
+        - Displays the current User's Portfolio Details
+
+   * **titanSummary** _(Iteration 9)_
+        - Container for bulk information about Titan
+        - lectureNotes and videoTutorial contained within tabs
+
+   * **lectureNotes** _(Iteration 9)_
+        - Currently displays filler text from wireframes
+
+   * **videoTutorial** _(Iteration 9)_
+        - Displays a current video and carousel of video options
+        - Uses the Video__c object to display embedded videos
+
+   * **lwcPathToTitan** _(Iteration 10)_
+        - Dynamic list of Exams (can be expanded to hold other challenges as per wireframe)
+        - List renders in order of Exam Result Status : Unassigned, Assigned, Completed (color-coded)
+        - Hover effect to emphasize, with an on-click to navigate to desired Exam
+
 ## Titan Hub Apex Class Documentation
+   * **ExamTriggerHelper** _(Iteration 10)_
+        - Helper Class to ExamTrigger
+        - Generates Exam_Result__c whenever an Exam is created for each Account that is connected to the Titan the Exam is on
+
+   * **PathToTitanController** _(Iteration 10)_
+        - Retrieves information to fill in Hero Details and retrieve Exam List to Display
+        - Exam List is comprised of Exam_Result__c objects to Handle both Status and Exam Id characteristics
+
+   * **ExamComparisonController** _(Iteration 9)_
+        - Retrieves Exam List to Display in chart
+
+   * **TitanHubCertDetailsController** _(Iteration 9)_
+        - Retrieves Certification Details related to the Titan's topics
+
+   * **titanPagePortDetailsHelper** _(Iteration 9)_
+        - Retrieves Portfolio Details for the Titan's Skills, the User's Equivalencies, and their Exam Results
+
+   * **VideoController** _(Iteration 9)_
+        - Collects a list of all the Video__c records in the system
+
 ## Notes
+   * Iteration 10 Assembled the components developed in Iteration 9 and Finished the functionality of the Titan Hub overall.
+   * lwcPathToTitan and titanHubPage are the components with Development work done in Iteration 10
+        - The other components had functionality, but no connection to one another
+   * Overall function of the Page : 
+        - Displays the Titan's summary information
+        - Displays some of the Hero's (User) information, including past Exams, Certification, Portfolio
+        - Provides a Visual representation of the Exams on the Titan and available to the Hero to take
+        - Allows the Hero to navigate to the available exams
 
 ***
 

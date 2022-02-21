@@ -285,6 +285,7 @@ Attributes:
 
 Controller Methods:
 * wiredExamQuestions: Main initialization procedure.
+Steps:
 1. Calls the examFinder method in the Apex class ExamInterviewApexController, which returns the list of questions pertaining to the exam. 
 2. Sets the number of questions, and calls shuffleQuestions to randomize the order
 3. Calls createBlankExamAnswersList to initialize the answer list

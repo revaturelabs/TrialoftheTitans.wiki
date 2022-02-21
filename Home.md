@@ -19,7 +19,7 @@
 * [Custom Objects & Fields](https://github.com/revaturelabs/TrialoftheTitans/wiki/Draft:-Custom-Objects-by-Package------Fields-and-Relationships)
 
 ### Issues & Suggestions
-* [Known Issues](https://github.com/revaturelabs/TrialoftheTitans/wiki/Known-Issues) - **Iteration 6** (Update or Archive?)
+* [Known Issues](https://github.com/revaturelabs/TrialoftheTitans/wiki/Known-Issues) - Iteration X
 
 ### Dependency Chart
 * [Dependency Chart](https://github.com/revaturelabs/TrialoftheTitans/wiki/Dependency-Chart) - **Iteration 6** (Update or Archive?)

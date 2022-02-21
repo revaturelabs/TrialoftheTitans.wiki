@@ -449,6 +449,13 @@ _Child Relationships_
 |--------------------|-----------------|---------------------| 
 |QC_Questions__r     |	QC_Question__c |QC_Question_Deck__c  |
 
+## Question Flow Helper (API Name: Question_Flow_Helper__c)
+
+| Field Label            | API Name        | Data Type       		   | In Package      |
+|------------------------|-----------------|-----------------------------  |-----------------|
+| Flow Helper Name       | Name            | Text(80)                      ||
+| Option                 | Option__c       | Text(255)                     ||
+
 
 ## **Question Pool (API Name: Question_Pool__c)**
 _Dependent Package: Exam_

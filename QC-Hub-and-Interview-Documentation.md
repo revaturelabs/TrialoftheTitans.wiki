@@ -1,5 +1,4 @@
 ***
-***
 # Iteration X (New)
 
 ## QC Hub & Interview LWC Component Documentation

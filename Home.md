@@ -52,7 +52,6 @@
   * [QC Hub + Interview Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Documentation) - **Iteration 6**
   * [Trainer Hub + Cohort Page Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Trainer-Hub-(Oracle-Hub)-and-Cohort-Page-Documentation)   - **Iteration 6**
   * [Mock Interview Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Mock-Interview) - **Iteration 6**
-  * [Data Factory Implementation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Data-Factory-Implementation) - **Iteration 6**
  
   ### Chart Package
   * No documentation on Chart Package found.

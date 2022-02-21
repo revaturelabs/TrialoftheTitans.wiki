@@ -257,16 +257,16 @@ Attributes:
 * examId, accId: Currently hard-coded values telling the controller which exam to grab from the org and which account is taking the exam (handled when submitting)
 * updateAnswers: Used for switching off the answer update after exam is submitted
 * examQuestions: Holds an array of all of the exam questions, pulled from the Apex class ExamInterviewApexController. For each element, contains an object with the fields
-	Question_Text__c: Question's body
-	Question_Type__c: Read to know how to display the question (true/false, multiple choice, etc.)
-	Id: Id of the question within the org
-	Options__c: The possible answer choices to the question (delimited by ||)
-	Correct_Answer_s__c: The correct answer to the question	
+	* Question_Text__c: Question's body
+	* Question_Type__c: Read to know how to display the question (true/false, multiple choice, etc.)
+	* Id: Id of the question within the org
+	* Options__c: The possible answer choices to the question (delimited by ||)
+	* Correct_Answer_s__c: The correct answer to the question	
 * examQuestionsState: Holds an array pertaining to the state of each question (unanswered/answered/marked for review/flagged). Each element contains an object of the following form:
-	questionNumber: Passed to the state tracker to display the table
-	answered: True if the question is answered, false otherwise
-	markedForReview: True if the question is marked for review, false otherwise
-	flagged: True if the question is flagged, false otherwise	
+	* questionNumber: Passed to the state tracker to display the table
+	* answered: True if the question is answered, false otherwise
+	* markedForReview: True if the question is marked for review, false otherwise
+	* flagged: True if the question is flagged, false otherwise	
 * examQuestionOrder: Unused, must be included due to a Salesforce bug that hasn't been fixed (https://ideas.salesforce.com/s/idea/a0B8W00000GdknvUAB/delete-non-packaged-api-variables-from-managed-lwc-components). Actual question randomization is handled by other methods.
 * examAnswers: Holds an object that contains the current user's answers to the questions. It is keyed by the question number (after randomization) and its value is the answer entered. Used to allow the user to return to questions later.
 * answer: User-entered answer on the current question.

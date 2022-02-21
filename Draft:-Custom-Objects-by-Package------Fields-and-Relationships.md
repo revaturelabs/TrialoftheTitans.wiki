@@ -52,8 +52,8 @@ _Child Relations_
 | Field Label        | API Name             | Data Type              | In Package |
 |--------------------|----------------------|------------------------|------------|
 | Certification Name | Name	            | Text(80)               |            |
-| Assessor           | Assessor__c          | Text(40)               | Core       |
-| Candidate          | Candidate__c         | Master-Detail(Contact) |TitanHub|
+| Assessor           | Assessor__c          | Text(40)               |Core       |
+| Candidate          | Candidate__c         | Master-Detail(Contact) |TitanHub    |
 | Certification Exam | Certification_Exam__c| Master-Detail(Certification Exam) | TitanHub| 
 | Date Issued        | Date_Issued__c       | Date                   |Core, TitanHub|
 | Image URL          | Image_URL__c         | Text(140)              |Core, TitanHub|
@@ -68,7 +68,7 @@ _Child Relations_
 | Certification Exam Name | Name     | Text(80)            | TitanHub   |
 
 _Child Relations_
-| Relationship Name  |  Object    | Field               |
+| Relationship Name  |  Object    | Field                    |
 |--------------------|-----------------|---------------------|
 | Certifications__r  | Certification__c| Certification_Exam__c |
 | Exam_Topics__r     | Certification__c| Certification_Exam__c |
@@ -236,10 +236,10 @@ _Comments:_
 2. Missing_Word__c is a required field, unchecked by default. It is listed as an inactive option of the Question Type picklist. This could be a misplaced field. It could mean a "fill-in-the-blank" question type.
 
 _Child Relations_
-| Relationship Name  | Child Object    | Field               |
-|--------------------|-----------------|---------------------|
-|Hero_Answers__r     |	Hero_Answer__c |Exam_Question__c     |
-|Question_Assignments__r |	Question_Assignment__c |Exam_Question__c|
+| Relationship Name      |  Object                | Field               |
+|--------------------    |----------------       -|---------------------|
+|Hero_Answers__r         | Hero_Answer__c         |Exam_Question__c     |
+|Question_Assignments__r | Question_Assignment__c |Exam_Question__c     |
 
 
 ## **Exam Result (API Name: Exam_Result__c)**
@@ -247,20 +247,20 @@ _Dependent Package: Exam_
 _Required In: Hero Hub, Exam, Titan Page_
 
 
-| Field Label              | API Name                    | Data Type                           | In Package          |
-|--------------------------|-----------------------------|-------------------------------------|---------------------|
-| Exam Result Number       | Name                        | Text(80),Auto Number,required       |                     |
-| Account                  | Account__c                  | Lookup(Account)                     | Core, _Exam_        |
-| Exam                     | Exam__c                     | Lookup(Exam)                        | Core, _Exam_        |
-| Graded                   | Graded__c	 	         | Checkbox,default false              | Core, _Exam_        |
-| Pass                     | Pass__c	 	         | Checkbox,formula                    | Core, _Exam_        |
-| Passing Grade Override   | Passing_Grade_Override__c   | Percent(3,0)                        | Core, _Exam_        |
-| Score                    | Score__c	 	         | Formula, Percent(18,2)              | Core, _Exam_        |
-| Show Answer Explanations | Show_Answer_Explanations__c | Checkbox,default false              | Core, _Exam_        |
-| Status                   | Status__c                   | Picklist                            | Core, _Exam_        |
-| Time Limit Override      | Time_Limit_Override__c      | Number(18,0)                        | Core, _Exam_        |
-| Total Answers            | Total_Answers__c            | Roll-Up Summary(COUNT Hero Answer),Number(18,0) | Core, _Exam_  |
-| Total Correct            | Total_Correct__c            | Roll-Up Summary(COUNT Hero Answer),Number(18,0) | Core, _Exam_  |
+| Field Label              | API Name                    | Data Type                           | In Package  |
+|--------------------------|-----------------------------|-------------------------------------|-------------|
+| Exam Result Number       | Name                        | Text(80),Auto Number,required       |             |
+| Account                  | Account__c                  | Lookup(Account)                     | Core        |
+| Exam                     | Exam__c                     | Lookup(Exam)                        | Core        |
+| Graded                   | Graded__c	 	         | Checkbox,default false              | Core        |
+| Pass                     | Pass__c	 	         | Checkbox,formula                    | Core        |
+| Passing Grade Override   | Passing_Grade_Override__c   | Percent(3,0)                        | Core        |
+| Score                    | Score__c	 	         | Formula, Percent(18,2)              | Core        |
+| Show Answer Explanations | Show_Answer_Explanations__c | Checkbox,default false              | Core        |
+| Status                   | Status__c                   | Picklist                            | Core        |
+| Time Limit Override      | Time_Limit_Override__c      | Number(18,0)                        | Core        |
+| Total Answers            | Total_Answers__c            | Roll-Up Summary(COUNT Hero Answer),Number(18,0) | Core |
+| Total Correct            | Total_Correct__c            | Roll-Up Summary(COUNT Hero Answer),Number(18,0) | Core |
 
 _Child Relations_
 | Relationship Name  | Child Object    | Field               |
@@ -294,20 +294,18 @@ _Child Relations_
 | User             | User__c         | Lookup(User)      |Core|
 
 ## Feedback (API Name: Feedback__c)
-_Dependent Package: Trainer_
-_Required In: MockInterviewPackage_
 
-| Field Label      | API Name        | Data Type        | In Package                   |
-|------------------|-----------------|------------------|------------------------------|
+| Field Label      | API Name        | Data Type                  | In Package |
+|------------------|-----------------|------------------          |------------|
 | ID               | Name            | Text(80),Auto Number,required |  |
-| Body Language    | Body_Language__c| Number(1, 0)     |  Core, _MockInterviewPackage_|
-| Comments         | Comments__c     | TextArea(255)    |  Core, _MockInterviewPackage_|
-| Confidence       | Confidence__c   | Number(1, 0)     |  Core, _MockInterviewPackage_|
-| Eye Contact      | Eye_Contact__c  | Number(1, 0)     |  Core, _MockInterviewPackage_|
-| Fluency          | Fluence__c      |Number(1,0),required|Core, _MockInterviewPackage_|
-| Fluency          | Fluency__c      | Number(1,0)      |  Core, _MockInterviewPackage_|
-| Mock Interview Self|Mock_Interview_Self__c|Master-Detail(Mock_Interview_Self__c)|Core, _MockInterviewPackage_|
-| Type             | Type__c         |Picklist          |  Core, _MockInterviewPackage_|
+| Body Language    | Body_Language__c| Number(1, 0)               |  Core   |
+| Comments         | Comments__c     | TextArea(255)              |  Core   |
+| Confidence       | Confidence__c   | Number(1, 0)               |  Core   |
+| Eye Contact      | Eye_Contact__c  | Number(1, 0)               |  Core   |
+| Fluency          | Fluence__c      |Number(1,0),required        |  Core   |
+| Fluency          | Fluency__c      | Number(1,0)                |  Core   |
+| Mock Interview Self|Mock_Interview_Self__c|Master-Detail(Mock_Interview_Self__c)|  Core   |
+| Type             | Type__c         |Picklist                    |  Core   |
 
 _Comment: Fluency labels two different fields - one is required; something to address._
 
@@ -315,34 +313,33 @@ _Comment: Fluency labels two different fields - one is required; something to ad
 _Dependent Package: Exam_
 _Required In: Exam, Hero Hub_
 
-| Field Label            | API Name        | Data Type       	   | In Package      |
-|------------------|-----------------|-----------------------------|-----------------|
-| Name	           |Hero Answer Number|Text(80) auto number required |              |
-| Answer Choice    |Answer_Choice__c |textarea (32768)             |                 |
-| Exam Question    | Exam_Question__c| Master-Detail(Exam Question)| _Exam_	     |
-| Exam Result      | Exam_Result__c  | Master-Detail(Exam Result)  | _Exam_          |  
-| Correct          | Correct__c      | Checkbox required           | _Exam_          |
+| Field Label        API Name        | Data Type       	           | In Package|
+|------------------|-----------------|-----------------------------|-----------|
+| Name	           |Hero Answer Number|Text(80)AutoNumber required |           |
+| Answer Choice    |Answer_Choice__c  |LongTextArea                | Core      |
+| Correct          | Correct__c      | Checkbox,default false      | Core      |
+| Exam Question    | Exam_Question__c| Master-Detail(Exam Question)| Core      |
+| Exam Result      | Exam_Result__c  | Master-Detail(Exam Result)  | Core      |  
+
 
 ## **Hero Apex Test Result (API Name: Hero_Apex_Test_Result__c)**
 
-| Field Label      | API Name          | Data Type       		   | In Package   |
-|------------------|-------------------|-----------------------------------|--------------|
-|Hero Apex Test Result Name| Name      |Text(80), auto number, required    |              |
-|Coding Assessment |Coding_Assessment__c|Master-Detail(Coding Assessment)  | _ExamHub_    |
-| Method Name      | Method_Name__c    | Text(100)                         | _ExamHub_    |
-| Passed           | Passed__c         | Checkbox,default false            | _ExamHub_    |
+| Field Label              | API Name            | Data Type       		 | In Package |
+|------------------        |-------------------  |-------------------------------|------------|
+|Hero Apex Test Result Name| Name                |Text(80),AutoNumber,required   |            |
+|Coding Assessment         | Coding_Assessment__c|Master-Detail(Coding Assessment)|Core       |
+|Method Name               | Method_Name__c      | Text(100)                     | Core       |
+|Passed                    | Passed__c           | Checkbox,default false        | Core       |
 
-## **Hero Assessment (API Name: Hero_Assessment__c)**
-_Dependent Package: TrainerHub_
-_Required In: TrainerHub_
+## Hero Assessment (API Name: Hero_Assessment__c)
 
-| Field Label            | API Name        | Data Type       	   |	 In Package      |
-|------------------|-----------------|-----------------------------|-----------------    |
-| Hero Assessment Name | Name        | Text(80), auto number, required|                  |
-| Assessment       | Assessment__c   | Master-Detail(Assessment)   | Core, _TrainerHub_  |
-| Hero             | Hero__c         | Master-Detail(Hero)         | Core, _TrainerHub_  |
-| Notes            | Notes__c        | Html                        | Core, _TrainerHub_  |
-| Overall Score    | Overall_Score__c| Percent(3,2)                | Core, _TrainerHub_  |
+| Field Label            | API Name        | Data Type       	         |In Package|
+|------------------      |-----------------|-----------------------------|----------|
+| Hero Assessment Name   | Name            | Text(80),AutoNumber,required|          |
+| Assessment             | Assessment__c   | Master-Detail(Assessment)   | Core     |
+| Hero                   | Hero__c         | Master-Detail(Hero)         | Core     |
+| Notes                  | Notes__c        | Html                        | Core     |
+| Overall Score          | Overall_Score__c| Percent(3,2)                | Core     |
 
 ## Job (API Name: Job__c)
 | Field Label      | API Name        | Data Type         | In Package |
@@ -353,14 +350,13 @@ _Required In: TrainerHub_
 _Comment: Job is a floating object. It has no children or parents other than the User object through system-generated fields. Its purpose and functionality needs to be addressed.
 
 ## MI Question Pool (API Name: MI_Question_Pool__c)
-Dependent Package: Trainer
-Required In: MockInterviewPackage
+
 | Field Label      | API Name            | Data Type         | In Package                  |
 |------------------|----------------    -|-------------------|-------------------          |
 | ID               | Name                | Text(80),AutoNumber,required |                 |
-| Question         | Question__c         | Text(255)         | MockInterviewPackage        |
-| Suggested Answer | Suggested_Answer__c | TextArea          | Core, _MockInterviewPackage_|
-| Type             | Type__c             | Picklist          | Core, _MockInterviewPackage_|
+| Question         | Question__c         | Text(255)         | Core     |
+| Suggested Answer | Suggested_Answer__c | TextArea          | Core|
+| Type             | Type__c             | Picklist          | Core|
 
 _Child Relations_
 | Relationship Name  |    Object                     | Field  |
@@ -376,17 +372,17 @@ _Dependent Package: Trainer_
 _Required In: MockInterviewPackage_
 
 | Field Label             | API Name                     | Data Type                    | In Package |
-|------------------       |-----------------             |--------------------          |-------------------|
-| ID                      | Name                         | Text(80),AutoNumber,required |               |
-| AccountName             | AccountName__c               | Formula, Text                | Core          |
-| Account                 | Account__c                   | Lookup(Account)              | Core          |
-| Cohort                  | Cohort__c                    | Formula, Text                | Core, _MockInterviewPackage_ |
-| MI Question Pool        | MI_Question_Pool__c          | Lookup(MI_Question_Pool__c)  | Core, _MockInterviewPackage_ |
-| MI Question Pool Other  | MI_Question_Pool_Other__c    | Lookup(MI_Question_Pool__c)  | Core, _MockInterviewPackage_ |
-| MI Question Pool Soft Skill | MI_Question_Pool_Soft_Skill__c |Lookup(MI_Question_Pool__c) | Core,  _MockInterviewPackage_ |
-| MI Question Pool Tech Skill | MI_Question_Pool_Tech_Skill__c |Lookup(MI_Question_Pool__c) | Core, _MockInterviewPackage_ |
-| Public                  | Public__c                    | Checkbox,default false           | Core, _MockInterviewPackage_ |
-| Video                   | Video__c                     | Htlml                            | Core, _MockInterviewPackage_ |
+|------------------       |-----------------             |--------------------          |------------|
+| ID                      | Name                         | Text(80),AutoNumber,required |            |
+| AccountName             | AccountName__c               | Formula, Text                | Core       |
+| Account                 | Account__c                   | Lookup(Account)              | Core       |
+| Cohort                  | Cohort__c                    | Formula, Text                | Core |
+| MI Question Pool        | MI_Question_Pool__c          | Lookup(MI_Question_Pool__c)  | Core |
+| MI Question Pool Other  | MI_Question_Pool_Other__c    | Lookup(MI_Question_Pool__c)  | Core |
+| MI Question Pool Soft Skill | MI_Question_Pool_Soft_Skill__c |Lookup(MI_Question_Pool__c) | Core |
+| MI Question Pool Tech Skill | MI_Question_Pool_Tech_Skill__c |Lookup(MI_Question_Pool__c) | Core |
+| Public                  | Public__c                    | Checkbox,default false           | Core |
+| Video                   | Video__c                     | Htlml                            | Core |
 
 _Child Relations_
 | Relationship Name  |      Object            | Field               |
@@ -394,7 +390,7 @@ _Child Relations_
 | Feedbacks__r       | Feedback__c            | Mock_Interview_Self__c |
 
 
-## **One on One (API Name: One_on_One__c)**
+## One on One (API Name: One_on_One__c)
 
 | Field Label      | API Name              | Data Type            | In Package |
 |------------------|-----------------      |-------------------   |------------|

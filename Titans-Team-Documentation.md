@@ -57,6 +57,26 @@
 
 ## Titan Hub Permission Sets Documentation
 
+Object Settings (Read, View All)
+* Exam Results
+* Exams
+* Videos
+* Titans
+* Curricula
+* Titan Topics
+* Skills
+* Equivalencies
+* Projects
+
+Apex Classes
+* ExamComparisonController.cls
+* PathToTitanController.cls
+* TitanHubCertDetailsController.cls
+* titanPagePortDetailsHelper.cls
+* Utils.cls
+* VideoController.cls
+* D3GrpChartController.cls
+
 ## Notes
    * Iteration 10 Assembled the components developed in Iteration 9 and Finished the functionality of the Titan Hub overall.
    * lwcPathToTitan and titanHubPage are the components with Development work done in Iteration 10

@@ -103,6 +103,19 @@ _Child Relationships_
 |Hero_Apex_Test_Results__r|	Hero_Apex_Test_Result__c |	Coding_Assessment__c |
 
 
+## Equivalency (API Name: Equivalency__c)
+_Dependent Package: Trainer_
+_Required In: Trainer_
+
+| Field Label      | API Name        | Data Type         | In Package |
+|------------------|-----------------|-------------------|------------------|
+| Equivalency      | Name            | Text(80)          | _Trainer_ |
+| Project          | Project__c      | Lookup            | _Trainer_ |
+| Skill            | Skill__c        | Lookup            | _Trainer_ |
+| Skill Equivalency| Skill_Equivalency__c | Double(3,0)  | _Trainer_ | 
+| User             | User__c         | Lookup            | _Trainer_ |
+
+
 ## **Exam (API Name: Exam__c)**
 _Dependent Package: Exam_
 _Required In: Exam, Titan_
@@ -403,20 +416,6 @@ _Child Relationships_
 
 
 
-## Equivalency
-### API Name: Equivalency__c
-
-Dependent Package: Trainer
-Required In: Trainer
-
-### Fields
-
-|Label|API Name|Data Type|In Package|
-|-|-|-|-|
-|Skill| Skill__c | Lookup(Skill) | Trainer|
-|Project| Project__c | Lookup(Project) | Trainer|
-|Name| Name | Auto-Number | Trainer|
-|Skill Equivalency| Skill_Equivalency__c | Number | Trainer|
 
 ## Mock Interview Self
 ### API Name: Mock_Interview_Self__c

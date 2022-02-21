@@ -2,25 +2,19 @@
 * The Trial of the Titans ERD has been updated based on the data model found in the current iteration's schema builder.
 * For convenience, we divided the ERD into six different parts (Exam, Titan Core, Certification, Mock Interview, QC, and Project & Portfolio).
 * Objects with light green color indicate overlap between ERDs.
-* The User object is part of the data model however it has relationships to every single object in every ERD and was omitted from Iteration X ERDs for display purposes.
+* The User object is part of the data model and has relevant relationships with objects in the Certification, Project & Portfolio, and Mock Interview ERDs which are displayed.
+* The User object can have relationships with every single object in every ERD, most of these relationships were omitted from Iteration X ERDs for display purposes.
 * As per Iteration X project team and the data model team, we decided not to alter the data model because it met the requirements of the project.
 
 ![Exam ERD](https://user-images.githubusercontent.com/95704756/154518465-bad7c053-55a2-40f4-b51d-029ef1bac3f2.jpg)
 
 ![Titan Core ERD](https://user-images.githubusercontent.com/95704756/154521553-b8120193-430f-4840-9581-c408cb3c7a7f.jpg)
 
-![Certification ERD](https://user-images.githubusercontent.com/95704756/154519966-ff33251f-7218-4b92-b51a-dce8a3de1fbf.jpg)
+![Certification ERD](https://user-images.githubusercontent.com/95704756/155032235-6457946c-934b-4e93-8d38-6a994189baef.jpg)
 
-![Mock Interview ERD](https://user-images.githubusercontent.com/95704756/154521651-eb6a0d89-15e6-4518-890b-74dbc6eea647.jpg)
+![Mock Interview ERD](https://user-images.githubusercontent.com/95704756/155032280-fcccec7a-d767-440d-aa0a-9e2b67fd5cf6.jpg)
 
 ![QC ERD](https://user-images.githubusercontent.com/95704756/154521670-7abbee80-c596-42a9-970c-59ae58303b6d.jpg)
 
-![Project Portfolio ERD](https://user-images.githubusercontent.com/95704756/154521698-6b7311aa-5cab-4432-b798-dae9d061c23a.png)
-
-
-
-
-
-
-
+![Project Portfolio ERD](https://user-images.githubusercontent.com/95704756/155032326-856b0d5e-253f-4379-ac59-2e9d3d3823f7.png)
 

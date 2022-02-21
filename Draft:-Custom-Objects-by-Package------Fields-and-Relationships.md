@@ -59,7 +59,7 @@ _Child Relations_
 | Certification Exam | Certification_Exam__c| Master-Detail(Certification_Exam__c) | TitanHub| 
 | Date Issued        | Date_Issued__c       | Date                |Core, TitanHub|
 | Image URL          | Image_URL__c         | Text(140)           |Core, TitanHub|
-| User               | User__c              | Lookup(User         |Core, TitanHub|
+| User               | User__c              | Lookup(User)        |Core, TitanHub|
 | Verification Site  | Verification_Site__c | Text(60)            |Core, TitanHub|
 
 
@@ -77,9 +77,9 @@ _Child Relations_
 
 ## **Coding Assessment (API Name: Coding_Assessment__c)**
 
-| Field Label      | API Name        | Data Type       		   | In Package      |
-|------------------|-----------------|-----------------------------|-----------------|
-|Coding Assessment Name| Name        | Text(80),Auto Number,required |             |
+| Field Label      | API Name         | Data Type       		   | In Package      |
+|------------------|----------------- |-----------------------------|-----------------|
+|Coding Assessment Name| Name         | Text(80),Auto Number,required |             |
 |Titan             |Titan__c          |Lookup(Titan)               | Core, _ExamHub_        |
 | Percent Passed   | Percent_Passed__c| Formula, Percent(18,2)     | Core, _ExamHub_       |
 | Passed           | Passed__c | Roll-Up Summary(COUNT Hero Apex Test Result), double(18,0) | Core, _ExamHub_      |
@@ -142,7 +142,7 @@ _Required In: Core_
 | Field Label              | API Name        | Data Type         | In Package |
 |--------------------|-----------------------|-------------------|------------|
 |Curriculum Name     |Name                   |Text(80)           |-|
-|Technology          |Technology__c          |Picklist,restricted|        Core|
+|Technology          |Technology__c          |Picklist          |        Core|
 
 _Child Relations_
 | Relationship Name | Child Object    | Field               |
@@ -217,15 +217,15 @@ _Required In: Exam, Hero Hub_
 | Field Label            | API Name                  | Data Type           | In Package    |
 |------------------------|---------------------------|---------------------|---------------|
 | Question Title         | Name                      | Text(80)            | -             |
-| Skill                  | Skill__c                  | Lookup(Skill)       | Core, _Exam_              |
-| Answer Explanation     | Answer_Explanation__c     | Text Area (Long)    | Core, _Exam_              |
-| Correct Answer(s)      | Correct_Answer_s__c       | Text Area (Long)    | Core, _Exam_              |
-| Missing Word?          | Missing_Word__c           | Checkbox, required  | Core, _Exam_              |
-| Options                | Options__c                | Text Area (Long)    | Core, _Exam_              |
-| Question Text          | Question_Text__c          | Text Area (Long)    | Core, _Exam_              |
-| Question Type          | Question_Type__c          | Picklist            | Core, _Exam_              |  
-| Technology             | Technology__c             | Formula, Text(1300) | Core, _Exam_              |
-| Titan                  | Titan__c                  | Lookup(Titan)       | Core, _Exam_              |
+| Skill                  | Skill__c                  | Lookup(Skill)       | Core          |
+| Answer Explanation     | Answer_Explanation__c     | LongTextArea        | Core          |
+| Correct Answer(s)      | Correct_Answer_s__c       | LongTextArea        | Core          |
+| Missing Word?          | Missing_Word__c           | Checkbox,default false| Core        |
+| Options                | Options__c                | LongTextArea        | Core          |
+| Question Text          | Question_Text__c          | LongTextArea        | Core          |
+| Question Type          | Question_Type__c          | Picklist            | Core          |  
+| Technology             | Technology__c             | Formula, Text(1300) | Core          |
+| Titan                  | Titan__c                  | Lookup(Titan)       | Core          |
 | Explanation            | Flag_Notes__c             | Lookup(Titan)       | ExamQuestionFlagPackage(Iter IX) |
 | Flag Categories        | Flag_Category__c          | Picklist            | ExamQuestionFlagPackage(Iter IX) |
 | Flag Notes             | Flag_Notes__c             | Text Area(255)      | ExamQuestionFlagPackage(Iter IX) |

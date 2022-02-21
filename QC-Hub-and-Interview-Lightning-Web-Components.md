@@ -1,33 +1,4 @@
-**Note:** components not named 'lwc' may not have updated documentation     
-**NOTE:**  EDITED BY CHRIS DIRKSWAGER Iteration 6 >> Changed documentation direction, see testing/conversion coverage.
-
-[⇮Back to QC Hub and Interview⇮](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Documentation)
-***
-### <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" /> ITERATION 6 <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" /> 
-
-[LWC Conversion](https://github.com/revaturelabs/TrialoftheTitans/wiki/Sitewide-LWC-Functionality-Chart)   
-[LWC Testing](https://github.com/revaturelabs/TrialoftheTitans/wiki/Sitewide-LWC-Testing-Coverage-Chart)    
-
-
-<b>TrialoftheTitans\QCHubPackage\main\default\lwc</b>        
-├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>d3ChartTest</kbd></a>                   
-├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcQCHubHome</kbd></a>                      
-│  └─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcCohortStatistics</kbd></a>                            
-├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcQCInterview</kbd></a>    
-│  └─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcQCInterviewEnd</kbd></a>       
-├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcQCInterviewCohortSelection</kbd></a>         
-├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcQCInterviewHeader</kbd></a>          
-├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcQCInterviewScoreComp</kbd></a>        
-├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcQCQuestionManager</kbd></a>     
-│  └─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcQCQuestionCreate</kbd></a>           
-├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcQCQuestionEdit</kbd></a>     
-│  └─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcQCQuestionExport</kbd></a>      
-├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcQCQuestionsImport</kbd></a>           
-└─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcQuestionExport</kbd></a>                                 
- 
-***
-
-
+# LWC Components
 
 ###  Previous Iterations <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" />Updated Iteration 6<img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" />
 ```
@@ -54,6 +25,7 @@ Quick Access
 * ❌[lwcQCQuestionManager](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Lightning-Web-Components#lwcQCQuestionManager)
 * ❌[lwcQCInterviewHeader](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Lightning-Web-Components#lwcQCInterviewHeader)
 
+***
 
 ### lwcQCHubHome
  
@@ -75,6 +47,8 @@ Calls the components:
 * lwcCohortButtons
 * lwcSquadButtons
 
+***
+
 ### lwcQCCohortButtons 
 
 Description:
@@ -84,6 +58,8 @@ Provides a list of buttons for each Cohort that, when pressed, will set the acti
 Functions:
 
 Notes:
+
+***
 
 ### lwcCohortStatistics 
 
@@ -95,6 +71,8 @@ Functions:
 
 Notes:
 
+***
+
 ### lwcUpdateCohortEvent 
 
 Description:
@@ -104,6 +82,8 @@ Launched from CohortButtons, to communicate the selected cohort to QCHubHome. QC
 Functions:
 
 Notes:
+
+***
 
 ### lwcLaunchInterviewEvent 
 
@@ -115,6 +95,8 @@ Functions:
 
 Notes:
 
+***
+
 ### lwcQCInterview 
 
 Description:
@@ -124,6 +106,8 @@ Main container component for the QCInterview mini-app: stores, manages, and dist
 Functions:
 
 Notes:
+
+***
 
 ### lwcQCInterviewStartView 
 
@@ -135,6 +119,8 @@ Functions:
 
 Notes:
 
+***
+
 ### lwcQCInterviewCohortSelection 
 
 Description:
@@ -144,6 +130,8 @@ Child component of QCInterviewStartView, contains markup and code for the table 
 Functions:
 
 Notes:
+
+***
 
 ### lwcQCInterviewQA 
 
@@ -155,6 +143,8 @@ Functions:
 
 Notes:
 
+***
+
 ### lwcQCInterviewEnd  
 
 Description: 
@@ -164,6 +154,8 @@ Child component of QCInterview. Container component for all 'End' stage-related 
 Functions:
 
 Notes:
+
+***
 
 ### lwcQCInterviewHeroReview
 
@@ -175,6 +167,8 @@ Functions:
 
 Notes:
 
+***
+
 ### lwcQCQuestionEdit
 
 Description:
@@ -182,6 +176,8 @@ Description:
 Functions:
 
 Notes:
+
+***
 
 ### lwcQCQuestionExport
 
@@ -194,6 +190,8 @@ Functions:
 
 Notes:
 
+***
+
 ### lwcQCQuestionsImport
 
 Description:
@@ -201,6 +199,8 @@ Description:
 Functions:
 
 Notes:
+
+***
 
 ### lwcQCQuestionCreate
 
@@ -210,12 +210,13 @@ Functions:
 
 Notes:
 
+***
+
 ### lwcQCQuestionManager
 
 Description: 
 
 Creates a tab-set on the top of the Question screen. Each tab can be clicked on to call a new component that contains a User Interface screen. 
-
 
 Functions: None
 
@@ -227,7 +228,7 @@ lwcQCQuestionEdit
 
 
 ***
-_events_
+# Events
 
 ### UpdateStageEvent 
 
@@ -237,6 +238,8 @@ launched from a child component of QCInterview when a button that should go to t
 
 Notes:
 
+***
+
 ### SetWeekEvent 
 
 Description:
@@ -244,6 +247,8 @@ Description:
 launched from QCInterviewCohortSelection, handled by QCInterview to set the week the current interview will be conducted for
 
 Notes:
+
+***
 
 ### lwcInterviewHeroEvent 
 
@@ -253,6 +258,8 @@ This is fired from QCInterviewCohortSelection, and is handled by its parent comp
 
 Notes:
 
+***
+
 ### lwcStartInterviewEvent 
 
 Description:
@@ -260,6 +267,8 @@ Description:
 Launched from QCInterviewStartView when InterviewHeroEvent is launched from QCInterviewCohortSelection, sending the record of the selected hero to QCInterview
 
 Notes:
+
+***
 
 ### lwcQCInterviewHeroReviewFlagRow
 
@@ -271,30 +280,77 @@ QCInterviewHeroReviewDeleteRowEvent
 QCInterviewHeroReviewFlagRow
 CreateFlag
 
-
 Notes:
 
 I have no clue whats going on with the previous documentation
 
-## Inactive Components
+***
+
+# Inactive Components
 
 ### QCInterviewQCNavButtons
  
 Deprecated: Navigation buttons for QCInterviewQA. Reason for deprecation: nav buttons were moved to QCInterviewQA component
 
+***
+
 ### lwcQCInterviewScoreComp 
 
 Deprecated: Allows inputting a score for QCInterviewQA. Reason for deprecation: moved score markup and code to QCInterviewQA (simple event-based communication requires firing an event each time '+' or '-' is pressed. Another option could be Lightning Aura's data binding feature.)
+
+***
 
 ### lwcQCInterviewQCDisplayWeek 
 
 Deprecated: Displays week for which the interview is being conducted. Reason for deprecation: moved to QCInterviewQA (too small to be a separate component)
 
+***
+
 ### lwcQCInterviewStart 
 
 Deprecated: Previous version of QCInterviewStartView. Reason for deprecation: creation of QCInterviewStartView
+
+***
 
 ### lwcQCInterviewHeader 
 
 Deprecated: Contains markup for the header. Reason for deprecation: markup was moved into QCInterview.cmp (Note: This could actually be reinstated, to clean up and modularize the code. Make sure the markup matches the header markup in QCInterview.cmp, and pass in the stage as an attribute)
 
+***
+
+# Notes
+* **Note:** components not named 'lwc' may not have updated documentation     
+* **NOTE:**  EDITED BY CHRIS DIRKSWAGER Iteration 6 >> Changed documentation direction, see testing/conversion coverage.
+[⇮Back to QC Hub and Interview⇮](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Documentation)
+
+***
+
+#  Previous Iterations
+<details>
+
+<summary>Click Me!</summary>
+
+### <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" /> ITERATION 6 <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" /> 
+
+[LWC Conversion](https://github.com/revaturelabs/TrialoftheTitans/wiki/Sitewide-LWC-Functionality-Chart)   
+[LWC Testing](https://github.com/revaturelabs/TrialoftheTitans/wiki/Sitewide-LWC-Testing-Coverage-Chart)    
+
+
+<b>TrialoftheTitans\QCHubPackage\main\default\lwc</b>        
+├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>d3ChartTest</kbd></a>                   
+├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcQCHubHome</kbd></a>                      
+│  └─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcCohortStatistics</kbd></a>                            
+├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcQCInterview</kbd></a>    
+│  └─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcQCInterviewEnd</kbd></a>       
+├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcQCInterviewCohortSelection</kbd></a>         
+├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcQCInterviewHeader</kbd></a>          
+├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcQCInterviewScoreComp</kbd></a>        
+├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcQCQuestionManager</kbd></a>     
+│  └─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcQCQuestionCreate</kbd></a>           
+├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcQCQuestionEdit</kbd></a>     
+│  └─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcQCQuestionExport</kbd></a>      
+├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcQCQuestionsImport</kbd></a>           
+└─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcQuestionExport</kbd></a>                                 
+ 
+<details/>
+***

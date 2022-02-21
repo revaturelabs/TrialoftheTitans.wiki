@@ -10,6 +10,8 @@
 ## Exam Interview Apex Class Documentation
    * ## [Apex Classes](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Apex-Classes)
 
+## Exam Permission Sets Documentation
+
 ## Notes
    * ## [Exam Question Flag Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Question-Flag-Documentation)
 

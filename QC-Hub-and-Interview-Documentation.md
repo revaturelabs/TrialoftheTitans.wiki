@@ -3,12 +3,17 @@
 
 ## QC Hub & Interview LWC Component Documentation
 * ## [Lightning Web Components](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Lightning-Web-Components)
+
 ## QC Hub & Interview Aura Component Documentation
 * ## [Lightning Aura Components](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Lightning-Aura-Components)
+
 ## QC Hub & Interview Apex Class Documentation
 * ## [Apex Classes](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Apex-Classes)
+
 ## QC Hub & Interview Permission Sets Documentation
+
 ## Notes 
+* ## [Data Factory Implementation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Data-Factory-Implementation) - **Iteration 6**
 
 ***
 

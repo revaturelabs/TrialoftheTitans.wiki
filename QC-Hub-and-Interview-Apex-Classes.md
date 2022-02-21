@@ -1,3 +1,5 @@
+# Apex Classes
+
 [Back to QC Hub and Interview](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Documentation)
 
 Quick Access

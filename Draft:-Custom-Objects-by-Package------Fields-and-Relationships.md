@@ -122,8 +122,8 @@ _Child Relations_
 | Field Label        | API Name              | Data Type           | In Package  |
 |--------------------|-----------------------|---------------------|-------------|
 | Languages          | Languages__c          | Text(100)           ||
-| Level              | Level__c              | Picklist(255)       ||
-| Logged In          | Logged_In__c          | boolean, required   | HeroHub|
+| Level              | Level__c              | Picklist            ||
+| Logged In          | Logged_In__c          | Checkbox,default false| HeroHub|
 | Weekly News        | Weekly_News__c        | boolean, required   | HeroHub|
 
 _Child Relations_
@@ -622,7 +622,7 @@ _Child Relations_
 | Field Label      | API Name        | Data Type               | In Package   |
 |------------------|-----------------|-------------------------|--------------|
 | Arete            | Name            | Text(80)                |              |
-| Active Week      | Active_Week__c  | Checkbox,required      |       HeroHub|
+| Active Week      | Active_Week__c  | Checkbox,default true   |       HeroHub|
 | Arete Amount     | Arete_Amount__c | Number(16, 2)           |       HeroHub|
 | Weekly Arete Number| Weekly_Arete_Number__c| Master-Detail(Account)| HeroHub|
 

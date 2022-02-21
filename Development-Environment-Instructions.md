@@ -1,3 +1,7 @@
+#  Previous Iterations
+<details>
+
+<summary>Click Me!</summary>
 
 ***
 
@@ -46,3 +50,4 @@ Change all occurrences of \ to /
 - `sfdx force:source:push --forceoverwrite`
 
 ***
+<details/>

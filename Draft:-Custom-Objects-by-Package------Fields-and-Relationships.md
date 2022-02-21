@@ -118,6 +118,22 @@ _Child Relationships_
 | Winning Squad      | Winning_Squad__c      | Lookup(Squad__c)    ||
 
 
+## **Contact (API Name: Contact)**
+
+| Field Label        | API Name              | Data Type           | In Package  |
+|--------------------|-----------------------|---------------------|-------------|
+| Languages          | Languages__c          | Text(100)           ||
+| Level              | Level__c              | Picklist(255)       ||
+| Logged In          | Logged_In__c          | boolean, required   ||
+| Weekly News        | Weekly_News__c        | boolean, required   ||
+
+_Child Relationships_
+| Relationship Name  | Child Object    | Field               |
+|--------------------|-----------------|---------------------|
+| Certifications__r  | Certification__c| Candidate__c |
+| Project_Reviews__r | Project_Review__c| Contact__c  |
+
+
 ## **Curriculum (API Name: Curriculum__c)**
 _Dependent Package: Core_
 _Required In: Core_

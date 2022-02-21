@@ -57,10 +57,10 @@
   ### Chart Package
 
   ### Hero Hub Package
-  * [Hero Hub Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Hero-Hub-Documentation) - Updated
+  * [Hero Hub Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Hero-Hub-Documentation) - Iteration X
 
   ### Titan Hub Package
-  * [Titan Hub Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Titans-Team-Documentation) - Updated
+  * [Titan Hub Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Titans-Team-Documentation) - Iteration X
 
   ### Exam Interview Hub Package
 

@@ -1,6 +1,4 @@
-**Note:** these were all _hopefully_ converted to Lightning Web Components and so are _probably_ depricated
-
-[Back to Exam Hub](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Documentation)
+# Aura Components
 
 Quick Access
 * [EssayTypeQuestion](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#essaytypequestion)
@@ -370,5 +368,11 @@ Private Methods:
 Helper Methods:
 
 * CalculatePoolPercentage() - Converts the two list to objects then calculates pool percentage by comparing the objects and updating the value to a new object which is then mapped and stored in the map attribute.
+
+***
+# Notes
+* **Note:** these were all _hopefully_ converted to Lightning Web Components and so are _probably_ depricated
+
+[Back to Exam Hub](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Documentation)
 
 ***

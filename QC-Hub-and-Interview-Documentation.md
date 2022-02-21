@@ -3,8 +3,11 @@
 # Iteration X (New)
 
 ## QC Hub & Interview LWC Component Documentation
+* ## [Lightning Web Components](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Lightning-Web-Components)
 ## QC Hub & Interview Aura Component Documentation
+* ## [Lightning Aura Components](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Lightning-Aura-Components)
 ## QC Hub & Interview Apex Class Documentation
+* ## [Apex Classes](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Apex-Classes)
 ## QC Hub & Interview Permission Sets Documentation
 ## Notes 
 
@@ -28,7 +31,7 @@ Again, not sure why most aren't used. We found it like this
 SOMEONE ADD NOTES on creating data to test with Where is UpdateCohortEvent? Where is QCInterview Start? Where is QCInterviewQCDisplayWeek?
 
 
-## [Lightning Aura Components](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Lightning-Aura-Components) _depricated?_
+## [Lightning Aura Components](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Lightning-Aura-Components) 
 ## [Lightning Web Components](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Lightning-Web-Components) <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" /> Updated Iteration 6 <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" />
 ## [Apex Classes](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Apex-Classes)
 

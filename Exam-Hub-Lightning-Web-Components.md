@@ -1,4 +1,4 @@
-###  LWC Components Updated by Iteration X <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" /><img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" />
+###  LWC Components Updated by Iteration X
 ```
 KEY: 
 ✔️: Documentation up to date    

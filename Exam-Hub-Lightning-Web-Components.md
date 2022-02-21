@@ -1,4 +1,4 @@
-###  LWC Components Updated by Iteration X
+#  LWC Components Updated by Iteration X
 ```
 KEY: 
 ✔️: Documentation up to date    

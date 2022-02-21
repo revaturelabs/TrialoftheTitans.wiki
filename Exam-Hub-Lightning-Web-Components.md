@@ -1,44 +1,4 @@
-# Notes
-
-**NOTE:**  EDITED BY CHRIS DIRKSWAGER Iteration 6 >> Changed documentation direction, see testing/conversion coverage.
-    
-**Note:** if the name doesn't have lwc in front of it, it's possible the documentation was not updated
-
-**Note to any editor:** if you change a header name you should change the quick access links accordingly
-
-[⇮Back to ExamHub⇮](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Documentation)
-
-***
-### <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" /> ITERATION 6 <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" /> 
-
-[LWC Testing Coverage](https://github.com/revaturelabs/TrialoftheTitans/wiki/Sitewide-LWC-Testing-Coverage-Chart)     
-[LWC Conversion Coverage](https://github.com/revaturelabs/TrialoftheTitans/wiki/Sitewide-LWC-Functionality-Chart)      
-
-<b>TrialoftheTitans\ExamPackage\main\default\lwc</b>        
-├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcHeroResultPage</kbd></a>                       
-│  ├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcResultItem</kbd></a>               
-│  ├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcExamResultsPoolPage</kbd></a>      
-│  └─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcHeroResults</kbd></a>             
-├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcExamInterview</kbd></a>                           
-│  ├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcSldsModal</kbd></a>                    
-│  └─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcQuestion</kbd></a>                         
-├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcShortAnswerTypeQuestion</kbd></a>        
-├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcMultiMultipleChoicesQuestion</kbd></a>        
-├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcMultipleChoiceQuestion</kbd></a>       
-├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcMatchingQuestionType</kbd></a>       
-├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcTrueFalseQuestion</kbd></a>       
-├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcNumericalQuestionType</kbd></a>       
-├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcGiftImport</kbd></a>       
-├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcPoolTableCmp</kbd></a>       
-├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcQuestionTable</kbd></a>       
-├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcExamCreation</kbd></a>                                 
-└─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcEssayTypeQuestion</kbd></a>                            
- 
-***
-             
-
-
-###  Previous Iterations <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" />Updated Iteration X<img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" />
+###  LWC Components Updated by Iteration X <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" /><img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" />
 ```
 KEY: 
 ✔️: Documentation up to date    
@@ -445,4 +405,49 @@ To view the component you must add to your org:
 4. question assignments (assign questions from each pool to the exam)
 5. hero answers (several both right and wrong from each pool)
 
+***
+
+# Notes
+
+**NOTE:**  EDITED BY CHRIS DIRKSWAGER Iteration 6 >> Changed documentation direction, see testing/conversion coverage.
+    
+**Note:** if the name doesn't have lwc in front of it, it's possible the documentation was not updated
+
+**Note to any editor:** if you change a header name you should change the quick access links accordingly
+
+[⇮Back to ExamHub⇮](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Documentation)
+
+***
+
+#  Previous Iterations
+<details>
+
+<summary>Click Me!</summary>
+
+### <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" /> ITERATION 6 <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" /> 
+
+[LWC Testing Coverage](https://github.com/revaturelabs/TrialoftheTitans/wiki/Sitewide-LWC-Testing-Coverage-Chart)     
+[LWC Conversion Coverage](https://github.com/revaturelabs/TrialoftheTitans/wiki/Sitewide-LWC-Functionality-Chart)      
+
+<b>TrialoftheTitans\ExamPackage\main\default\lwc</b>        
+├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcHeroResultPage</kbd></a>                       
+│  ├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcResultItem</kbd></a>               
+│  ├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcExamResultsPoolPage</kbd></a>      
+│  └─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcHeroResults</kbd></a>             
+├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcExamInterview</kbd></a>                           
+│  ├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcSldsModal</kbd></a>                    
+│  └─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcQuestion</kbd></a>                         
+├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcShortAnswerTypeQuestion</kbd></a>        
+├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcMultiMultipleChoicesQuestion</kbd></a>        
+├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcMultipleChoiceQuestion</kbd></a>       
+├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcMatchingQuestionType</kbd></a>       
+├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcTrueFalseQuestion</kbd></a>       
+├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcNumericalQuestionType</kbd></a>       
+├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcGiftImport</kbd></a>       
+├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcPoolTableCmp</kbd></a>       
+├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcQuestionTable</kbd></a>       
+├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcExamCreation</kbd></a>                                 
+└─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Under-Construction"><kbd>lwcEssayTypeQuestion</kbd></a>                            
+ 
+<details/>
 ***

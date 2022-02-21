@@ -13,6 +13,8 @@ Quick Access
 * [MultiSelectFlowValues](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Apex-Classes#multiselectflowvalues)
 * [RemoveMultiselectBars](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Apex-Classes#removemultiselectbars)
 
+***
+
 ### AuraGIFTImportController
 Description: This class is used in the GiftImport component. Imports GIFT-formatted file, sorts questions, creates Exam_Question__c
 
@@ -37,6 +39,7 @@ Variables:
 * qText: Holds the Question Text.
 * qAnswer: Holds the Question Answer.
 
+***
 
 ### ExportQuestionController
 Description: This class is used to format questions to export into GIFT format. It takes the current exam_question__c the class is being called from and formats it accordingly.
@@ -70,6 +73,8 @@ None
 - [x] Tests Written? 
 
 Code Coverage: 100%
+
+***
 
 ### ExportQuestionPoolController
 Description: This class is used to format a question pool of questions to export into GIFT format. It takes the current question pool the class is being called from and finds all question assignments associated with it to then collect all exam questions associated with the current question pool.
@@ -122,6 +127,8 @@ Nested Class:
 
 Code Coverage: 100%
 
+***
+
 ### MultiSelectFlowValues
 Description: This class is has one invocable method to use in the question creation flow, for parsing multiple select picklists. 
 
@@ -131,6 +138,8 @@ Invocable Method:
 - [X] Tests Written?
 
 Code Coverage 100%
+
+***
 
 ### RemoveMultiselectBars
 Description: This class has one invocable method to use in the question creation flow, for removing excess bars added as a part of the multi-select process.
@@ -142,6 +151,8 @@ Invocable Method:
 
 Code Coverage 100% 
 
+***
+
 ### ExamInterviewApexController
 Description: Pulls the Questions for the Exam Interview Component. Currently just pulls from questions Exam_Questions_c based on whether the Titan__c is null. Further implementation needed. _**Explained in Future Iterations.**_
 
@@ -151,6 +162,8 @@ examFinder(String examId) - Finds all the questions for the exam that will be ta
 - [X] Tests Written?
 
 Code Coverage 100%
+
+***
 
 ### ExamResultsPoolPageAuraController
 Description: SOQL query methods to retrieve required data to calculate pool percentages. 
@@ -165,3 +178,5 @@ None
 - [X] Tests Written?
 
 Code Coverage 100%
+
+***

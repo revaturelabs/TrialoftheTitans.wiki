@@ -22,6 +22,30 @@
         - SOQL was used in Exam_Result__c to pull the titanId(Titan__c) and userId(Account__c).
         - SOQL was used in Exam__c to pull the titanId.
 
+## Hero Hub Permission Sets Documentation
+Security Access is needed for these classes and objects:
+
+Apex Classes
+* headerHelper.cls
+* sideBarHelper.cls
+* sideBarHelperTest.cls
+* titanDisplayController.cls
+* updatedCohortLeaderboardHandler.cls
+* updatedSquadLeaderboardHandler.cls
+* updatedTeamLeaderboardHandler.cls        
+
+These 2 classes are located in TrialoftheTitansPackage/classes
+
+* D3GrpChartController.cls
+
+Objects (Read, View All)
+* Account
+* Cohort_Week__c
+* Education__c
+* Squad__c
+* Titan__c
+* Weekly_Arete__c
+
 ## Notes
    * Iteration 6 Hero Hub dependency chart is relevant. View Previous Iterations section below.
    * No modifications made to Communication Suite.

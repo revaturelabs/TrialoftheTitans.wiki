@@ -55,6 +55,8 @@
   * [Data Factory Implementation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Data-Factory-Implementation) - **Iteration 6**
  
   ### Chart Package
+  * No documentation on Chart Package found.
+  * Iteration X made no  modifications to Chart Package.
 
   ### Hero Hub Package
   * [Hero Hub Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Hero-Hub-Documentation) - Iteration X
@@ -67,5 +69,4 @@
   * [Exam Hub Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Documentation) - Iteration X
 
 ***
-
 ###  <p align="center">[Archive](https://github.com/revaturelabs/TrialoftheTitans/wiki/Archive)</p>

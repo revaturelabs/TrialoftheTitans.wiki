@@ -1,7 +1,13 @@
 # Known Issues
-
+***
+# Iteration X (New)
 
 ***
+
+#  Previous Iterations
+<details>
+
+<summary>Click Me!</summary>
 
 ### <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" /> ITERATION 6 <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" />
 
@@ -46,6 +52,8 @@
 ## Titan Page Package
   - Testing Controller not to 100%
   - Style to Hero Hub or vice-versus
+
+<details/>
  
 
 

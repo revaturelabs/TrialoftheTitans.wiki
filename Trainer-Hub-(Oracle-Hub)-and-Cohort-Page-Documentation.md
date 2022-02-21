@@ -1,5 +1,18 @@
+***
+# Iteration X (New)
+
+## Trainer Hub (Oracle Hub) and Cohort Page Component Documentation
+## Trainer Hub (Oracle Hub) and Cohort Page Aura Component Documentation
+## Trainer Hub (Oracle Hub) and Cohort Page Apex Class Documentation
+## Trainer Hub (Oracle Hub) and Cohort Page Permission Sets Documentation
+## Notes
 
 ***
+
+#  Previous Iterations
+<details>
+
+<summary>Click Me!</summary>
 
 ### <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" /> ITERATION 6 <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" /> 
 #### Component dependency chart
@@ -187,3 +200,5 @@ Controller for Trainer Hub Past Cohorts Table component
 Page that displays previous Cohorts in Trainer Hub with links to their Cohort Pages and has a button to display current Cohort's Cohort Page
 ## TrainerHub Home
 Home Page for Trainer Hub: displays current cohort averages, flagged heroes, items to approve, and all cohort averages
+
+<details/>

@@ -508,13 +508,14 @@ _Child Relationships_
 | Flow Helper Name       | Name            | Text(80)       |        |
 | Option                 | Option__c       | Text(255)      | Core   |
 
-_Comment: Question Flow Helper is a floating object. It has no parent or child other than the User object through system fields.
-Its purpose and functionality needs to be addressed._
+_Comment:_ 
+Question Flow Helper is a floating object. It has no parent or child other than the User object through system fields.
+Its purpose and functionality needs to be addressed.
 
 ## Question Pool (API Name: Question_Pool__c)
 
 | Field Label            | API Name                  | Data Type             |In Package |
-|------------------------|---------------------------|-------------------- - |-----------|
+|------------------------|---------------------------|-----------------------|-----------|
 | Question Pool Name     | Name                      | Text(80)              ||
 | Number of Questions    | Number_Of_Questions__c    | Roll-up Summary(COUNT)|Core     |
 
@@ -553,7 +554,7 @@ _Child Relations_
 ## Team (API Name: Team__c)
  
 | Field Label      | API Name          Data Type              | In Package |
-|------------------|------------------ |-----------------     |------------|
+|------------------|------------------ |----------------------|------------|
 |Team Name         | Name              | Text(80)             |      |
 |In Lead?          | In_Lead__c        | Checkbox             | Core |
 | Primary Color    | Primary_Color__c  | Text(7)              | Core |

@@ -10,17 +10,18 @@ _Required In: All_
 
 | Field Label            | API Name        | Data Type           | In Package |
 |------------------|-----------------|---------------------|------------|
+| Account Name     | Name            | Text(255), required | |
+| Active           | Active__c       | Picklist(255)       |            |
+| Cohort           | Cohort__c       | Lookup(Cohort )     |            |
 | Curriculum	   | Curriculum__c   | Lookup(Curriculum)  | _Core_     |
+| Customer Priority| CustomerPriority__c| picklist (255) ||
 | Squad            | Squad__c	     | Lookup(Squad)	   | _HeroHub_  |
 | Team		   | Team__c         | Lookup(Team)	   | _Titan_    |
-| Cohort           | Cohort__c       | Lookup(Cohort )     |            |
-| Active           | Active__c       | Picklist(255)       |            |
-|Weekly Arete Number| Weekly_Arete_Number__c | Roll-Up Summary double(18,2) | | 
+| Weekly Arete Number| Weekly_Arete_Number__c | Roll-Up Summary double(18,2) | | 
 
-_Child Relationships_
+_Child Relations_
 | Child Relationship Name  | Child Object    | Field               |
 |--------------------|-----------------|---------------------|
-| Contacts	     | Contact         | AccountId           | 
 | Exam_Results__r    | Exam_Result__c  | Account__c	   |
 | Hero_Assessments__r|	Hero_Assessment__c|	Hero__c    |
 | Mock_Interview_Selves__r| Mock_Interview_Self__c|	Account__c|
@@ -44,7 +45,7 @@ _Record Types_
 |Assessment Type   |Type__c          | Picklist (255), restricted| _TrainerHub_ |
 |Description       |Description__c   | textarea (32768)     | _TrainerHub_ |
 
-_Child Relationships_
+_Child Relations_
 | Relationship Name  | Child Object    | Field               |
 |--------------------|-----------------|---------------------|
 |Hero_Assessments__r |	Hero_Assessment__c|	Assessment__c|

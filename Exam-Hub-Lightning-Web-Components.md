@@ -250,26 +250,38 @@ Updated: Iteration X
 Description: Allows the Hero to take the Exam. Holder component for each type of Question
 
 Attributes:
-* examId(Id), accId(Id) - Currently hard-coded values telling the controller which exam to grab from the org and which account is taking the exam (handled when submitting)
-* examQuestions(Exam_Question[]) - Holds an array of all of the exam questions, pulled from the Apex class ExamInterviewApexController. For each element, contains an object with the fields
-    * Question_Text__c: Question's body
-    * Question_Type__c: Read to know how to display the question (true/false, multiple choice, etc.)
-    * Id: Id of the question within the org
-    * Options__c: The possible answer choices to the question (delimited by ||)
-    * Correct_Answer_s__c: The correct answer to the question
-* examQuestionsState(Object[]): Holds an array pertaining to the state of each question (unanswered/answered/marked for review/flagged). Each element contains an object of the following form:
-    * questionNumber: Passed to the state tracker to display the table
-    * answered: True if the question is answered, false otherwise
-    * markedForReview: True if the question is marked for review, false otherwise
-    * flagged: True if the question is flagged, false otherwise
+* examName: The name of the exam used in the exam details header
+* titan: The name of the titan used in the exam details header
+* examTimeLimit: The time limit associated with the exam used in the exam timer for the exam details header
+* error: Holds the error message to display
+* examId, accId: Currently hard-coded values telling the controller which exam to grab from the org and which account is taking the exam (handled when submitting)
+* updateAnswers: Used for switching off the answer update after exam is submitted
+* examQuestions: Holds an array of all of the exam questions, pulled from the Apex class ExamInterviewApexController. For each element, contains an object with the fields
+	Question_Text__c: Question's body
+	Question_Type__c: Read to know how to display the question (true/false, multiple choice, etc.)
+	Id: Id of the question within the org
+	Options__c: The possible answer choices to the question (delimited by ||)
+	Correct_Answer_s__c: The correct answer to the question	
+* examQuestionsState: Holds an array pertaining to the state of each question (unanswered/answered/marked for review/flagged). Each element contains an object of the following form:
+	questionNumber: Passed to the state tracker to display the table
+	answered: True if the question is answered, false otherwise
+	markedForReview: True if the question is marked for review, false otherwise
+	flagged: True if the question is flagged, false otherwise	
 * examQuestionOrder: Unused, must be included due to a Salesforce bug that hasn't been fixed (https://ideas.salesforce.com/s/idea/a0B8W00000GdknvUAB/delete-non-packaged-api-variables-from-managed-lwc-components). Actual question randomization is handled by other methods.
-* examAnswers(String[]): Holds an object that contains the current user's answers to the questions. It is keyed by the question number (after randomization) and its value is the answer entered. Used to allow the user to return to questions later.
-* answer(String): User-entered answer on the current question.
-* prevButtonDisabled(Boolean)/nextButtonDisabled(Boolean): Used to prevent the user from clicking 'Previous Question' on question 1 and 'Next Question' on the last question
-* questionNumber(Integer): Tracks the current question number, *indexed from 1*.
-* numberOfQuestions(Integer): Total number of questions in the exam
-* questionNumberTitleText(String): Getter method used to set the display of the current question number in the exam interface.
-
+* examAnswers: Holds an object that contains the current user's answers to the questions. It is keyed by the question number (after randomization) and its value is the answer entered. Used to allow the user to return to questions later.
+* answer: User-entered answer on the current question.
+* prevButtonDisabled/nextButtonDisabled: Used to prevent the user from clicking 'Previous Question' on question 1 and 'Next Question' on the last question
+* showCelebrateButton: Used to show the celebrate button after exam submission to play more fireworks
+* submitButtonDisabled: Used to prevent the user from clicking 'Submit Exam' after exam submission
+* questionNumber: Tracks the current question number, *indexed from 1*.
+* numberOfQuestions: Total number of questions in the exam
+* questionNumberTitleText: Getter method used to set the display of the current question number in the exam interface.
+* toastMessage: Used to store the message to display when creating a toast event
+* toastTitle: Used to store the title when creating a toast event
+* toastVariant: Used to store the variant when creating a toast event
+* submitConfirmationMessage: The exam submission confirmation message
+* countMarked: Number of questions marked for review to display in exam submission confirmation message
+* countUnanswered: Number of unanswered questions to display in exam submission confirmation message
 
 Controller Methods:
 * wiredExamQuestions: Main initialization procedure.

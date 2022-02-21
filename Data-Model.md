@@ -2,7 +2,7 @@
 * The Trial of the Titans ERD has been updated based on the data model found in the current iteration's schema builder.
 * For convenience, we divided the ERD into six different parts (Exam, Titan Core, Certification, Mock Interview, QC, and Project & Portfolio).
 * Objects with light green color indicate overlap between ERDs.
-* The User object is part of the data model and has relevant relationships with objects in the Certification, Project & Portfolio, and Mock Interview ERDs which are displayed.
+* The User object is part of the data model and has relevant relationships with objects in the Project & Portfolio and Mock Interview ERDs which are displayed.
 * The User object can have relationships with every single object in every ERD, most of these relationships were omitted from Iteration X ERDs for display purposes.
 * As per Iteration X project team and the data model team, we decided not to alter the data model because it met the requirements of the project.
 

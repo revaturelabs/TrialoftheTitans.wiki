@@ -197,9 +197,8 @@ _Child Relations_
 |Next_Exam__r        |	Exam__c                 |Next_Exam__c |
 |Titans__r	     |  Titan__c                |First_Exam__c|
 
-## **Exam Pool Assignment (API Name: Exam_Pool_Assignment__c)**
-_Dependent Package: Exam_
-_Required In: Exam, Hero Hub_
+## Exam Pool Assignment (API Name: Exam_Pool_Assignment__c)
+
 
 | Field Label      | API Name        | Data Type                   | In Package      |
 |------------------|-----------------|-----------------------------|-----------------|
@@ -440,7 +439,7 @@ _Child Relations_
 | Type             | Type__c         | Picklist              | Core          |
 
 
-## **QC Interview (API Name: QC_Interview__c)**
+## QC Interview (API Name: QC_Interview__c)
 
 | Field Label      | API Name        | Data Type       		   | In Package      |
 |------------------|-----------------|-----------------------------|-----------------|
@@ -457,7 +456,7 @@ _Child Relations_
 | QC_Flags__r	        | QC_Flag__c           |QC_Interview__c    |
 | QC_Question_Answers__r|QC_Question_Answer__c |QC_Interview__c    |
 
-## **QC Question (API Name: QC_Question__c)**
+## QC Question (API Name: QC_Question__c)
 
 | Field Label            | API Name            | Data Type       	   | In Package      |
 |------------------------|-----------------    |-------------------------- |-----------------|
@@ -467,7 +466,7 @@ _Child Relations_
 | Question Body          | Question_Body__c    | TextArea(255)required     | Core |
 
 
-## **QC Question Answer (API Name: QC_Question_Answer__c)**
+## QC Question Answer (API Name: QC_Question_Answer__c)
 
 | Field Label            | API Name        | Data Type       		   | In Package|
 |------------------------|-----------------|-----------------------------  |-----------|
@@ -478,7 +477,7 @@ _Child Relations_
 | QC Interview           | QC_Interview__c | Master-Detail (QC Interview)  | Core |
 | Question               | Question__c     | TextArea(255)                 | Core |
 
-## **QC Question Deck (API Name: QC_Question_Deck__c)**
+## QC Question Deck (API Name: QC_Question_Deck__c)
 
 | Field Label        | API Name              | Data Type       |In Package |
 |--------------------|-----------------      |---------------- |-----------|
@@ -553,7 +552,7 @@ _Child Relations_
 
 ## Team (API Name: Team__c)
  
-| Field Label      | API Name          Data Type              | In Package |
+| Field Label      | API Name          | Data Type            | In Package |
 |------------------|------------------ |----------------------|------------|
 |Team Name         | Name              | Text(80)             |      |
 |In Lead?          | In_Lead__c        | Checkbox             | Core |
@@ -568,7 +567,7 @@ _Child Relations_
 | Squads__r          | Squad__c               | Team__c             |
 
 
-## **Titan (API Name: Titan__c)**            
+## Titan (API Name: Titan__c)            
 
 | Field Label      | API Name        | Data Type                                      | In Package |
 |------------------|-----------------|-------------------                            |-------------|

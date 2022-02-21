@@ -66,8 +66,6 @@
 
   * [Exam Hub Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Documentation) - Iteration X
 
-  * [Exam Question Flag Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Question-Flag-Documentation) - **Iteration 8** (merged with Exam Interview Documentation?)
-
 ***
 
 ###  <p align="center">[Archive](https://github.com/revaturelabs/TrialoftheTitans/wiki/Archive)</p>

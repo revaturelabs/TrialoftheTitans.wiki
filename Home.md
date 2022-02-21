@@ -64,8 +64,6 @@
 
   ### Exam Interview Hub Package
 
-  * [Exam Interview Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Interview-Documentation)
-
   * [Exam Hub Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Documentation) - **Iteration 6** (merged to with Exam Interview documentation?)
   * [Exam Question Flag Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Question-Flag-Documentation) - **Iteration 8** (merged with Exam Interview Documentation?)
 

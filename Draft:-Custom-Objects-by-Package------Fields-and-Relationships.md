@@ -180,9 +180,9 @@ _Required In: Trainer_
 
 ## **Exam (API Name: Exam__c)**
 
-| Field Label                  | API Name            | Data Type         | In Package  |
+| Field Label            | API Name                  | Data Type         | In Package  |
 |------------------------|---------------------------|-------------------|-------------|
-| Exam Name               | Name                     | Text(80)          |-|
+| Exam Name              | Name                      | Text(80)          |-|
 | Next Exam              | Next_Exam__c              | Lookup(Exam)      | Core, _Exam_|
 | Titan                  | Titan__c                  | Lookup(Titan)     | Core, _Exam_|
 | Default Passing Grade  | Default_Passing_Grade__c  | Percent(3,0)      | Core, _Exam_|
@@ -190,11 +190,11 @@ _Required In: Trainer_
 
 
 _Child Relations_
-| Relationship Name  | Child Object    | Field               |
-|--------------------|-----------------|---------------------|
-|Exam_Pools__r       |	Exam_Pool_Assignment__c	|Exam__c|
-|Exam_Results__r     |	Exam_Result__c	        |Exam__c|
-|Next_Exam__r        |	Exam__c                 |Next_Exam__c|
+| Relationship Name  |  Object                  | Field       |
+|--------------------|-----------------         |-------------|
+|Exam_Pools__r       |	Exam_Pool_Assignment__c	|Exam__c      |
+|Exam_Results__r     |	Exam_Result__c	        |Exam__c      |
+|Next_Exam__r        |	Exam__c                 |Next_Exam__c |
 |Titans__r	     |  Titan__c                |First_Exam__c|
 
 ## **Exam Pool Assignment (API Name: Exam_Pool_Assignment__c)**
@@ -351,7 +351,7 @@ _Required In: TrainerHub_
 | Job Name         | Name            | Text(80)          | Core |
 | User             | User__c         | Text(18)required  | Core |      
 
-_Comment: Job is a floating object. It has no children or parents._
+_Comment: Job is a floating object. It has no children or parents other than the User object through system-generated fields. Its purpose and functionality needs to be addressed.
 
 ## MI Question Pool (API Name: MI_Question_Pool__c)
 Dependent Package: Trainer
@@ -413,9 +413,8 @@ _Child Relations_
 | Week              | Week__c              | Picklist,required    |    Core |
 
 
-## **Project (API Name: Project__c)**
-_Dependent Package: Trainer_
-_Required In: Trainer_
+## Project (API Name: Project__c)
+
 | Field Label               | API Name                 | Data Type         | In Package |
 |------------------         |-----------------         |-------------------|-------------------|
 | Project Name              | Name                     | Text(80)          | |
@@ -433,11 +432,11 @@ _Child Relations_
 ## **Project Review (API Name: Project_Review__c)**
 
 | Field Label      | API Name        | Data Type         | In Package |
-|------------------|-----------------|-------------------|-------------------|
+|------------------|-----------------|-------------------|------------|
 | Account          | Account__c      | Lookup(Account)   | Core |
-| Cohort           | Cohort__c       | Lookup(Cohort__c) | Core |
-| Contact          | Contact__c      | Lookup(Contact__c)| Core | 
-| Project          | Project__c      | Lookup(Project__c)| Core |
+| Cohort           | Cohort__c       | Lookup(Cohort)    | Core |
+| Contact          | Contact__c      | Lookup(Contact)   | Core | 
+| Project          | Project__c      | Lookup(Project)   | Core |
 
 
 ## **QC Flag (API Name: QC_Flag__c)**
@@ -473,9 +472,9 @@ _Child Relations_
 | Field Label            | API Name            | Data Type       	   | In Package      |
 |------------------------|-----------------    |-------------------------- |-----------------|
 | QC Question Name       |Name                 | Text(80)                  ||
-| Expected Answer        | Expected_Answer__c  | LongTextArea              | Core, _QCHub_ |
-| QC Question Deck       | QC_Question_Deck__c | Lookup(QC Question Deck)  | Core, _QCHub_ |
-| Question Body          | Question_Body__c    | TextArea(255)required     | Core, _QCHub_ |
+| Expected Answer        | Expected_Answer__c  | LongTextArea              | Core |
+| QC Question Deck       | QC_Question_Deck__c | Lookup(QC Question Deck)  | Core |
+| Question Body          | Question_Body__c    | TextArea(255)required     | Core |
 
 
 ## **QC Question Answer (API Name: QC_Question_Answer__c)**
@@ -502,77 +501,75 @@ _Child Relationships_
 |QC_Questions__r     |	QC_Question__c |QC_Question_Deck__c  |
 
 
-## **Question Assignment (API Name: Question_Assignment__c)**
-_Dependent Package: Exam_
-_Required In: Exam_
+## Question Assignment (API Name: Question_Assignment__c)
 
-| Field Label            | API Name            | Data Type       | In Package      |
-|------------------|---------------------|-----------------|-----------------|
-| Question Assignment Name| Name         | Text(80), auto number, required ||           
-| Exam Question    | Exam_Question__c    | Master-Detail, required   | _Exam_ |
-| Question Pool    | Question_Pool__c    | Master-Detail, required   | _Exam_ |
-| CompoundKey      | CompoundKey__c      | Text Area(255)            | _Exam_ |
+| Field Label      | API Name            | Data Type                    | In Package  |
+|------------------|---------------------|-----------------             |-------------|
+| Question Assignment Name| Name         | Text(80),AutoNumber,required ||  
+| CompoundKey      | CompoundKey__c      | TextArea(255)                | Core |         
+| Exam Question    | Exam_Question__c    | Master-Detail(Exam Question) | Core |
+| Question Pool    | Question_Pool__c    | Master-Detail(Question Pool) | Core |
 
 
 ## Question Flow Helper (API Name: Question_Flow_Helper__c)
 
-| Field Label            | API Name        | Data Type       		   | In Package      |
-|------------------------|-----------------|-----------------------------  |-----------------|
-| Flow Helper Name       | Name            | Text(80)                      ||
-| Option                 | Option__c       | Text(255)                     ||
+| Field Label            | API Name        | Data Type      | Package|
+|------------------------|-----------------|--------------- |--------|
+| Flow Helper Name       | Name            | Text(80)       |        |
+| Option                 | Option__c       | Text(255)      | Core   |
 
+_Comment: Question Flow Helper is a floating object. It has no parent or child other than the User object through system fields.
+Its purpose and functionality needs to be addressed._
 
-## **Question Pool (API Name: Question_Pool__c)**
-_Dependent Package: Exam_
-_Required In: Exam_
+## Question Pool (API Name: Question_Pool__c)
 
-| Field Label            | API Name                  | Data Type           |In Package            |
-|------------------------|---------------------------|---------------------|----------------------|
-| Question Pool Name     | Name                      | Text(80) ||
-| Number of Questions    | Number_Of_Questions__c    | Roll-up Summary(COUNT)|_Exam_              |
-
-_Child Relations_
-| Relationship Name  | Child Object           | Field               |
-|--------------------|------------------------|---------------------| 
-|Exam_Pools__r       |Exam_Pool_Assignment__c |Question_Pool__c |
-|Question_Assignments__r | Question_Assignment__c | Question_Pool__c|
-
-
-## **Skill (API Name: Skill__c)**
-
-| Field Label      | API Name            | Data Type       | In Package |
-|------------------|---------------------|-----------------|------------|
-| Skill Name       | Name                | Text(80)                ||
-| Titan            | Titan__c            | Master-Detail(Titan)    ||
-| Skill Breakdown  | Skill_Breakdown__c  | TextArea(255), required ||
-| Skill Type       | Skill_Type__c       | Multi-picklist(4,0),required|
-| Assignments      | Assignments__c      | Text(255), required   
+| Field Label            | API Name                  | Data Type             |In Package |
+|------------------------|---------------------------|-------------------- - |-----------|
+| Question Pool Name     | Name                      | Text(80)              ||
+| Number of Questions    | Number_Of_Questions__c    | Roll-up Summary(COUNT)|Core     |
 
 _Child Relations_
-| Relationship Name  | Child Object           | Field               |
-|--------------------|------------------------|---------------------| 
-|Equivalencies__r    | Equivalency__c	      | Skill__c            |
-|Question_Assignments__r | Question_Assignment__c | Question_Pool__c|
-|Exam_Questions__r   | Exam_Question__c	      | Skill__c            |
+| Relationship Name      |       Object             | Field               |
+|--------------------    |-----------------------  -|---------------------| 
+|Exam_Pools__r           |Exam_Pool_Assignment__c   |Question_Pool__c     |
+|Question_Assignments__r | Question_Assignment__c | Question_Pool__c     |
+
+
+## Skill (API Name: Skill__c)
+
+| Field Label      | API Name            | Data Type                    | In Package |
+|------------------|---------------------|-----------------             |------------|
+| Skill Name       | Name                | Text(80)                     | | 
+| Assignments      | Assignments__c      | Text(255),required           | Core | 
+| Skill Breakdown  | Skill_Breakdown__c  | TextArea(255),required       | Core | 
+| Skill Type       | Skill_Type__c       | Multi-picklist(4,0),required | Core | 
+| Titan            | Titan__c            | Master-Detail(Titan)         | Core |
+
+_Child Relations_
+| Relationship Name      |       Object                | Field               |
+|--------------------    |------------------------     |---------------------| 
+|Equivalencies__r        | Equivalency__c	       | Skill__c            |
+|Question_Assignments__r | Question_Assignment__c      | Question_Pool__c|
+|Exam_Questions__r       | Exam_Question__c	       | Skill__c            |
 
 ## Squad (API Name: Squad__c)
  
-| Field Label      | API Name     | Data Type       | In Package |
-|------------------|--------------|-----------------|------------|
-| Squad Name       | Name         | Text(80)        |- |
-| Team             | Team__c      | Master-Detail(Team)| -|
-| Score            | Score__c     | Number(18,0)    | HeroHub |
+| Field Label      | API Name     | Data Type          | In Package |
+|------------------|--------------|-----------------   |------------|
+| Squad Name       | Name         | Text(80)           |  |
+| Team             | Team__c      | Master-Detail(Team)| Core          |
+| Score            | Score__c     | Number(18,0)       | Core, HeroHub |
 
-## **Team (API Name: Team__c)**
+## Team (API Name: Team__c)
  
-| Field Label      | API Name                        | Data Type       | In Package |
-|------------------|---------------------            |-----------------|------------|
-|Team Name         | Name                            | Text(80)        ||
-| Primary Color          | Primary_Color__c          | Text(7)                        ||
-| Secondary Color        | Secondary_Color__c        | Text(7)                        ||
-| Slogan                 | Slogan__c                 | Text(50)                       ||
-| In Lead?               | In_Lead__c                | Checkbox                        ||
-| Squad Sum              | Squad_Sum__c              | Roll-Up Summary(SUM Squad)Number(18,0) ||
+| Field Label      | API Name          Data Type              | In Package |
+|------------------|------------------ |-----------------     |------------|
+|Team Name         | Name              | Text(80)             |      |
+|In Lead?          | In_Lead__c        | Checkbox             | Core |
+| Primary Color    | Primary_Color__c  | Text(7)              | Core |
+| Secondary Color  | Secondary_Color__c| Text(7)              | Core |
+| Slogan           | Slogan__c         | Text(50)             | Core |
+| Squad Sum        | Squad_Sum__c      | Roll-Up Summary(SUM Squad)Number(18,0) | Core |
 
 _Child Relations_
 | Relationship Name  | Child Object           | Field               |
@@ -582,18 +579,18 @@ _Child Relations_
 
 ## **Titan (API Name: Titan__c)**            
 
-| Field Label      | API Name        | Data Type         | In Package |
-|------------------|-----------------|-------------------|-------------------|
-| Titan Name       | Name            | Text(80)          ||
-| Technology       | Technology__c   | Picklist,required ||
-| Curriculum       | Curriculum__c   | Lookup(Curriculum)||
-| First Exam       | First_Exam__c   | Lookup(Exam) || 
-| Number of Skills | Number_of_Skills__c | Roll-Up Summary(COUNT Skill),Number(18,0) ||
-| Required Titan | Required_Titan__c | Lookup(Titan)     | HeroHub|
+| Field Label      | API Name        | Data Type                                      | In Package |
+|------------------|-----------------|-------------------                            |-------------|
+| Titan Name       | Name            | Text(80)                                      ||
+| Curriculum       | Curriculum__c   | Lookup(Curriculum)                            | Core |
+| First Exam       | First_Exam__c   | Lookup(Exam)                                  | Core | 
+| Number of Skills | Number_of_Skills__c | Roll-Up Summary(COUNT Skill),Number(18,0) | Core |
+| Required Titan | Required_Titan__c | Lookup(Titan)                                 | Core, HeroHub|
+| Technology       | Technology__c   | Picklist,required                             | Core ||
 
 _Child Relations_
-| Relationship Name  | Child Object              | Field            |
-|--------------------|------------------------   |------------------| 
+| Relationship Name      |    Object             | Field            |
+|--------------------    |---------------------- |------------------| 
 | Coding_Assessments__r  | Coding_Assessment__c  | Titan__c         |
 | Exam_Questions__r      | Exam_Question__c      | Titan__c         |
 | Exams__r               | Exam__c               | Titan__c         |
@@ -622,13 +619,13 @@ _Child Relations_
 _Note: All other relationships that User has are through system-generated fields._ 
 
 ## Video (API Name: Video__c)
-| Field Label      | API Name             | Data Type                 |      In Package |
-|------------------|----------------------|---------------------------|-----------------|
-| Video Title      | Name                 | Text(80)                  |                 |
-| Difficulty       | Difficulty__c        |Picklist,required          | TitanHub|
-| IsCurrentVideo   | IsCurrentVideo__c    | Checkbox, default false   | TitanHub|
-| YoutubeThumbnailLink| YoutubeThumbnailLink__c| Url (255),required   | TitanHub|
-| YoutubeVideoLink | YoutubeVideoLink__c  | Url (255),required        | TitanHub|
+| Field Label         | API Name              | Data Type                | In Package |
+|------------------   |---------------------- | -------------------------|------------|
+| Video Title         | Name                  | Text(80)                 |            |
+| Difficulty          | Difficulty__c         | Picklist,required        | TitanHub|
+| IsCurrentVideo      | IsCurrentVideo__c     | Checkbox,default false   | TitanHub|
+| YoutubeThumbnailLink| YoutubeThumbnailLink__c| Url,required            | TitanHub|
+| YoutubeVideoLink    | YoutubeVideoLink__c   | Url,required             | TitanHub|
 
 ## Weekly Arete (API Name: Weekly_Arete__c)
 

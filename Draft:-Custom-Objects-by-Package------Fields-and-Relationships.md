@@ -583,7 +583,7 @@ _Child Relations_
 | One_on_Ones__r     | One_on_One__c          | Trainer__c |
 | Projects__r        | Project__c             | User__c |
  
-## Video (API Name: 
+## Video (API Name: Video__c)
 | Field Label      | API Name        | Data Type         | In Package |
 |------------------|-----------------|-------------------|-------------------|
 | Video Title      | Name            | Text(80)          | |
@@ -591,6 +591,16 @@ _Child Relations_
 | IsCurrentVideo   | IsCurrentVideo__c | boolean, required ||
 | YoutubeThumbnailLink | YoutubeThumbnailLink__c | url (255), required ||
 | YoutubeVideoLink | YoutubeVideoLink__c | url (255), required ||
+
+## Weekly Arete (API Name: Weekly_Arete__c)
+
+| Field Label      | API Name        | Data Type         | In Package |
+|------------------|-----------------|-------------------|-------------------|
+| Arete            | Name            | Text(80)          ||
+| Active Week      | Active_Week__c  | boolean, required ||
+| Arete Amount     | Arete_Amount__c | double (18, 2)    ||
+| Weekly Arete Number| Weekly_Arete_Number__c| Lookup(Account) ||
+
 
 
 

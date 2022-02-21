@@ -90,7 +90,6 @@ _Child Relationships_
 |Hero_Apex_Test_Results__r|	Hero_Apex_Test_Result__c |	Coding_Assessment__c |
 
 
-
 ## **Cohort (API Name: Cohort__c)**
 
 | Field Label              | API Name              | Data Type           | In Package  |
@@ -110,9 +109,16 @@ _Child Relationships_
 |Project_Reviews__r|	Project_Review__c|	Cohort__c|
 |QC_Interviews__r|	QC_Interview__c|	Cohort__c|
 
+## **Cohort Week (API Name: Cohort_Week__c)**
+
+| Field Label        | API Name              | Data Type           | In Package  |
+|--------------------|-----------------------|---------------------|-------------|
+| Cohort Week Name   | Name                  | Text(80)            ||
+| Cohort             | Cohort__c             | Lookup(Cohort__c)   ||
+| Winning Squad      | Winning_Squad__c      | Lookup(Squad__c)    ||
 
 
-## Curriculum (API Name: Curriculum__c)
+## **Curriculum (API Name: Curriculum__c)**
 _Dependent Package: Core_
 _Required In: Core_
 

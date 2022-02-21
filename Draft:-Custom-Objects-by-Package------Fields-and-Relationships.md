@@ -203,6 +203,24 @@ _Child Relationships_
 |--------------------|-----------------|---------------------|
 |Hero_Answers__r     |	Hero_Answer__c | Exam_Result__c      |
 
+## Feedback (API Name: Feedback__c)
+_Dependent Package: Trainer_
+_Required In: MockInterviewPackage_
+
+| Field Label      | API Name        | Data Type         | In Package |
+|------------------|-----------------|-------------------|-------------------|
+| ID               | Name            | Text(80), auto number, required |  |
+| Body Language    | Body_Language__c| Number(1, 0)     | MockInterviewPackage |
+| Comments         | Comments__c     | Text Area(255)   | MockInterviewPackage |
+| Confidence       | Confidence__c   | Number(1, 0)     | MockInterviewPackage |
+| Eye Contact      | Eye_Contact__c  | Number(1, 0)     | MockInterviewPackage |
+| Fluency          | Fluence__c      | Number(1,0), required | MockInterviewPackage |
+| Fluency          | Fluency__c      | Number(1,0)      | MockInterviewPackage |
+| Mock Interview Self| Mock_Interview_Self__c | Master-Detail(Mock_Interview_Self__c) | MockInterviewPackage |
+| Type             | Type__c         | Picklist(255), restricted | MockInterviewPackage |
+
+
+
 ## **Hero Answer (API Name: Hero_Answer__c)**
 _Dependent Package: Exam_
 _Required In: Exam, Hero Hub_
@@ -342,7 +360,7 @@ _Required In: Exam_
 | Field Label            | API Name        | Data Type       		   | In Package      |
 |------------------------|-----------------|-----------------------------  |-----------------|
 | Name                    | QC Question Deck Name| Text(80) | |
-| Week__c                | Week__c         | Picklist (255), restricted | _QCHub_ |
+| Week                    | Week__c         | Picklist (255), restricted | _QCHub_ |
 
 _Child Relationships_
 | Relationship Name  | Child Object    | Field               |
@@ -437,24 +455,8 @@ _Child Relationships_
 
 
 
-## Feedback
-### Feedback__c
 
-Dependent Package: Trainer
-Required In: MockInterviewPackage
 
-### Fields
-
-|Label|API Name|Data Type|In Package|
-|-|-|-|-|
-|Id | Id | Id | Hero |
-|Mock Interview Self| Mock_Interview_Self__c | Master-Detail(Account) | MockInterviewPackage |
-|Type| Type__c | Picklist | MockInterviewPackage |
-|Fluency| Fluency__c | Number | MockInterviewPackage |
-|Confidence| Confidence__c | Number | MockInterviewPackage |
-|Body Language| Body_Language__c | Number | MockInterviewPackage |
-|Eye Contact| Eye_Contact__c | Number | MockInterviewPackage |
-|Comments| Comments__c | Text Area | MockInterviewPackage |
 
 ## MI Question Pool
 ### MI_Question_Pool__c

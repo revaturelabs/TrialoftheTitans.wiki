@@ -27,7 +27,7 @@ Quick Access
 
 ***
 
-### lwcExamTimer controller:
+### lwcExamTimer controller
 
 Variables:
 * examTimeLimit: The time limit (in minutes) passed from parent component.
@@ -50,7 +50,7 @@ Methods:
    5. Check if timer is done, dispatch event to parent.
 
 ***
-### lwcSldsModal controller:
+### lwcSldsModal controller
 
 Variables:
 * isModalOpen: Used to track whether the modal is open(true) or closed(false), closed by default.

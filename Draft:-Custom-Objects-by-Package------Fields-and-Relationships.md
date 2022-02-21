@@ -422,7 +422,7 @@ _Required In: Exam_
 | CompoundKey      | CompoundKey__c      | Text Area(255)            | _Exam_ |
 
 
-##**QC Question Deck (API Name: QC_Question_Deck__c)**
+## **QC Question Deck (API Name: QC_Question_Deck__c)**
 
 | Field Label            | API Name        | Data Type       		   | In Package      |
 |------------------------|-----------------|-----------------------------  |-----------------|

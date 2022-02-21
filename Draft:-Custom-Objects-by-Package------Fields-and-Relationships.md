@@ -202,12 +202,12 @@ _Child Relationships_
 _Dependent Package: Exam_
 _Required In: Exam, Hero Hub_
 
-| Field Label            | API Name        | Data Type       		   | In Package      |
+| Field Label      | API Name        | Data Type                   | In Package      |
 |------------------|-----------------|-----------------------------|-----------------|
-| Name             |Exam Pool Assignment Name |Text(80), auto number, required|  -|
-| Question Pool    | Question_Pool__c| Master_Detail(Exam Question)| _Exam_	     |
-| Exam             | Exam__c         | Master-Detail(Exam Result)  | _Exam_          |
-| Number To Pull   | Number_To_Pull__c  | double (18, 0)           | _Exam_	     |
+| Name             |Exam Pool Assignment Name |Text(80),Auto Number,required|  -|
+| Question Pool    | Question_Pool__c| Master_Detail(Exam Question)| Core, _Exam_    |
+| Exam             | Exam__c         | Master-Detail(Exam Result)  | Core, _Exam_    |
+| Number To Pull   |Number_To_Pull__c| Number(18, 0)               | Core, _Exam_    |
 
 
 ## **Exam Question (API Name: Exam_Question__c)**
@@ -217,15 +217,15 @@ _Required In: Exam, Hero Hub_
 | Field Label                  | API Name                  | Data Type           | In Package          |
 |------------------------|---------------------------|---------------------|---------------------|
 | Question Title         | Name                      | Text(80)         | -                   |
-| Skill                  | Skill__c                  | Lookup(Skill)       | _Exam_              |
-| Answer Explanation     | Answer_Explanation__c     | Text Area (Long)    | _Exam_              |
-| Correct Answer(s)      | Correct_Answer_s__c       | Text Area (Long)    | _Exam_              |
-| Missing Word?          | Missing_Word__c           | Checkbox, required  | _Exam_              |
-| Options                | Options__c                | Text Area (Long)    | _Exam_              |
-| Question Text          | Question_Text__c          | Text Area (Long)    | _Exam_              |
-| Question Type          | Question_Type__c          | Picklist            | _Exam_              |
-| Technology             | Technology__c             |Formula, Text(1300)| _Exam_              |
-| Titan                  | Titan__c                  | Lookup(Titan)       | _Exam_              |
+| Skill                  | Skill__c                  | Lookup(Skill)       | Core, _Exam_              |
+| Answer Explanation     | Answer_Explanation__c     | Text Area (Long)    | Core, _Exam_              |
+| Correct Answer(s)      | Correct_Answer_s__c       | Text Area (Long)    | Core, _Exam_              |
+| Missing Word?          | Missing_Word__c           | Checkbox, required  | Core, _Exam_              |
+| Options                | Options__c                | Text Area (Long)    | Core, _Exam_              |
+| Question Text          | Question_Text__c          | Text Area (Long)    | Core, _Exam_              |
+| Question Type          | Question_Type__c          | Picklist            | Core, _Exam_              |
+| Technology             | Technology__c             |Formula, Text(1300)  | Core, _Exam_              |
+| Titan                  | Titan__c                  | Lookup(Titan)       | Core, _Exam_              |
 | Explanation            | Flag_Notes__c             | Lookup(Titan)       | _Exam Question Flag Package_ |
 | Flag Categories        | Flag_Category__c          | Picklist            | _Exam Question Flag Package_ |
 | Flag Notes             | Flag_Notes__c             | Text Area(255)      | - |
@@ -245,20 +245,20 @@ _Dependent Package: Exam_
 _Required In: Hero Hub, Exam, Titan Page_
 
 
-| Field Label                    | API Name                    | Data Type                           | In Package          |
+| Field Label              | API Name                    | Data Type                           | In Package          |
 |--------------------------|-----------------------------|-------------------------------------|---------------------|
-| Exam Result Number       | Name                        | Text(80), auto number, required   |                       |
-| Account                  | Account__c                  | Lookup(Account)                     | _Exam_                |
-| Exam                     | Exam__c                     | Lookup(Exam)                        | _Exam_                |
-| Graded                   | Graded__c	 	         | Checkbox, required                  | _Exam_                |
-| Pass                     | Pass__c	 	         | Checkbox, required                  | _Exam_                |
-| Passing Grade Override   | Passing_Grade_Override__c   | Percent(3,0)                        | _Exam_                |
-| Score                    | Score__c	 	         | Formula, Percent(18,2)              | _Exam_                |
-| Show Answer Explanations | Show_Answer_Explanations__c | Checkbox, required                  | _Exam_                |
-| Status                   | Status__c                   | Picklist(255), restricted           | _Exam_                |
-| Time Limit Override      | Time_Limit_Override__c      | double(18,0)                        | _Exam_                |
-| Total Answers            | Total_Answers__c            | Roll-Up Summary (COUNT Hero Answer), double(18,0) | _Exam_  |
-| Total Correct            | Total_Correct__c            | Roll-Up Summary (COUNT Hero Answer), double(18,0)| _Exam_   |
+| Exam Result Number       | Name                        | Text(80),Auto Number,required       |                     |
+| Account                  | Account__c                  | Lookup(Account)                     | Core, _Exam_        |
+| Exam                     | Exam__c                     | Lookup(Exam)                        | Core, _Exam_        |
+| Graded                   | Graded__c	 	         | Checkbox, required                  | Core, _Exam_        |
+| Pass                     | Pass__c	 	         | Checkbox, required                  | Core, _Exam_        |
+| Passing Grade Override   | Passing_Grade_Override__c   | Percent(3,0)                        | Core, _Exam_        |
+| Score                    | Score__c	 	         | Formula, Percent(18,2)              | Core, _Exam_        |
+| Show Answer Explanations | Show_Answer_Explanations__c | Checkbox, required                  | Core, _Exam_        |
+| Status                   | Status__c                   | Picklist(255), restricted           | Core, _Exam_        |
+| Time Limit Override      | Time_Limit_Override__c      | double(18,0)                        | Core, _Exam_        |
+| Total Answers            | Total_Answers__c            | Roll-Up Summary(COUNT Hero Answer),Number(18,0) | Core, _Exam_  |
+| Total Correct            | Total_Correct__c            | Roll-Up Summary(COUNT Hero Answer),Number(18,0) | Core, _Exam_  |
 
 _Child Relationships_
 | Relationship Name  | Child Object    | Field               |
@@ -280,21 +280,32 @@ _Child Relationships_
 |--------------------|-----------------|---------------------|
 | Titan_Topics__r    | Titan_Topic__c  | Exam_Topic__c       |
 
+## Experience (API Name: Experience__c)
+
+| Field Label      | API Name        | Data Type         | In Package |
+|------------------|-----------------|-------------------|-------------------|
+| Experience Name  | Name            | Text(80)          ||
+| Company          | Company__c      | Text45),required  |Core|
+| End Date         | End_Date__c     | Date,required     |Core|
+| Position         | Position__c     | Text(30),required |Core|
+| Start Date       | Start_Date__c   | Date,required     |Core|
+| User             | User__c         | Lookup(User)      |Core|
+
 ## Feedback (API Name: Feedback__c)
 _Dependent Package: Trainer_
 _Required In: MockInterviewPackage_
 
-| Field Label      | API Name        | Data Type         | In Package |
-|------------------|-----------------|-------------------|-------------------|
-| ID               | Name            | Text(80), auto number, required |  |
-| Body Language    | Body_Language__c| Number(1, 0)     | MockInterviewPackage |
-| Comments         | Comments__c     | Text Area(255)   | MockInterviewPackage |
-| Confidence       | Confidence__c   | Number(1, 0)     | MockInterviewPackage |
-| Eye Contact      | Eye_Contact__c  | Number(1, 0)     | MockInterviewPackage |
-| Fluency          | Fluence__c      | Number(1,0), required | MockInterviewPackage |
-| Fluency          | Fluency__c      | Number(1,0)      | MockInterviewPackage |
-| Mock Interview Self| Mock_Interview_Self__c | Master-Detail(Mock_Interview_Self__c) | MockInterviewPackage |
-| Type             | Type__c         | Picklist(255), restricted | MockInterviewPackage |
+| Field Label      | API Name        | Data Type        | In Package                   |
+|------------------|-----------------|------------------|------------------------------|
+| ID               | Name            | Text(80),Auto Number,required |  |
+| Body Language    | Body_Language__c| Number(1, 0)     | Core, _MockInterviewPackage_ |
+| Comments         | Comments__c     | Text Area(255)   | Core, _MockInterviewPackage_ |
+| Confidence       | Confidence__c   | Number(1, 0)     |  Core, _MockInterviewPackage_|
+| Eye Contact      | Eye_Contact__c  | Number(1, 0)     |  Core, _MockInterviewPackage_|
+| Fluency          | Fluence__c      |Number(1,0),required|Core, _MockInterviewPackage_|
+| Fluency          | Fluency__c      | Number(1,0)      |  Core, _MockInterviewPackage_|
+| Mock Interview Self|Mock_Interview_Self__c|Master-Detail(Mock_Interview_Self__c)|Core, _MockInterviewPackage_|
+| Type             | Type__c         |Picklist,restricted| Core, _MockInterviewPackage_|
 
 
 
@@ -304,7 +315,7 @@ _Required In: Exam, Hero Hub_
 
 | Field Label            | API Name        | Data Type       		   | In Package      |
 |------------------|-----------------|-----------------------------|-----------------|
-| Name	           |Hero Answer Number |Text(80) auto number required |           |
+| Name	           |Hero Answer Number|Text(80) auto number required |           |
 | Answer Choice    |Answer_Choice__c |textarea (32768)             |                 |
 | Exam Question    | Exam_Question__c| Master-Detail(Exam Question)| _Exam_	     |
 | Exam Result      | Exam_Result__c  | Master-Detail(Exam Result)  | _Exam_          |  

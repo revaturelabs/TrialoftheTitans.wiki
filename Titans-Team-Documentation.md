@@ -55,6 +55,8 @@
    * **VideoController** _(Iteration 9)_
         - Collects a list of all the Video__c records in the system
 
+## Titan Hub Permission Sets Documentation
+
 ## Notes
    * Iteration 10 Assembled the components developed in Iteration 9 and Finished the functionality of the Titan Hub overall.
    * lwcPathToTitan and titanHubPage are the components with Development work done in Iteration 10

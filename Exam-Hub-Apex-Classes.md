@@ -1,6 +1,6 @@
 # Apex Classes
 
-[Back to Exam Hub](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Documentation)
+
 
 Quick Access
 * [AuraGIFTImportController](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Apex-Classes#auragiftimportcontroller)
@@ -179,4 +179,8 @@ None
 
 Code Coverage 100%
 
+***
+# Notes
+
+[Back to Exam Hub](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Documentation)
 ***

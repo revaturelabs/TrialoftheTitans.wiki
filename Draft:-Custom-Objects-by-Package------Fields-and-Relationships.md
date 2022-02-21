@@ -236,6 +236,29 @@ _Required In: TrainerHub_
 | Notes            | Notes__c        | HTML                        | _TrainerHub_  |
 | Overall Score    | Overall_Score__c| Percent                     | _TrainerHub_  |
 
+## Mock Interview Self (API Name: Mock_Interview_Self__c)
+_Dependent Package: Trainer_
+_Required In: MockInterviewPackage_
+
+| Field Label      | API Name        | Data Type          | In Package |
+|------------------|-----------------|--------------------|-------------------|
+| ID               | Name            | Text(80), auto number, required | _MockInterviewPackage_ |
+| AccountName      | AccountName__c  | Formula, Text      | |
+| Account          | Account__c      | Lookup(Account)     | _MockInterviewPackage_ |
+| Cohort           | Cohort__c       | Formula, Text       | _MockInterviewPackage_ |
+| MI Question Pool | MI_Question_Pool__c | Lookup(MI_Question_Pool__c) | _MockInterviewPackage_ |
+| MI Question Pool Other | MI_Question_Pool_Other__c | Lookup(MI_Question_Pool__c) | _MockInterviewPackage_ |
+| MI Question Pool Soft Skill | MI_Question_Pool_Soft_Skill__c | Lookup(MI_Question_Pool__c) | _MockInterviewPackage_ |
+| MI Question Pool Tech Skill | MI_Question_Pool_Tech_Skill__c | Lookup(MI_Question_Pool__c) | _MockInterviewPackage_ |
+| Public            | Public__c      | boolean, required   | _MockInterviewPackage_ |
+|Video              | Video__c       | Text Area, htlml    | _MockInterviewPackage_ |
+
+_Child Relationships_
+| Relationship Name  | Child Object           | Field of Child Object |
+|--------------------|------------------------|---------------------| 
+| Feedbacks__r       | Feedback__c            | Mock_Interview_Self__c |
+
+
 ## Project (API Name: Project__c)
 _Dependent Package: Trainer_
 _Required In: Trainer_
@@ -413,24 +436,6 @@ _Child Relationships_
 | Titan            | Titan__c        | Lookup(Titan__c) ||
 
 
-
-
-
-
-## Mock Interview Self
-### API Name: Mock_Interview_Self__c
-
-Dependent Package: Trainer
-Required In: MockInterviewPackage
-
-### Fields
-
-|Label|API Name|Data Type|In Package|
-|-|-|-|-|
-|Mock Interview Self| Mock_Interview_Self__c | Id | MockInterviewPackage |
-|Account| Account__c | Lookup(Account) | MockInterviewPackage |
-|Question| Question__c | Lookup(Question) | MockInterviewPackage |
-|Video| Video__c | Text Area | MockInterviewPackage |
 
 ## Feedback
 ### Feedback__c

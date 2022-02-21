@@ -211,7 +211,6 @@ _Required In: Exam, Hero Hub_
 
 ## Exam Question (API Name: Exam_Question__c)
 
-
 | Field Label            | API Name                  | Data Type           | In Package    |
 |------------------------|---------------------------|---------------------|---------------|
 | Question Title         | Name                      | Text(80)            | -             |
@@ -232,20 +231,17 @@ _Required In: Exam, Hero Hub_
 | isFlagged              | isFlagged__c              | Checkbox            | Core          |
 
 _Comments:_
-1. Question_Type__c is not a required field and has no set default value.
-2. Missing_Word__c is a required field, unchecked by default. It is listed as an inactive option of the Question Type picklist. This could be a misplaced field. It could mean a "fill-in-the-blank" question type.
+1. Question Type is not a required field and has no set default value.
+2. Missing Word?  is a required field, unchecked by default. It is listed as an inactive option of the Question Type picklist. This could be a misplaced field. It could mean a "fill-in-the-blank" question type.
 
 _Child Relations_
 | Relationship Name      |  Object                | Field               |
-|--------------------    |----------------       -|---------------------|
+|--------------------    |------------------------|---------------------|
 |Hero_Answers__r         | Hero_Answer__c         |Exam_Question__c     |
 |Question_Assignments__r | Question_Assignment__c |Exam_Question__c     |
 
 
-## **Exam Result (API Name: Exam_Result__c)**
-_Dependent Package: Exam_
-_Required In: Hero Hub, Exam, Titan Page_
-
+## Exam Result (API Name: Exam_Result__c)
 
 | Field Label              | API Name                    | Data Type                           | In Package  |
 |--------------------------|-----------------------------|-------------------------------------|-------------|
@@ -278,7 +274,7 @@ _Child Relations_
 | Weight           | Weight__c       |      Percent(3,0)      |                        TitanHub|
 
 _Child Relations_
-| Relationship Name  | Child Object    | Field               |
+| Relationship Name  |      Object     | Field               |
 |--------------------|-----------------|---------------------|
 | Titan_Topics__r    | Titan_Topic__c  | Exam_Topic__c       |
 
@@ -309,11 +305,10 @@ _Child Relations_
 
 _Comment: Fluency labels two different fields - one is required; something to address._
 
-## **Hero Answer (API Name: Hero_Answer__c)**
-_Dependent Package: Exam_
-_Required In: Exam, Hero Hub_
+## Hero Answer (API Name: Hero_Answer__c)
 
-| Field Label        API Name        | Data Type       	           | In Package|
+
+| Field Label      | API Name        | Data Type       	           | In Package|
 |------------------|-----------------|-----------------------------|-----------|
 | Name	           |Hero Answer Number|Text(80)AutoNumber required |           |
 | Answer Choice    |Answer_Choice__c  |LongTextArea                | Core      |
@@ -347,20 +342,21 @@ _Required In: Exam, Hero Hub_
 | Job Name         | Name            | Text(80)          | Core |
 | User             | User__c         | Text(18)required  | Core |      
 
-_Comment: Job is a floating object. It has no children or parents other than the User object through system-generated fields. Its purpose and functionality needs to be addressed.
+_Comment:_
+_Job is a floating object. It has no children or parents other than the User object through system-generated fields. Its purpose and functionality needs to be addressed._
 
 ## MI Question Pool (API Name: MI_Question_Pool__c)
 
-| Field Label      | API Name            | Data Type         | In Package                  |
-|------------------|----------------    -|-------------------|-------------------          |
-| ID               | Name                | Text(80),AutoNumber,required |                 |
+| Field Label      | API Name            | Data Type         | In Package  |
+|------------------|---------------------|-------------------|-------------|
+| ID               | Name                | Text(80),AutoNumber,required |             
 | Question         | Question__c         | Text(255)         | Core     |
 | Suggested Answer | Suggested_Answer__c | TextArea          | Core|
 | Type             | Type__c             | Picklist          | Core|
 
 _Child Relations_
-| Relationship Name  |    Object                     | Field  |
-|--------------------|-----------------------       -|---------------------| 
+| Relationship Name         |    Object              | Field  |
+|---------------------------|------------------------|---------------------| 
 | Mock_Interview_Selves__r  | Mock_Interview_Self__c | MI_Question_Pool_Soft_Skill__c |
 | Mock_Interview_Selves1__r | Mock_Interview_Self__c | MI_Question_Pool_Tech_Skill__c |
 | Mock_Interview_Selves2__r | Mock_Interview_Self__c | MI_Question_Pool_Other__c |
@@ -368,8 +364,7 @@ _Child Relations_
 
 
 ## Mock Interview Self (API Name: Mock_Interview_Self__c)
-_Dependent Package: Trainer_
-_Required In: MockInterviewPackage_
+
 
 | Field Label             | API Name                     | Data Type                    | In Package |
 |------------------       |-----------------             |--------------------          |------------|
@@ -385,9 +380,9 @@ _Required In: MockInterviewPackage_
 | Video                   | Video__c                     | Htlml                            | Core |
 
 _Child Relations_
-| Relationship Name  |      Object            | Field               |
-|--------------------|------------------------|---------------------| 
-| Feedbacks__r       | Feedback__c            | Mock_Interview_Self__c |
+| Relationship Name  |      Object          | Field               |
+|--------------------|----------------------|---------------------| 
+| Feedbacks__r       | Feedback__c          | Mock_Interview_Self__c |
 
 
 ## One on One (API Name: One_on_One__c)
@@ -399,7 +394,7 @@ _Child Relations_
 | Internal Comments| Internal_Comments__c  | LongTextArea         |    Core |
 | Personal Comments| Personal_Comments__c  | LongTextArea         |    Core |
 | Professionalism  | Professionalism__c    | Number(2,0),required |    Core |
-| Skill Average    | Skill_Average__c      | Formula, double (18, 1)* |Core |
+| Skill Average    | Skill_Average__c      | Formula,Number(17, 1) |Core |
 | Soft Skill Confidence| Soft_Skill_Confidence__c| Number(2,0),required|Core|
 | Soft Skill Fluency| Soft_Skill_Fluency__c| Number(2,0),required |    Core |
 | Technical Accuracy| Technical_Accuracy__c| Number(2,0),required |    Core |

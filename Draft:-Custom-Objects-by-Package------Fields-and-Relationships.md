@@ -20,9 +20,9 @@ _Required In: All_
 
 _Child Relations_
 | Child Relationship Name  | Child Object    | Field               |
-|--------------------|-----------------|---------------------|
-| Exam_Results__r    | Exam_Result__c  | Account__c	   |
-| Hero_Assessments__r|	Hero_Assessment__c|	Hero__c    |
+|--------------------      |-----------------|---------------------|
+| Exam_Results__r          | Exam_Result__c  | Account__c	   |
+| Hero_Assessments__r      | Hero_Assessment__c|	Hero__c    |
 | Mock_Interview_Selves__r| Mock_Interview_Self__c|	Account__c|
 | One_on_Ones__r	     |One_on_One__c|	Hero__c|
 | Project_Reviews__r  |	Project_Review__c|	Account__c|

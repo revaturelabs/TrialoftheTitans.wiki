@@ -571,11 +571,26 @@ _Child Relationships_
 | Exam Topic       | Exam_Topic__c   | Lookup(Exam_Topic__c) ||
 | Titan            | Titan__c        | Lookup(Titan__c) ||
 
+## User (API Name: User)
 
-
-
-
-
+_Child Relations_
+| Relationship Name  | Child Object           | Field of Child Object |
+|--------------------|------------------------|---------------------| 
+| Certifications__r  | Certification__c       | User__c |
+| Educations__r      | Education__c           | User__c |
+| Equivalencies__r   | Equivalency__c         | User__c |
+| Experiences__r     | Experience__c          | User__c |
+| One_on_Ones__r     | One_on_One__c          | Trainer__c |
+| Projects__r        | Project__c             | User__c |
+ 
+## Video (API Name: 
+| Field Label      | API Name        | Data Type         | In Package |
+|------------------|-----------------|-------------------|-------------------|
+| Video Title      | Name            | Text(80)          | |
+| Difficulty       | Difficulty__c   | picklist (255), required, restricted ||
+| IsCurrentVideo   | IsCurrentVideo__c | boolean, required ||
+| YoutubeThumbnailLink | YoutubeThumbnailLink__c | url (255), required ||
+| YoutubeVideoLink | YoutubeVideoLink__c | url (255), required ||
 
 
 

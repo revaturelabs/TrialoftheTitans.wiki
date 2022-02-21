@@ -49,6 +49,18 @@ _Child Relationships_
 |--------------------|-----------------|---------------------|
 |Hero_Assessments__r |	Hero_Assessment__c|	Assessment__c|
 
+## **Certification (API Name: Certification__c)**
+
+| Field Label      | API Name        | Data Type           | In Package |
+|------------------|-----------------|---------------------|------------|
+| Certification Name  | Name	     | Text(80)            |            |
+| Assessor            | Assessor__c  | Text(40)            ||
+| Candidate           | Candidate__c | Master-Detail(Contact) ||
+| Certification Exam  | Certification_Exam__c | Master-Detail(Certification_Exam__c) || 
+| Image URL           | Image_URL__c | Text(140)           ||
+| User                | User__c      | Lookup(User         ||
+| Verification Site   | Verification_Site__c | Text(60)    ||
+
 
 ## **Coding Assessment (API Name: Coding_Assessment__c)**
 

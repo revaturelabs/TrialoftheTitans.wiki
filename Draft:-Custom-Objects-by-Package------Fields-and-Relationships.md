@@ -377,8 +377,6 @@ _Child Relationships_
 | Week              | Week__c              | Picklist(255, required, restricted ||
 
 
-
-
 ## **Project (API Name: Project__c)**
 _Dependent Package: Trainer_
 _Required In: Trainer_
@@ -395,6 +393,15 @@ _Child Relationships_
 |--------------------|------------------------|---------------------| 
 | Equivalencies__r   | Equivalency__c         | Project__c |
 | Project_Reviews__r | Project_Review__c      | Project__c |
+
+## **Project Review (API Name: Project_Review__c)**
+
+| Field Label      | API Name        | Data Type         | In Package |
+|------------------|-----------------|-------------------|-------------------|
+| Account          | Account__c      | Lookup(Account)   | |
+| Cohort           | Cohort__c       | Lookup(Cohort__c) ||
+| Contact          | Contact__c      | Lookup(Contact__c)|| 
+| Project          | Project__c      | Lookup(Project__c)||
 
 
 ## **QC Flag (API Name: QC_Flag__c)**

@@ -8,7 +8,7 @@ _Core package refers to Trial of the Titans Package_
 _Dependent Package: Core_
 _Required In: All_
 
-| Field Label            | API Name        | Data Type     | In Package |
+| Field Label      | API Name        | Data Type           | In Package |
 |------------------|-----------------|---------------------|------------|
 | Account Name     | Name            | Text(255), required | |
 | Active           | Active__c       | Picklist(255)       |              |
@@ -102,7 +102,7 @@ _Child Relationships_
 | QC Interview Count | QC_Interview_Count__c| Roll-up Summary,Number(18, 0)| Core|
 | QC Interview Sum   | QC_Interview_Sum__c  | Roll-up Summary,Number(3,2)|   Core|
 
-_Child Relationships_
+_Child Relations_
 | Relationship Name  | Child Object    | Field               |
 |--------------------|-----------------|---------------------|
 |Accounts__r|	Account|	Cohort__c|
@@ -190,7 +190,7 @@ _Required In: Exam, Titan_
 | Default Passing Grade  | Default_Passing_Grade__c  | Percent(3,0)      | Core, _Exam_|
 | Default Time Limit     | Default_Time_Limit__c     | double(18,0)      | Core, _xam_|
 
-_Child Relationships_
+_Child Relations_
 | Relationship Name  | Child Object    | Field               |
 |--------------------|-----------------|---------------------|
 |Exam_Pools__r       |	Exam_Pool_Assignment__c	|Exam__c|
@@ -233,7 +233,7 @@ _Required In: Exam, Hero Hub_
 | Is Active              | ?                         | Checkbox            | _Exam Question Flag Package_ |
 | isFlagged              | isFlagged__c              | Checkbox            | _Exam Question Flag Package_ |
 
-_Child Relationships_
+_Child Relations_
 | Relationship Name  | Child Object    | Field               |
 |--------------------|-----------------|---------------------|
 |Hero_Answers__r     |	Hero_Answer__c |Exam_Question__c     |
@@ -260,7 +260,7 @@ _Required In: Hero Hub, Exam, Titan Page_
 | Total Answers            | Total_Answers__c            | Roll-Up Summary(COUNT Hero Answer),Number(18,0) | Core, _Exam_  |
 | Total Correct            | Total_Correct__c            | Roll-Up Summary(COUNT Hero Answer),Number(18,0) | Core, _Exam_  |
 
-_Child Relationships_
+_Child Relations_
 | Relationship Name  | Child Object    | Field               |
 |--------------------|-----------------|---------------------|
 | Hero_Answers__r    |	Hero_Answer__c | Exam_Result__c      |
@@ -275,7 +275,7 @@ _Child Relationships_
 |Certification Exam| Certification_Exam__c| Master-Detail(Certification_Exam__c)| TitanHub|
 | Weight           | Weight__c       | Percent(3,0)                             | TitanHub|
 
-_Child Relationships_
+_Child Relations_
 | Relationship Name  | Child Object    | Field               |
 |--------------------|-----------------|---------------------|
 | Titan_Topics__r    | Titan_Topic__c  | Exam_Topic__c       |
@@ -352,7 +352,7 @@ Required In: MockInterviewPackage
 | Suggested Answer | Suggested_Answer__c | Text Area(255) | MockInterviewPackage|
 | Type             | Type__c         | Picklist(255), restrictesd | MockInterviewPackage |
 
-_Child Relationships_
+_Child Relations_
 | Relationship Name  | Child Object           | Field of Child Object |
 |--------------------|------------------------|---------------------| 
 | Mock_Interview_Selves__r  | Mock_Interview_Self__c | MI_Question_Pool_Soft_Skill__c |
@@ -378,7 +378,7 @@ _Required In: MockInterviewPackage_
 | Public            | Public__c      | boolean, required   | _MockInterviewPackage_ |
 |Video              | Video__c       | Text Area, htlml    | _MockInterviewPackage_ |
 
-_Child Relationships_
+_Child Relations_
 | Relationship Name  | Child Object           | Field of Child Object |
 |--------------------|------------------------|---------------------| 
 | Feedbacks__r       | Feedback__c            | Mock_Interview_Self__c |
@@ -413,7 +413,7 @@ _Required In: Trainer_
 | Technologies     | Technologies__c | textarea (32768), html ||
 | User             | User__c         | Lookup(User__c)   | |
 
-_Child Relationships_
+_Child Relations_
 | Relationship Name  | Child Object           | Field of Child Object |
 |--------------------|------------------------|---------------------| 
 | Equivalencies__r   | Equivalency__c         | Project__c |
@@ -450,7 +450,7 @@ _Child Relationships_
 | QC Score         | QC_Score__c     | Number(3,2)                 | _QCHub_         |
 | Week             | Week__c         | Picklist(255) restricted    | _QCHub_         |
 
-_Child Relationships_
+_Child Relations_
 | Relationship Name  | Child Object    | Field               |
 |--------------------|-----------------|---------------------|      
 | QC_Flags__r	     | QC_Flag__c      |QC_Interview__c      |
@@ -502,7 +502,6 @@ _Required In: Exam_
 | CompoundKey      | CompoundKey__c      | Text Area(255)            | _Exam_ |
 
 
-
 ## Question Flow Helper (API Name: Question_Flow_Helper__c)
 
 | Field Label            | API Name        | Data Type       		   | In Package      |
@@ -518,9 +517,9 @@ _Required In: Exam_
 | Field Label            | API Name                  | Data Type           |In Package            |
 |------------------------|---------------------------|---------------------|----------------------|
 | Question Pool Name     | Name                      | Text(80) ||
-| Number of Questions    | Number_Of_Questions__c    | Roll-up(COUNT)      |Exam                  |
+| Number of Questions    | Number_Of_Questions__c    | Roll-up Summary(COUNT)|_Exam_              |
 
-_Child Relationships_
+_Child Relations_
 | Relationship Name  | Child Object           | Field               |
 |--------------------|------------------------|---------------------| 
 |Exam_Pools__r       |Exam_Pool_Assignment__c |Question_Pool__c |
@@ -537,7 +536,7 @@ _Child Relationships_
 | Skill Type       | Skill_Type__c       | Multi-picklist(4,0), required, restricted|
 | Assignments      | Assignments__c      | Text(255), required   
 
-_Child Relationships_
+_Child Relations_
 | Relationship Name  | Child Object           | Field               |
 |--------------------|------------------------|---------------------| 
 |Equivalencies__r    | Equivalency__c	      | Skill__c            |
@@ -563,7 +562,7 @@ _Child Relationships_
 | In Lead?               | In_Lead__c                | Checkbox                        ||
 | Squad Sum              | Squad_Sum__c              | Roll-Up Summary(SUM Squad)Number(18,0) ||
 
-_Child Relationships_
+_Child Relations_
 | Relationship Name  | Child Object           | Field               |
 |--------------------|------------------------|---------------------| 
 | Squads__r          | Squad__c               | Team__c             |
@@ -612,7 +611,7 @@ _Child Relations_
 | Field Label      | API Name             | Data Type                 |      In Package |
 |------------------|----------------------|---------------------------|-----------------|
 | Video Title      | Name                 | Text(80)                  |                 |
-| Difficulty       | Difficulty__c        | Picklist(255),required,restricted | TitanHub|
+| Difficulty       | Difficulty__c        |Picklist,required,restricted| TitanHub|
 | IsCurrentVideo   | IsCurrentVideo__c    | Checkbox, required        |         TitanHub|
 | YoutubeThumbnailLink| YoutubeThumbnailLink__c| url (255), required  |         TitanHub|
 | YoutubeVideoLink | YoutubeVideoLink__c  | url (255), required       |         TitanHub|
@@ -622,7 +621,7 @@ _Child Relations_
 | Field Label      | API Name        | Data Type               | In Package   |
 |------------------|-----------------|-------------------------|--------------|
 | Arete            | Name            | Text(80)                |              |
-| Active Week      | Active_Week__c  | Checkbox, required      |       HeroHub|
+| Active Week      | Active_Week__c  | Checkbox,required      |       HeroHub|
 | Arete Amount     | Arete_Amount__c | Number(16, 2)           |       HeroHub|
 | Weekly Arete Number| Weekly_Arete_Number__c| Master-Detail(Account)| HeroHub|
 

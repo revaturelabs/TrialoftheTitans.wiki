@@ -5,6 +5,9 @@ KEY:
 ❌: Documentation is outdated 
 ```
 Quick Access
+* ✔️[lwcExamInterview](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#lwcExamInterview)
+* ✔️[lwcExamTimer controller](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#lwcExamTimer controller)
+* ✔️[lwcSldsModal controller](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#lwcSldsModal controller)
 * ✔️[EssayTypeQuestion](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#essaytypequestion)
 * ❌[Exam Creation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#exam-creation)
 * ✔️[Exam Interview](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#exam-interview)
@@ -162,7 +165,7 @@ Methods:
    5. Check if timer is done, dispatch event to parent.
 
 ***
-### # lwcSldsModal controller:
+### lwcSldsModal controller:
 
 Variables:
 * isModalOpen: Used to track whether the modal is open(true) or closed(false), closed by default.

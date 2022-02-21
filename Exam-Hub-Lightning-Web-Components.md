@@ -1,6 +1,6 @@
+# Notes
+
 **NOTE:**  EDITED BY CHRIS DIRKSWAGER Iteration 6 >> Changed documentation direction, see testing/conversion coverage.
-
-
     
 **Note:** if the name doesn't have lwc in front of it, it's possible the documentation was not updated
 
@@ -87,7 +87,7 @@ Quick Access
 
 
 
-
+***
 
 ### GIFT Import
 Description: Used to import files in GIFT format to create exam questions in the database. The questions are linked to a titan that is selected before importing the GIFT formatted text file. 
@@ -106,6 +106,8 @@ Functions:
 
 Notes:
 * Need at least one Titan in the system for component to work
+
+***
 
 ### Exam Creation ⚠️
 Description: Create Exams and creating exam pools assignment to assign questions pools to exam.
@@ -138,6 +140,8 @@ Helper Methods:
 * ShowQuestion(component, payload) - get exam questions from server, set questionShow
 * CreateExamAssignment(component, draftValuesMap, examId) - send map to server to create exam pool assignment records.
 
+***
+
 ### QuestionTableCmp
 Description: The components will display table of question records and will allow users to add questions to the existing pools.
 * enableToast : Boolean variable to display toast or not, enableToast=True should work in Lightning Experience.
@@ -163,6 +167,8 @@ Controller Methods:
 * handleNext : Increases the page by 1 and updates the searched questions pool
 * handlePrev : Decreases the page by 1 and updates the searched questions pool
 * onSingleSelectChange : Changes the page size and updates the searched questions pool
+
+***
 
 ### PoolTableCmp
 Description: Similar to QuestionTableCmp. But instead adding question to the pool, PoolTableCmp will allow user to remove question from the pool
@@ -195,8 +201,9 @@ Helper Methods:
 * getPools - Get all pool list to select.
 * delQuesPool - sending request to server to REMOVE selected questions to pools selected.
 
+***
 
-### HeroResultPage 
+### HeroResultPage
 Description: Wrapper component for the `HeroResults` and `ExamResultsPoolPage` bundles. It will also retrieve titans and associated exams related to a user.
 
 Attributes:
@@ -228,8 +235,12 @@ Controller Methods:
 * onBackDetailBtnClick - returns pbpClicked and caClicked to false (default value).
 * onPbpClick - sets pbpClicked to true to display its content.
 
+***
+
 ### ResultItem cmp
 * Lightning record view form to display the fields, this component was put in the hero results page component.
+
+***
 
 ### HeroResultPageController
 Description: Apex Controller for HeroResultPage.
@@ -241,6 +252,8 @@ Methods:
 
 - [x] Tests Written? 
 Code Coverage: 100%
+
+***
 
 ### Exam Interview
 Updated: Iteration X
@@ -307,6 +320,8 @@ Helper Methods:
 * navigateToPrevQuestion : On prev button click, goes to the questions before the question the Hero is on
 * submitExam : On button click, refreshes page on click. Now properly sends test data to be stored on salesforce
 
+***
+
 ### MatchingQuestionType
 
 Description: Component for Matching Type of Question on Exams
@@ -334,6 +349,8 @@ Attributes:
 * questionPrompt(String) - Holds the question text related to the question that is sent to component
 * heroAnswer(Hero_Answer__c) - Holds the Hero’s answer to the question being answered. More functionality needed. _**Explained in the Future Iterations**_.
 
+***
+
 ### MultiMultipleChoicesQuestion
 
 Description: Component for Multiple Choice with Multiple Answers Type of Question on Exams
@@ -351,6 +368,8 @@ Controller Method:
 Helper Method:
 * fetchMultiChoices : Loads the Multiple Choice with Multiple Answers Component with the answers and sets the relevant attributes for the questions.
 
+***
+
 ### MultipleChoicesQuestion
 
 Description: Component for Multiple Choice with Multiple Answers Type of Question on Exams
@@ -365,6 +384,8 @@ Controller Method:
 * connectedCallback : Splits the radioGroupOptions into separate strings for user selection
 * changeAnswer : Called when a user changes their answer to update the class property
 * answer : Called by a parent when they want to retrieve the user-selected answer
+
+***
 
 ### TrueFalseQuestion
 
@@ -383,6 +404,8 @@ Controller Method:
 Helper Method:
 * fetchTrueFalse : Loads the True-False Component with the answers and sets the relevant attributes for the questions.
 
+***
+
 ### ShortAnswerTypeQuestion
 
 Description: Component for Short Answer Type of Question on Exams
@@ -399,6 +422,8 @@ Attributes:
 
 * EssayQuestion(String) - Holds the question text related to the question that is sent to component
 * EssayAnswer(String) - Holds the correct answer for the question
+
+***
 
 ### lwcExamResultsPoolPage
 Description: This component calculates the percentage of questions answered correctly for each question pool (not question) from the exam results and displays it.
@@ -419,3 +444,5 @@ To view the component you must add to your org:
 3. exam
 4. question assignments (assign questions from each pool to the exam)
 5. hero answers (several both right and wrong from each pool)
+
+***

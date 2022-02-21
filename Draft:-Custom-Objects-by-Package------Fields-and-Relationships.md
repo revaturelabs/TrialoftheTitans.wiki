@@ -64,7 +64,7 @@ _Child Relations_
 ## **Certification Exam (API Name: Certification_Exam__c)**
 | Field Label      | API Name        | Data Type           | In Package |
 |------------------|-----------------|---------------------|------------|
-| Certification Exam Name | Name     | Text(80)            ||
+| Certification Exam Name | Name     | Text(80)            | TitanHub   |
 
 _Child Relations_
 | Relationship Name  | Child Object    | Field               |
@@ -270,11 +270,11 @@ _Child Relations_
 
 ## Exam Topic (API Name: Exam_Topic__c)
 
-| Field Label      | API Name        | Data Type         |                     In Package |
-|------------------|-----------------|-------------------|--------------------------------|
-| Exam Topic Name  | Name            | Text(80)          ||
-|Certification Exam| Certification_Exam__c| Master-Detail(Certification_Exam__c)| TitanHub|
-| Weight           | Weight__c       | Percent(3,0)                             | TitanHub|
+| Field Label      | API Name             | Data Type         |                     In Package |
+|------------------|-----------------     |-------------------|--------------------------------|
+| Exam Topic Name  | Name                 | Text(80)          |                                |
+|Certification Exam| Certification_Exam__c| Master-Detail(Certification_Exam__c)|      TitanHub|
+| Weight           | Weight__c       |      Percent(3,0)      |                        TitanHub|
 
 _Child Relations_
 | Relationship Name  | Child Object    | Field               |
@@ -612,10 +612,10 @@ _Child Relations_
 | Field Label      | API Name             | Data Type                 |      In Package |
 |------------------|----------------------|---------------------------|-----------------|
 | Video Title      | Name                 | Text(80)                  |                 |
-| Difficulty       | Difficulty__c        |Picklist,required,restricted| TitanHub|
-| IsCurrentVideo   | IsCurrentVideo__c    | Checkbox, required        |         TitanHub|
-| YoutubeThumbnailLink| YoutubeThumbnailLink__c| url (255), required  |         TitanHub|
-| YoutubeVideoLink | YoutubeVideoLink__c  | url (255), required       |         TitanHub|
+| Difficulty       | Difficulty__c        |Picklist,required          | TitanHub|
+| IsCurrentVideo   | IsCurrentVideo__c    | Checkbox, default false   | TitanHub|
+| YoutubeThumbnailLink| YoutubeThumbnailLink__c| Url (255),required   | TitanHub|
+| YoutubeVideoLink | YoutubeVideoLink__c  | Url (255),required        | TitanHub|
 
 ## Weekly Arete (API Name: Weekly_Arete__c)
 

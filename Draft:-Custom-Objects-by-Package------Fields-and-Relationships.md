@@ -8,16 +8,15 @@ _Core package refers to Trial of the Titans Package_
 _Dependent Package: Core_
 _Required In: All_
 
-| Field Label            | API Name        | Data Type           | In Package |
+| Field Label            | API Name        | Data Type     | In Package |
 |------------------|-----------------|---------------------|------------|
 | Account Name     | Name            | Text(255), required | |
-| Active           | Active__c       | Picklist(255)       |            |
-| Cohort           | Cohort__c       | Lookup(Cohort )     |            |
-| Curriculum	   | Curriculum__c   | Lookup(Curriculum)  | _Core_     |
-| Customer Priority| CustomerPriority__c| picklist (255) ||
-| Squad            | Squad__c	     | Lookup(Squad)	   | _HeroHub_  |
-| Team		   | Team__c         | Lookup(Team)	   | _Titan_    |
-| Weekly Arete Number| Weekly_Arete_Number__c | Roll-Up Summary double(18,2) | | 
+| Active           | Active__c       | Picklist(255)       |              |
+| Cohort           | Cohort__c       | Lookup(Cohort )     |  Core        |
+| Curriculum	   | Curriculum__c   | Lookup(Curriculum)  |  Core        |
+| Squad            | Squad__c	     | Lookup(Squad)	   | Core, HeroHub|
+| Team		   | Team__c         | Lookup(Team)	   | Core         |
+| Weekly Arete Number| Weekly_Arete_Number__c | Roll-Up Summary,Number(16,2) | HeroHub| 
 
 _Child Relations_
 | Child Relationship Name  | Child Object    | Field               |
@@ -42,25 +41,26 @@ _Record Types_
 | Field Label      | API Name        | Data Type           | In Package |
 |------------------|-----------------|---------------------|------------|
 |Assessments Name  |Name	     | Text(80)            |            |
-|Assessment Type   |Type__c          | Picklist (255), restricted| _TrainerHub_ |
-|Description       |Description__c   | textarea (32768)     | _TrainerHub_ |
+|Assessment Type   |Type__c          | Picklist (255), restricted| Core |
+|Description       |Description__c   | textarea (32768)     |      Core |
 
 _Child Relations_
 | Relationship Name  | Child Object    | Field               |
 |--------------------|-----------------|---------------------|
-|Hero_Assessments__r |	Hero_Assessment__c|	Assessment__c|
+|Hero_Assessments__r | Hero_Assessment__c|	Assessment__c|
 
 ## **Certification (API Name: Certification__c)**
 
 | Field Label        | API Name             | Data Type           | In Package |
 |--------------------|----------------------|---------------------|------------|
 | Certification Name | Name	            | Text(80)            |            |
-| Assessor           | Assessor__c          | Text(40)            ||
-| Candidate          | Candidate__c         | Master-Detail(Contact) ||
+| Assessor           | Assessor__c          | Text(40)            | Core       |
+| Candidate          | Candidate__c         | Master-Detail(Contact) |TitanHub|
 | Certification Exam | Certification_Exam__c| Master-Detail(Certification_Exam__c) | TitanHub| 
-| Image URL          | Image_URL__c         | Text(140)           |TitanHub|
-| User               | User__c              | Lookup(User         |TitanHub|
-| Verification Site  | Verification_Site__c | Text(60)            |TitanHub|
+| Date Issued        | Date_Issued__c       | Date                |Core, TitanHub|
+| Image URL          | Image_URL__c         | Text(140)           |Core, TitanHub|
+| User               | User__c              | Lookup(User         |Core, TitanHub|
+| Verification Site  | Verification_Site__c | Text(60)            |Core, TitanHub|
 
 
 ## **Certification Exam (API Name: Certification_Exam__c)**
@@ -79,11 +79,11 @@ _Child Relations_
 
 | Field Label      | API Name        | Data Type       		   | In Package      |
 |------------------|-----------------|-----------------------------|-----------------|
-|Coding Assessment Name| Name        | Text(80), auto number, required |             |
-|Titan             |Titan__c          |Lookup(Titan)               |_ExamHub_        |
-| Percent Passed   | Percent_Passed__c| Formula, Percent(18,2)     | _ExamHub_       |
-| Passed           | Passed__c | Roll-Up Summary(COUNT Hero Apex Test Result), double(18,0) | _ExamHub_      |
-| Failed           | Failed__c | Roll-Up Summary(COUNT Hero Apex Test Result), double(18,0) | _ExamHub_      |
+|Coding Assessment Name| Name        | Text(80),Auto Number,required |             |
+|Titan             |Titan__c          |Lookup(Titan)               | Core, _ExamHub_        |
+| Percent Passed   | Percent_Passed__c| Formula, Percent(18,2)     | Core, _ExamHub_       |
+| Passed           | Passed__c | Roll-Up Summary(COUNT Hero Apex Test Result), double(18,0) | Core, _ExamHub_      |
+| Failed           | Failed__c | Roll-Up Summary(COUNT Hero Apex Test Result),Number(18,0) | Core, _ExamHub_      |
 
 _Child Relationships_
 | Relationship Name  | Child Object    | Field               |
@@ -93,14 +93,14 @@ _Child Relationships_
 
 ## **Cohort (API Name: Cohort__c)**
 
-| Field Label              | API Name              | Data Type           | In Package  |
-|--------------------|-----------------------|---------------------|-------------|
-|Cohort Name         |Name                   | Text(80)          |             |
-|Curriculum          | Curriculum__c         | Lookup(Curriculum)  | _Core_      |
-|Currently Active    | Active__c             | Checkbox, required  | _QCHub_     |
-| Average Score      | Average_Score__c      | Formula double (18, 2) | _QCHub_  |
-| QC Interview Count | QC_Interview_Count__c | Roll-up Summary double (18, 0)| _QCHub_ |
-| QC Interview Sum   | QC_Interview_Sum__c | Roll-up Summary double (5, 2)| _QCHub_ |
+| Field Label              | API Name       | Data Type           |  In Package  |
+|--------------------|----------------------|---------------------|--------------|
+|Cohort Name         | Name                 | Text(80)            |              |
+|Curriculum          | Curriculum__c        | Lookup(Curriculum)  |          Core|
+|Currently Active    | Active__c            | Checkbox, required  |          Core|
+| Average Score      | Average_Score__c     | Formula Number (16, 2) |       Core|
+| QC Interview Count | QC_Interview_Count__c| Roll-up Summary,Number(18, 0)| Core|
+| QC Interview Sum   | QC_Interview_Sum__c  | Roll-up Summary,Number(3,2)|   Core|
 
 _Child Relationships_
 | Relationship Name  | Child Object    | Field               |
@@ -115,8 +115,8 @@ _Child Relationships_
 | Field Label        | API Name              | Data Type           | In Package  |
 |--------------------|-----------------------|---------------------|-------------|
 | Cohort Week Name   | Name                  | Text(80)            ||
-| Cohort             | Cohort__c             | Lookup(Cohort__c)   ||
-| Winning Squad      | Winning_Squad__c      | Lookup(Squad__c)    ||
+| Cohort             | Cohort__c             | Lookup(Cohort__c)   | HeroHub|
+| Winning Squad      | Winning_Squad__c      | Lookup(Squad__c)    | HeroHub|
 
 
 ## **Contact (API Name: Contact)**
@@ -125,12 +125,12 @@ _Child Relationships_
 |--------------------|-----------------------|---------------------|-------------|
 | Languages          | Languages__c          | Text(100)           ||
 | Level              | Level__c              | Picklist(255)       ||
-| Logged In          | Logged_In__c          | boolean, required   ||
-| Weekly News        | Weekly_News__c        | boolean, required   ||
+| Logged In          | Logged_In__c          | boolean, required   | HeroHub|
+| Weekly News        | Weekly_News__c        | boolean, required   | HeroHub|
 
-_Child Relationships_
-| Relationship Name  | Child Object    | Field               |
-|--------------------|-----------------|---------------------|
+_Child Relations_
+| Relationship Name  | Child Object    | Field        |
+|--------------------|-----------------|--------------|
 | Certifications__r  | Certification__c| Candidate__c |
 | Project_Reviews__r | Project_Review__c| Contact__c  |
 
@@ -139,43 +139,56 @@ _Child Relationships_
 _Dependent Package: Core_
 _Required In: Core_
 
-| Field Label              | API Name              | Data Type           | In Package  |
-|--------------------|-----------------------|---------------------|-------------|
-|Curriculum Name     |Name                   |Text(80)          |-|
-|Technology          |Technology__c          |picklist (255), restricted|-|
+| Field Label              | API Name        | Data Type         | In Package |
+|--------------------|-----------------------|-------------------|------------|
+|Curriculum Name     |Name                   |Text(80)           |-|
+|Technology          |Technology__c          |Picklist,restricted|        Core|
 
-_Child Relationships_
-| Relationship Name  | Child Object    | Field               |
-|--------------------|-----------------|---------------------|
-|Accounts__r	|Account	|Curriculum__c|
-|Cohorts__r	|Cohort__c	|Curriculum__c|
-|Titans__r	|Titan__c	|Curriculum__c|
+_Child Relations_
+| Relationship Name | Child Object    | Field               |
+|-------------------|-----------------|---------------------|
+|Accounts__r	    |Account	      |Curriculum__c|
+|Cohorts__r	    |Cohort__c	      |Curriculum__c|
+|Titans__r	    |Titan__c	      |Curriculum__c|
 
+
+## Education (API Name: Education__c)
+
+| Field Label      | API Name        | Data Type         | In Package |
+|------------------|-----------------|-------------------|------------|
+| Education Name   | Name            | Text(80)          | |
+| DateGraduate     | DateGraduate__c | Date              |Core        |
+| Degree           | Degree__c       | Text(40)          |Core |
+| Gpa              | Gpa__c          | Number(4,2)       |Core  |
+| Image URL        | Image_URL__c    | Text(200)         |Core|
+| Major            | Major__c        | Text(40)          |Core |
+| Portfolio Status | Portfolio_Status__c| picklist (255) |Core, HeroHub|
+| User             | User__c         | Lookup(User)      |Core |
 
 ## Equivalency (API Name: Equivalency__c)
 _Dependent Package: Trainer_
 _Required In: Trainer_
 
 | Field Label      | API Name        | Data Type         | In Package |
-|------------------|-----------------|-------------------|------------------|
-| Equivalency      | Name            | Text(80)          | _Trainer_ |
-| Project          | Project__c      | Lookup            | _Trainer_ |
-| Skill            | Skill__c        | Lookup            | _Trainer_ |
-| Skill Equivalency| Skill_Equivalency__c | Double(3,0)  | _Trainer_ | 
-| User             | User__c         | Lookup            | _Trainer_ |
+|------------------|-----------------|-------------------|------------|
+| Equivalency      | Name            | Text(80)          |  |
+| Project          | Project__c      | Lookup            | Core |
+| Skill            | Skill__c        | Lookup            | Core |
+| Skill Equivalency| Skill_Equivalency__c | Number(3,0)  | Core | 
+| User             | User__c         | Lookup            | Core |
 
 
 ## **Exam (API Name: Exam__c)**
 _Dependent Package: Exam_
 _Required In: Exam, Titan_
 
-| Field Label                  | API Name                  | Data Type           | In Package	  |
-|------------------------|---------------------------|---------------------|--------------|
-| Exam Name               | Name                      | Text(80)         |-|
-| Next Exam              | Next_Exam__c              | Lookup(Exam)        | _Exam_       |
-| Titan                  | Titan__c                  | Lookup(Titan)       | _Exam_|
-| Default Passing Grade  | Default_Passing_Grade__c  | percent(3,0)        | _Exam_|
-| Default Time Limit     | Default_Time_Limit__c     | double(18,0)        | _xam_|
+| Field Label                  | API Name            | Data Type         | In Package	  |
+|------------------------|---------------------------|-------------------|--------------|
+| Exam Name               | Name                     | Text(80)          |-|
+| Next Exam              | Next_Exam__c              | Lookup(Exam)      | Core, _Exam_       |
+| Titan                  | Titan__c                  | Lookup(Titan)     | Core, _Exam_|
+| Default Passing Grade  | Default_Passing_Grade__c  | Percent(3,0)      | Core, _Exam_|
+| Default Time Limit     | Default_Time_Limit__c     | double(18,0)      | Core, _xam_|
 
 _Child Relationships_
 | Relationship Name  | Child Object    | Field               |
@@ -256,11 +269,11 @@ _Child Relationships_
 
 ## Exam Topic (API Name: Exam_Topic__c)
 
-| Field Label      | API Name        | Data Type         | In Package |
-|------------------|-----------------|-------------------|-------------------|
+| Field Label      | API Name        | Data Type         |                     In Package |
+|------------------|-----------------|-------------------|--------------------------------|
 | Exam Topic Name  | Name            | Text(80)          ||
-| Certification Exam| Certification_Exam__c| Master-Detail(Certification_Exam__c)||
-| Weight           | Weight__c       | Percent(3,0)      ||
+|Certification Exam| Certification_Exam__c| Master-Detail(Certification_Exam__c)| TitanHub|
+| Weight           | Weight__c       | Percent(3,0)                             | TitanHub|
 
 _Child Relationships_
 | Relationship Name  | Child Object    | Field               |
@@ -522,11 +535,11 @@ _Child Relationships_
 
 ## Squad (API Name: Squad__c)
  
-| Field Label      | API Name            | Data Type       | In Package |
-|------------------|---------------------|-----------------|------------|
-| Squad Name       | Name                | Text(80)        |- |
-| Team             | Team__c             | Master-Detail(Team)| -|
-| Score            | Score__c            | Double(18,0)    | -|
+| Field Label      | API Name     | Data Type       | In Package |
+|------------------|--------------|-----------------|------------|
+| Squad Name       | Name         | Text(80)        |- |
+| Team             | Team__c      | Master-Detail(Team)| -|
+| Score            | Score__c     | Number(18,0)    | HeroHub |
 
 ## **Team (API Name: Team__c)**
  
@@ -537,7 +550,7 @@ _Child Relationships_
 | Secondary Color        | Secondary_Color__c        | Text(7)                        ||
 | Slogan                 | Slogan__c                 | Text(50)                       ||
 | In Lead?               | In_Lead__c                | Checkbox                        ||
-| Squad Sum              | Squad_Sum__c              | Roll-Up Summary (SUM Squad) double(18,0) ||
+| Squad Sum              | Squad_Sum__c              | Roll-Up Summary(SUM Squad)Number(18,0) ||
 
 _Child Relationships_
 | Relationship Name  | Child Object           | Field               |
@@ -553,8 +566,8 @@ _Child Relationships_
 | Technology       | Technology__c   | Picklist(255), required, restricted   ||
 | Curriculum       | Curriculum__c   | Lookup(Curriculum)||
 | First Exam       | First_Exam__c   | Lookup(Exam) || 
-| Number of Skills | Number_of_Skills__c | Roll-Up Summary (COUNT Skill), Double(18,0) ||
-| Required Titan | Required_Titan__c | Lookup(Titan) ||
+| Number of Skills | Number_of_Skills__c | Roll-Up Summary(COUNT Skill),Number(18,0) ||
+| Required Titan | Required_Titan__c | Lookup(Titan)     | HeroHub|
 
 _Child Relations_
 | Relationship Name  | Child Object           | Field               |
@@ -569,8 +582,8 @@ _Child Relations_
 | Field Label      | API Name        | Data Type                     | In Package |
 |------------------|-----------------|-------------------------------|------------|
 | Titan Topic Name | Name            | Text(80) Auto Number,required |            |
-| Exam Topic       | Exam_Topic__c   | Lookup(Exam_Topic__c)         |   TitanHub |
-| Titan            | Titan__c        | Lookup(Titan__c)              |   TitanHub |
+| Exam Topic       | Exam_Topic__c   | Master-Detail(Exam_Topic__c)  |   TitanHub |
+| Titan            | Titan__c        | Master-Detail(Titan__c)       |   TitanHub |
 
 ## User (API Name: User)
 

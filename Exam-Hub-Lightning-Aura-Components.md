@@ -20,6 +20,8 @@ Quick Access
 * [ShortAnswerTypeQuestion](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#shortanswertypequestion)
 * [TrueFalseQuestion](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#truefalsequestion)
 
+***
+
 ### GIFT Import
 Description: Used to import files in GIFT format to create exam questions in the database.
 
@@ -39,6 +41,8 @@ Helper Methods:
 * SplitString() - Split each question in text file into its own object and puts it in a list. Send the list along with titan and technology to ApexController.
 * SubmitClick() - Submit button handler, submit the file, clear the text and send user back to first page of wizard. Then use helper to parse questions into objects that will be sent toward ApexController.
 * SubmitQuestionList() - Takes the list of questions and titan and passes it to the Apex controller for parsing.
+
+***
 
 ### Exam Creation
 Description: Create Exams and creating exam pools assignment to assign questions pools to exam.
@@ -71,6 +75,8 @@ Helper Methods:
 * ShowQuestion(component, payload) - get exam questions from server, set questionShow
 * CreateExamAssignment(component, draftValuesMap, examId) - send map to server to create exam pool assignment records.
 
+***
+
 ### QuestionTableCmp
 Description: The components will display table of question records and will allow users to add questions to the existing pools.
 * enableToast (Boolean) : Boolean variable to display toast or not, enableToast=True should work in Lightning Experience.
@@ -100,6 +106,8 @@ Private Methods:
 Helper Methods:
 * getData - Get all the data base on client  to display questions table and pool list.
 * addQues2Pool - sending request to server based on questions selected to pools selected.
+
+***
 
 ### PoolTableCmp
 Description: Similar to QuestionTableCmp. But instead adding question to the pool, PoolTableCmp will allow user to remove question from the pool
@@ -132,6 +140,7 @@ Helper Methods:
 * getPools - Get all pool list to select.
 * delQuesPool - sending request to server to REMOVE selected questions to pools selected.
 
+***
 
 ### HeroResultPage 
 Description: Wrapper component for the `HeroResults` and `ExamResultsPoolPage` bundles. It will also retrieve titans and associated exams related to a user.
@@ -169,6 +178,8 @@ Helper Methods:
 3. Code Assessment UI
 * start - gets data from hero apex result class to be displayed in the card component
 
+***
+
 ### ResultItem cmp
 * Lightning record view form to display the fields, this component was put in the hero results page component.
 ### HeroAnswerResult
@@ -177,9 +188,10 @@ Description: Apex Controller for lwcHeroResults
 Methods:
 * getResultList - Returns `List<Hero_Answer__c>`. Retrieves a list of Hero_Answer__c's that has a matching Exam_Result__c ID value.
 
-
 - [x] Tests Written? 
 Code Coverage: 100%
+
+***
 
 ### lwcHeroResults
 Description: Displays the results of a Hero's exam.
@@ -189,9 +201,10 @@ Attributes:
 
 Notes: Uses @wire to call getResultList from the Apex Controller HeroAnswerResult.
 
-
 - [x] Tests Written? 
 Code Coverage: 100%
+
+***
 
 ### HeroResultPageController
 Description: Apex Controller for HeroResultPage.
@@ -204,7 +217,7 @@ Methods:
 - [x] Tests Written? 
 Code Coverage: 100%
 
-
+***
 
 ### Exam Interview
 Description: Allows the Hero to take the Exam. Holder component for each type of Question
@@ -235,6 +248,8 @@ Helper Methods:
 * navigateToPrevQuestion : On prev button click, goes to the questions before the question the Hero is on
 * submitExam : On button click, refreshes page on click. _**Added functionality needed.**_ Explained in Future Iterations
 
+***
+
 ### MatchingQuestionType
 
 Description: Component for Matching Type of Question on Exams
@@ -252,6 +267,8 @@ Controller Method:
 Helper Method:
 * loadHelper : Loads the Matching Component with the answers and sets the relevant attributes for the questions.
 
+***
+
 ### NumericalQuestionType
 
 Description: Component for Numerical Type of Question on Exams
@@ -261,6 +278,8 @@ Attributes:
 * answer(String) - Holds the correct answer for the question
 * questionPrompt(String) - Holds the question text related to the question that is sent to component
 * heroAnswer(Hero_Answer__c) - Holds the Hero’s answer to the question being answered. More functionality needed. _**Explained in the Future Iterations**_.
+
+***
 
 ### MultiMultipleChoicesQuestion
 
@@ -278,6 +297,8 @@ Controller Method:
 
 Helper Method:
 * fetchMultiChoices : Loads the Multiple Choice with Multiple Answers Component with the answers and sets the relevant attributes for the questions.
+
+***
 
 ### MultipleChoicesQuestion
 
@@ -322,6 +343,8 @@ Attributes:
 * ShortQuestion(String) - Holds the question text related to the question that is sent to component
 * ShortAnswer(String) - Holds the correct answer for the question
 
+***
+
 ### EssayTypeQuestion
 Description: Component for Essay Type of Question on Exams
 
@@ -329,6 +352,8 @@ Attributes:
 
 * EssayQuestion(String) - Holds the question text related to the question that is sent to component
 * EssayAnswer(String) - Holds the correct answer for the question
+
+***
 
 ### ExamResultsPoolPage (converted)
 Description: This component calculates the percentage of questions answered correctly for each question pool from the exam results and displays it.
@@ -345,3 +370,5 @@ Private Methods:
 Helper Methods:
 
 * CalculatePoolPercentage() - Converts the two list to objects then calculates pool percentage by comparing the objects and updating the value to a new object which is then mapped and stored in the map attribute.
+
+***

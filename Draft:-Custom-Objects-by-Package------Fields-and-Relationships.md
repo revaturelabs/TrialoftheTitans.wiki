@@ -452,6 +452,19 @@ _Child Relationships_
 | QC Interview           | QC_Interview__c | Master-Detail (QC Interview)    | _QCHub_ |
 | Question               | Question__c     | Text Area(255)                  | _QCHub_ |
 
+## **QC Question Deck (API Name: QC_Question_Deck__c)**
+
+| Field Label            | API Name        | Data Type       		   | In Package      |
+|------------------------|-----------------|-----------------------------  |-----------------|
+| Name                    | QC Question Deck Name| Text(80) | |
+| Week                    | Week__c         | Picklist (255), restricted | _QCHub_ |
+
+_Child Relationships_
+| Relationship Name  | Child Object    | Field               |
+|--------------------|-----------------|---------------------| 
+|QC_Questions__r     |	QC_Question__c |QC_Question_Deck__c  |
+
+
 ## **Question Assignment (API Name: Question_Assignment__c)**
 _Dependent Package: Exam_
 _Required In: Exam_
@@ -464,17 +477,6 @@ _Required In: Exam_
 | CompoundKey      | CompoundKey__c      | Text Area(255)            | _Exam_ |
 
 
-## **QC Question Deck (API Name: QC_Question_Deck__c)**
-
-| Field Label            | API Name        | Data Type       		   | In Package      |
-|------------------------|-----------------|-----------------------------  |-----------------|
-| Name                    | QC Question Deck Name| Text(80) | |
-| Week                    | Week__c         | Picklist (255), restricted | _QCHub_ |
-
-_Child Relationships_
-| Relationship Name  | Child Object    | Field               |
-|--------------------|-----------------|---------------------| 
-|QC_Questions__r     |	QC_Question__c |QC_Question_Deck__c  |
 
 ## Question Flow Helper (API Name: Question_Flow_Helper__c)
 

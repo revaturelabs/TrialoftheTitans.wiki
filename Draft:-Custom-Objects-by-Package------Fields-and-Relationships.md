@@ -367,7 +367,7 @@ _Child Relations_
 
 
 | Field Label             | API Name                     | Data Type                    | In Package |
-|------------------       |-----------------             |--------------------          |------------|
+|-------------------------|------------------------------|------------------------------|------------|
 | ID                      | Name                         | Text(80),AutoNumber,required |            |
 | AccountName             | AccountName__c               | Formula, Text                | Core       |
 | Account                 | Account__c                   | Lookup(Account)              | Core       |
@@ -406,7 +406,7 @@ _Child Relations_
 ## Project (API Name: Project__c)
 
 | Field Label               | API Name                 | Data Type         | In Package |
-|------------------         |-----------------         |-------------------|-------------------|
+|---------------------------|--------------------------|-------------------|------------|
 | Project Name              | Name                     | Text(80)          | |
 | Description               | Description__c           | Html              | Core |
 | Roles and Responsibilities| Roles_Responsibilities__c| Html              | Core |
@@ -419,7 +419,7 @@ _Child Relations_
 | Equivalencies__r   | Equivalency__c         | Project__c |
 | Project_Reviews__r | Project_Review__c      | Project__c |
 
-## **Project Review (API Name: Project_Review__c)**
+## Project Review (API Name: Project_Review__c)
 
 | Field Label      | API Name        | Data Type         | In Package |
 |------------------|-----------------|-------------------|------------|
@@ -452,10 +452,10 @@ _Child Relations_
 | Week             | Week__c         | Picklist                    | Core            |
 
 _Child Relations_
-| Relationship Name     | Child Object         | Field               |
-|--------------------   |----------------      |---------------------|      
-| QC_Flags__r	        | QC_Flag__c           |QC_Interview__c      |
-| QC_Question_Answers__r|QC_Question_Answer__c |QC_Interview__c      |
+| Relationship Name     |     Object         | Field               |
+|-----------------------|--------------------|---------------------|      
+| QC_Flags__r	        | QC_Flag__c           |QC_Interview__c    |
+| QC_Question_Answers__r|QC_Question_Answer__c |QC_Interview__c    |
 
 ## **QC Question (API Name: QC_Question__c)**
 

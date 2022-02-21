@@ -1,3 +1,5 @@
+# Aura Components
+
 [Back to QC Hub and Interview](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Documentation)
 
 ## Lightning Aura Components _within QC Hub_

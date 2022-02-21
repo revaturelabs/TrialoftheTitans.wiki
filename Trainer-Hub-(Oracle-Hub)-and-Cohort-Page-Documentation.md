@@ -1,10 +1,10 @@
 ***
 # Iteration X (New)
 
-## Trainer Hub (Oracle Hub) and Cohort Page Component Documentation
-## Trainer Hub (Oracle Hub) and Cohort Page Aura Component Documentation
-## Trainer Hub (Oracle Hub) and Cohort Page Apex Class Documentation
-## Trainer Hub (Oracle Hub) and Cohort Page Permission Sets Documentation
+## Trainer Hub (Oracle Hub) & Cohort Page Component Documentation
+## Trainer Hub (Oracle Hub) & Cohort Page Aura Component Documentation
+## Trainer Hub (Oracle Hub) & Cohort Page Apex Class Documentation
+## Trainer Hub (Oracle Hub) & Cohort Page Permission Sets Documentation
 ## Notes
 
 ***

@@ -185,3 +185,17 @@ For Today : We have fully merged our branches, including the Exam package (we ha
 * _Roadblocks_ : &emsp;&nbsp; Discussing what else we need to update and archive in the documentation
 * _Continuing_ : &emsp;&ensp; Adding in documentation for our updated packages for package based development. Optimize the page navigation on the wiki
 ***
+## Feb 21, 2022
+
+_**Overall Plan**_ : We began the merging process and packaging the current state of our progress. We are currently designing the instructions for setting up the development environment and site for the next iteration to follow us. We've had some difficulty in this process, due to the mess of handling packages and the state of the codebase. For Today, we plan to finalize the instructions for everything, continue filling out documentation details, having our completed code merged fully on our Github branch, and begin designing the presentation materials for later this week.
+
+### _**Exam Interview**_
+* _Working On_ : &emsp; finished flag component and merged all of our other components together and got them working together. Implemented an exam timer as well as added some documentation
+* _Roadblocks_ : &emsp;&nbsp; flag component needed to be reworked and was a bit late
+* _Continuing_ : &emsp;&ensp; merge our flag component, get it working with the rest of our components, and try to iron out some bugs
+
+### _**Documentation**_
+* _Working On_ : &emsp; Created a more fleshed out documentation page with the an updated ERD, a full breakdown of the customs objects, fields, and relationships. Package documentation for Hero Hub, Titan Hub, and Exam Interview
+* _Roadblocks_ : &emsp;&nbsp; none 
+* _Continuing_ : &emsp;&ensp; Add the package development, updating the dependency chart, and overview to ensure all goals were achieved
+***

@@ -11,7 +11,7 @@
    * ## [Apex Classes](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Apex-Classes)
 
 ## Notes
-   * ## [Exam Question Flag Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Question-Flag-Documentation) - **Iteration 8** (merged with Exam Interview Documentation?)
+   * ## [Exam Question Flag Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Question-Flag-Documentation)
 
 ***
 

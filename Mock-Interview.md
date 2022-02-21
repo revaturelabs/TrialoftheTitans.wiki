@@ -1,5 +1,18 @@
+***
+# Iteration X (New)
+
+## Mock Interview LWC Component Documentation
+## Mock Interview Aura Component Documentation
+## Mock Interview Apex Class Documentation
+## Mock Interview Permission Sets Documentation
+## Notes
 
 ***
+
+#  Previous Iterations
+<details>
+
+<summary>Click Me!</summary>
 
 ### <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" /> ITERATION 6 <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" /> 
 
@@ -119,3 +132,4 @@ Styling was cut down from original idea when merging with entire project. Feel f
 Being able to visualize the aggregate results in a bar graph or pie chart would help user experience <br/>
 Tables showcasing list of Hero feedback need more restructuring. Adding the Type of feedback to the table as another column would be a good start. <br/>
 
+<details/>

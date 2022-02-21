@@ -1,5 +1,19 @@
+***
+***
+# Iteration X (New)
+
+## QC Hub & Interview LWC Component Documentation
+## QC Hub & Interview Aura Component Documentation
+## QC Hub & Interview Apex Class Documentation
+## QC Hub & Interview Permission Sets Documentation
+## Notes 
 
 ***
+
+#  Previous Iterations
+<details>
+
+<summary>Click Me!</summary>
 
 ### <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" /> ITERATION 6 <img src="https://static.thenounproject.com/png/1974742-200.png" width="20" height="20" /> 
 #### QCHub Dependencies chart
@@ -34,3 +48,5 @@ Further note: Previous versions of QCCohortWrapper used a sub-wrapper class call
 * Given enough experience with d3, some very fantastic, useful, and informative visual displays could be created on QCHubHome. The backend for retrieving, storing, and working with this data is (mostly) there - <aura:if> could be used to display/hide CohortStatistics, depending on whether or not a cohort has been selected, and display overall data instead. Since the selection made by CohortButtons determines which specific set of records is retrieved from the server (but the type of records is the same), d3 method(s) can be written that will display data from those records in charts
 * QCInterviewCohortSelection could simply launch InterviewHeroEvent, causing handlers on QCInterviewStartView to fire UpdateStageEvent and SetWeekEvent, and then propagate to QCInterview to set the hero there instead of the current process (CohortSelection launches InterviewHeroEvent and UpdateStageEvent, then StartView launches SetWeekEvent and StartInterviewEvent, somewhat redundantly)
 * It may be possible to implement score auto-calculation by using a record page - the pagereference in QCInterviewEnd already routes to a record page for the finished interview, which displays a score; this can be edited directly on the page, and validation rules can be used to enforce providing a reason for the override. The score could be auto-calculated in the Apex call when it is sent to the database, or in a JS method before that. However, this still leaves flag implementation and re-routing back to the hero selection screen: flags could be added as a related list on the lightning page, while rerouting may require overriding a button or using Lightning App Builder.
+
+<details>

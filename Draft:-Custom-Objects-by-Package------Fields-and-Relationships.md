@@ -17,7 +17,7 @@ _Core package refers to the Trial of the Titans Package_
 | Weekly Arete Number| Weekly_Arete_Number__c | Roll-Up Summary(SUM),Number(16,2) | HeroHub| 
 
 _Child Relations_
-| Child Relationship Name  | Child Object          | Field         |
+| Child Relationship Name  |       Object          | Field         |
 |--------------------      |-----------------      |---------------|
 | Exam_Results__r          | Exam_Result__c        | Account__c	   |
 | Hero_Assessments__r      | Hero_Assessment__c    | Hero__c       |
@@ -31,34 +31,34 @@ _Child Relations_
 _Record Types_
 | Field Label      | API Name        | In Package | Description                   |
 |------------------|-----------------|------------|-------------------------------|
-| Hero		   | Hero            | _Core_	  | Record type for Hero Account  |
+| Hero		   | Hero            | Core	  | Record type for Hero Account  |
 
 
-## **Assessment (API Name: Assessment__c)**
+## Assessment (API Name: Assessment__c)
 
 | Field Label      | API Name        | Data Type           | In Package |
 |------------------|-----------------|---------------------|------------|
 |Assessments Name  |Name	     | Text(80)            |            |
-|Assessment Type   |Type__c          | Picklist, restricted| Core |
-|Description       |Description__c   | textarea (32768)    | Core |
+|Assessment Type   |Type__c          | Picklist            | Core       |
+|Description       |Description__c   | LongTextArea        | Core       |
 
 _Child Relations_
-| Relationship Name  | Child Object    | Field               |
-|--------------------|-----------------|---------------------|
+| Relationship Name  |     Object       | Field               |
+|--------------------|-----------------  |---------------------|
 |Hero_Assessments__r | Hero_Assessment__c|	Assessment__c|
 
 ## **Certification (API Name: Certification__c)**
 
-| Field Label        | API Name             | Data Type           | In Package |
-|--------------------|----------------------|---------------------|------------|
-| Certification Name | Name	            | Text(80)            |            |
-| Assessor           | Assessor__c          | Text(40)            | Core       |
+| Field Label        | API Name             | Data Type              | In Package |
+|--------------------|----------------------|--------------------   -|------------|
+| Certification Name | Name	            | Text(80)               |            |
+| Assessor           | Assessor__c          | Text(40)               | Core       |
 | Candidate          | Candidate__c         | Master-Detail(Contact) |TitanHub|
-| Certification Exam | Certification_Exam__c| Master-Detail(Certification_Exam__c) | TitanHub| 
-| Date Issued        | Date_Issued__c       | Date                |Core, TitanHub|
-| Image URL          | Image_URL__c         | Text(140)           |Core, TitanHub|
-| User               | User__c              | Lookup(User)        |Core, TitanHub|
-| Verification Site  | Verification_Site__c | Text(60)            |Core, TitanHub|
+| Certification Exam | Certification_Exam__c| Master-Detail(Certification Exam) | TitanHub| 
+| Date Issued        | Date_Issued__c       | Date                   |Core, TitanHub|
+| Image URL          | Image_URL__c         | Text(140)              |Core, TitanHub|
+| User               | User__c              | Lookup(User)           |Core, TitanHub|
+| Verification Site  | Verification_Site__c | Text(60)               |Core, TitanHub|
 
 
 ## **Certification Exam (API Name: Certification_Exam__c)**
@@ -75,18 +75,18 @@ _Child Relations_
 
 ## **Coding Assessment (API Name: Coding_Assessment__c)**
 
-| Field Label      | API Name         | Data Type       		                   | In Package      |
-|------------------|----------------- |----------------------------                        |----------------|
-|Coding Assessment Name| Name         | Text(80),Auto Number,required                      |             |
-|Titan             |Titan__c          |Lookup(Titan)                                       | Core, _ExamHub_ |
-| Percent Passed   | Percent_Passed__c| Formula, Percent(18,2)                             | Core, _ExamHub_ |
-| Passed           | Passed__c | Roll-Up Summary(COUNT Hero Apex Test Result),Number(18,0) | Core, _ExamHub_ |
-| Failed           | Failed__c | Roll-Up Summary(COUNT Hero Apex Test Result),Number(18,0) | Core, _ExamHub_ |
+| Field Label      | API Name         | Data Type       		                       | In Package|
+|------------------|----------------- |----------------------------                            |-----------|
+|Coding Assessment Name| Name         | ext(80),Auto Number,required                             |      |
+|Titan             |Titan__c          |Lookup(Titan)                                             | Core |
+| Percent Passed   | Percent_Passed__c|Formula,Percent(18,2)                                     | Core |
+| Passed           | Passed__c        |Roll-Up Summary(COUNT Hero Apex Test Result),Number(18,0) | Core |
+| Failed           | Failed__c        |Roll-Up Summary(COUNT Hero Apex Test Result),Number(18,0) | Core |
 
 _Child Relationships_
-| Relationship Name  | Child Object    | Field               |
-|--------------------|-----------------|---------------------|
-|Hero_Apex_Test_Results__r|	Hero_Apex_Test_Result__c |	Coding_Assessment__c |
+| Relationship Name       | Object                  | Field               |
+|--------------------     |-----------------        |---------------------|
+|Hero_Apex_Test_Results__r|Hero_Apex_Test_Result__c |Coding_Assessment__c |
 
 
 ## **Cohort (API Name: Cohort__c)**
@@ -119,30 +119,30 @@ _Child Relations_
 
 ## **Contact (API Name: Contact)**
 
-| Field Label        | API Name              | Data Type           | In Package  |
-|--------------------|-----------------------|---------------------|-------------|
-| Languages          | Languages__c          | Text(100)           ||
-| Level              | Level__c              | Picklist            ||
+| Field Label        | API Name              | Data Type             | In Package  |
+|--------------------|-----------------------|---------------------  |-------------|
+| Languages          | Languages__c          | Text(100)             ||
+| Level              | Level__c              | Picklist              ||
 | Logged In          | Logged_In__c          | Checkbox,default false| HeroHub|
-| Weekly News        | Weekly_News__c        | boolean, required   | HeroHub|
+| Weekly News        | Weekly_News__c        | boolean, required     | HeroHub|
 
 _Child Relations_
 | Relationship Name  | Child Object    | Field        |
 |--------------------|-----------------|--------------|
 | Certifications__r  | Certification__c| Candidate__c |
-| Project_Reviews__r | Project_Review__c| Contact__c  |
+| Project_Reviews__r |Project_Review__c| Contact__c  |
 
 
 ## **Curriculum (API Name: Curriculum__c)**
 _Dependent Package: Core_
 _Required In: Core_
 
-| Field Label              | API Name        | Data Type         | In Package |
-|--------------------|-----------------------|-------------------|------------|
-|Curriculum Name     |Name                   |Text(80)           |-|
-|Technology          |Technology__c          |Picklist           |        Core|
+| Field Label              | API Name        | Data Type     | In Package |
+|--------------------|-----------------------|---------------|------------|
+|Curriculum Name     |Name                   |Text(80)       |-|
+|Technology          |Technology__c          |Picklist       |  Core |
 
-_Comment: Technology__c picklist is not required. As to why is something to address._
+_Comment: Neither field of Curriculum is a required required field.
 
 _Child Relations_
 | Relationship Name | Child Object    | Field       |

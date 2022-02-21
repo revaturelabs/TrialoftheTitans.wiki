@@ -1,4 +1,3 @@
-# Known Issues
 ***
 # Iteration X (New)
 

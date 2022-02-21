@@ -585,22 +585,22 @@ _Child Relations_
 | Projects__r        | Project__c             | User__c |
  
 ## Video (API Name: Video__c)
-| Field Label      | API Name        | Data Type         | In Package |
-|------------------|-----------------|-------------------|-------------------|
-| Video Title      | Name            | Text(80)          | |
-| Difficulty       | Difficulty__c   | picklist (255), required, restricted ||
-| IsCurrentVideo   | IsCurrentVideo__c | boolean, required ||
-| YoutubeThumbnailLink | YoutubeThumbnailLink__c | url (255), required ||
-| YoutubeVideoLink | YoutubeVideoLink__c | url (255), required ||
+| Field Label      | API Name             | Data Type                 | In Package |
+|------------------|----------------------|---------------------------|-------------------|
+| Video Title      | Name                 | Text(80)                  | |
+| Difficulty       | Difficulty__c        | Picklist(255),required,restricted | TitanHub|
+| IsCurrentVideo   | IsCurrentVideo__c    | Checkbox, required        | TitanHub|
+| YoutubeThumbnailLink| YoutubeThumbnailLink__c| url (255), required  | TitanHub|
+| YoutubeVideoLink | YoutubeVideoLink__c  | url (255), required       | TitanHub|
 
 ## Weekly Arete (API Name: Weekly_Arete__c)
 
-| Field Label      | API Name        | Data Type         | In Package |
-|------------------|-----------------|-------------------|-------------------|
-| Arete            | Name            | Text(80)          ||
-| Active Week      | Active_Week__c  | boolean, required ||
-| Arete Amount     | Arete_Amount__c | double (18, 2)    ||
-| Weekly Arete Number| Weekly_Arete_Number__c| Lookup(Account) ||
+| Field Label      | API Name        | Data Type               | In Package |
+|------------------|-----------------|-------------------------|--------------|
+| Arete            | Name            | Text(80)                |              |
+| Active Week      | Active_Week__c  | Checkbox, required      |       HeroHub|
+| Arete Amount     | Arete_Amount__c | Number(16, 2)           |       HeroHub|
+| Weekly Arete Number| Weekly_Arete_Number__c| Master-Detail(Account)| HeroHub|
 
 
 

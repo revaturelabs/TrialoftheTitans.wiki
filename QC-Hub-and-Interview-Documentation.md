@@ -13,6 +13,7 @@
 ## QC Hub & Interview Permission Sets Documentation
 
 ## Notes 
+* Iteration X made no modifications on the QC Hub and Interview portions of the package.
 * ## [Data Factory Implementation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Data-Factory-Implementation) - **Iteration 6**
 
 ***

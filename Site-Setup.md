@@ -72,7 +72,11 @@ _Right click the folder and select sfdx deploy source to org_
 
 * Create an Account using the `new` button on the upper right  
 
-* Only enter the `Account Name` field with an unique name ( Example: John Smith ) -> Save    
+* Enter the `Account Name` field with an unique name ( Example: John Smith )
+
+* Create a Squad, Team, Cohort, and Curriculum and assign them to the Account you are creating   
+![image](https://user-images.githubusercontent.com/95701866/155062089-a5572222-c2df-47ea-8981-ba983c370c70.png)
+
 
 * Click on the Account you created under the `Account Name` field [It's the one in blue text]  
 ![image](https://user-images.githubusercontent.com/95701866/155047779-20494b03-eaf6-4aa8-a8e2-888b5063a4b9.png)

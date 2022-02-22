@@ -33,6 +33,7 @@ _Record Types_
 |------------------|-----------------|------------|-------------------------------|
 | Hero		   | Hero            | Core	  | Record type for Hero Account  |
 
+***
 
 ## Assessment (API Name: Assessment__c)
 

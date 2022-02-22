@@ -1,5 +1,5 @@
 ***
-# Iteration X (New)
+# Iteration X (Read Note)
 
 ## Mock Interview LWC Component Documentation
 ## Mock Interview Aura Component Documentation

@@ -11,7 +11,6 @@
 │ &nbsp; ├<kbd>Dependency Chart</kbd><br>
 ├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki#resources"><kbd>Resources</kbd></a><br>
 ├─<kbd>Package Overview</kbd><br>
-│ &nbsp; ├<kbd>Package Documentation</kbd><br>
 │ &nbsp; ├<kbd>Trial of the Titans Package</kbd><br>
 │ &nbsp; &nbsp; &nbsp; &nbsp; ├<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Documentation"><kbd>QC Hub</kbd></a><br>
 │ &nbsp; &nbsp; &nbsp; &nbsp; ├<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Trainer-Hub-(Oracle-Hub)-and-Cohort-Page-Documentation"><kbd>Trainer Hub</kbd></a><br>

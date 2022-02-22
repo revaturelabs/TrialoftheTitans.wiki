@@ -15,8 +15,8 @@
 * [ Where are we at, what is next on the list ] 
 
 ### Data Modeling/Relationships
-* [Data Model](https://github.com/revaturelabs/TrialoftheTitans/wiki/Data-Model)
-* [Custom Objects & Fields](https://github.com/revaturelabs/TrialoftheTitans/wiki/Draft:-Custom-Objects-by-Package------Fields-and-Relationships)
+* [Data Model](https://github.com/revaturelabs/TrialoftheTitans/wiki/Data-Model) ( Updated - Iteration X )
+* [Custom Objects & Fields](https://github.com/revaturelabs/TrialoftheTitans/wiki/Draft:-Custom-Objects-by-Package------Fields-and-Relationships) ( Updated - Iteration X )
 
 ### Issues & Suggestions
 * [Known Issues](https://github.com/revaturelabs/TrialoftheTitans/wiki/Known-Issues) - Iteration X
@@ -58,14 +58,14 @@
   * Iteration X made no  modifications to Chart Package.
 
   ### Hero Hub Package
-  * [Hero Hub Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Hero-Hub-Documentation) - Iteration X
+  * [Hero Hub Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Hero-Hub-Documentation) ( Updated - Iteration X )
 
   ### Titan Hub Package
-  * [Titan Hub Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Titans-Team-Documentation) - Iteration X
+  * [Titan Hub Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Titans-Team-Documentation) ( Updated - Iteration X )
 
   ### Exam Interview Hub Package
 
-  * [Exam Hub Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Documentation) - Iteration X
+  * [Exam Hub Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Documentation) ( Updated - Iteration X )
 
 ***
 ###  <p align="center">[Archive](https://github.com/revaturelabs/TrialoftheTitans/wiki/Archive)</p>

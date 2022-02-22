@@ -16,7 +16,8 @@ Quick Access
 ***
 
 ### AuraGIFTImportController
-Description: This class is used in the GiftImport component. Imports GIFT-formatted file, sorts questions, creates Exam_Question__c
+Description: 
+* This class is used in the GiftImport component. Imports GIFT-formatted file, sorts questions, creates Exam_Question__c
 
 Public Methods:
 * ImportFile(List<ExamQuestion> questionList, String titan) - Takes in titan and questionList from Aura controller and passes them on to other methods for parsing. Returns the number of created and updated records.
@@ -25,14 +26,17 @@ Public Methods:
 * HandleInit() - Grabs list of titan and technology names and Ids and returns them to the GiftImport helper.
 
 Private Methods:
-None
+* None
 
 - [x] Tests Written? 
 
 Code Coverage: 100%
 
+***
+
 ### AuraGIFTImportController duplicate?
-Description: This class is used in the GiftImport component. Used to hold data imported from the GiftImport Aura component.
+Description: 
+* This class is used in the GiftImport component. Used to hold data imported from the GiftImport Aura component.
 
 Variables:
 * qTitle: Holds the Question Title.
@@ -42,7 +46,8 @@ Variables:
 ***
 
 ### ExportQuestionController
-Description: This class is used to format questions to export into GIFT format. It takes the current exam_question__c the class is being called from and formats it accordingly.
+Description: 
+* This class is used to format questions to export into GIFT format. It takes the current exam_question__c the class is being called from and formats it accordingly.
 
 Public Methods:
 * export(Exam_Question__c currentExamQuestion) - takes the current exam question and checks  1. if it is a Missing Word question 2. what type of question it is and calls the method that formats that specific question type 
@@ -68,7 +73,7 @@ Public Methods:
 * createFile() - action on the ExportQuestion Visualforce page which generates a file of the question where the 'Export Questions' button is selected on the exam question page.  The file contains the question in GIFT format and can be viewed from the user's reocrd detail page under the 'People' tab.
 
 Private Methods:
-None
+* None
 
 - [x] Tests Written? 
 
@@ -77,7 +82,8 @@ Code Coverage: 100%
 ***
 
 ### ExportQuestionPoolController
-Description: This class is used to format a question pool of questions to export into GIFT format. It takes the current question pool the class is being called from and finds all question assignments associated with it to then collect all exam questions associated with the current question pool.
+Description: 
+* This class is used to format a question pool of questions to export into GIFT format. It takes the current question pool the class is being called from and finds all question assignments associated with it to then collect all exam questions associated with the current question pool.
 
 Public Methods:
 * export(Exam_Question__c currentExamQuestion) - takes the current exam question and checks  1. if it is a Missing Word question 2. what type of question it is and calls the method that formats that specific question type 
@@ -103,14 +109,17 @@ Public Methods:
 * createFile() - action on the ExportQuestionPool Visualforce page which generates a file of the question where the 'Export Questions' button is selected on the question pool page.  The file contains the quesiton pool's questions in GIFT format and can be viewed from the user's reocrd detail page under the 'People' tab.
 
 Private Methods:
-None
+* None
 
 - [x] Tests Written? 
 
 Code Coverage: 100%
 
+***
+
 ### ExamCreationAuraController
-Description: This class is used in the ExamCreation component. 
+Description: 
+* This class is used in the ExamCreation component. 
 
 Public Methods:
 * GetQuestionPool(String searchKeyword) - Get question pools, get all pools on init and then again when user interact with search bar.
@@ -118,7 +127,7 @@ Public Methods:
 * CreateExamAssignment(String examId, Map<Id, Integer> poolAndNumber) - Create exam pool assignment records.
 
 Private Methods:
-None
+* None
 
 Nested Class: 
 * QuestionPoolWrapper - Use to send back only relevant information to the client side.
@@ -130,7 +139,8 @@ Code Coverage: 100%
 ***
 
 ### MultiSelectFlowValues
-Description: This class is has one invocable method to use in the question creation flow, for parsing multiple select picklists. 
+Description: 
+* This class is has one invocable method to use in the question creation flow, for parsing multiple select picklists. 
 
 Invocable Method: 
 * CheckValues(List<String> values) - In order to be invocable it has to accept a list, this takes that list an parses out a the individual values from a multi select picklist
@@ -142,7 +152,8 @@ Code Coverage 100%
 ***
 
 ### RemoveMultiselectBars
-Description: This class has one invocable method to use in the question creation flow, for removing excess bars added as a part of the multi-select process.
+Description: 
+* This class has one invocable method to use in the question creation flow, for removing excess bars added as a part of the multi-select process.
 
 Invocable Method:
 * RemoveBars(List<String> OneStringList) - In order to be invocable it has to except a list and that list will only contain one string, which this method will remove the ending bars in that are added as a part of the flow's process
@@ -154,10 +165,19 @@ Code Coverage 100%
 ***
 
 ### ExamInterviewApexController
-Description: Pulls the Questions for the Exam Interview Component. Currently just pulls from questions Exam_Questions_c based on whether the Titan__c is null. Further implementation needed. _**Explained in Future Iterations.**_
+Description:
+* This controller is used to retrieve the details of an Exam and also to submit a completed exam and answers.
 
-@AuraEnabled
-examFinder(String examId) - Finds all the questions for the exam that will be taken by the Hero. Further implementation needed. _**Explained in Future Iterations.**_
+Variables: 
+* None
+
+Methods: 
+* List<List<SObject>> examFinder(String examID) - takes an ID for an Exam__c and returns a list of two lists. The first list is a set of Questions associated with the exam. [Data Model: Exam -> Exam_Pool_Assignments -> Exam_Pool -> Question_Assignments -> Question]. The second list in a monad that contains the details of the exam located in the Exam__c object: Its name, time limit, and associated Titans.
+* void submitExam(String examId, String acctId) - Takes in two IDs, one for the Exam and one for the Account of the user taking the exam.
+Currently *updates* an Exam_Result__c object that is associated with both IDs.
+* void submitAnswers(List<Exam_Question__c> examQuestionList, Map<String, String> examAnswerList, String examId) - Takes a List of Exam_Questions that was returned by examFinder but shuffled on the front end, a Map the takes the Question number (starting with '1') as the key and returns the user's answer as the value, and takes an ID associated with the exam.
+Then it creates a list of Hero_Answer__c and attempts to score the questions as it goes, but currently only does so with a bare equality comparison so it incorrectly scores ranges (e.g. answer '3' for range '1..5').
+Then it inserts the list of Hero_Answer__c.
 
 - [X] Tests Written?
 
@@ -166,7 +186,8 @@ Code Coverage 100%
 ***
 
 ### ExamResultsPoolPageAuraController
-Description: SOQL query methods to retrieve required data to calculate pool percentages. 
+Description: 
+* SOQL query methods to retrieve required data to calculate pool percentages. 
 
 Public Methods: 
 * GetAllExamResultPoolQuestions(String examResultId)- Retrieves all questions and the pool name they are in from the current exam results. 

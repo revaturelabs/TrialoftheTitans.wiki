@@ -16,6 +16,8 @@
  The document [here](https://github.com/revaturelabs/TrialoftheTitans/blob/main/README.md) shows that Management and Oracles(trainers) are curriculum builders. The current state of the Curriculum object needs to be developed further to align with Curriculum as representing a program of study - defining its Titans and Skills covered. 
  Titan object controls the sequencing of titans that lookup to a Curriculum through its Required Titan field and right now, hence cannot allow multiple prerequisites. Put a Curriculum-Titan-Titan junction box between Curriculum and Titan that represents that mapping of prerequisite Titan to the requiring Titan. A Titan without prerequisites maps to a null object.
 
+![unknown](https://user-images.githubusercontent.com/95704756/155209728-8695a9ca-4922-4814-bed5-1ba0be020a5a.png)
+
 3. Remove floating objects or develop their functionality.
 
 4. Further develop the Curriculum object.

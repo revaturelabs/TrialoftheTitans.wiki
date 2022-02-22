@@ -10,8 +10,10 @@
 1. Junction box between Titan and Exam.
 ![Data Model Suggestion](https://user-images.githubusercontent.com/95704756/154524129-3d8ebea4-25b1-4e89-98b6-3e01c8f70417.png)
 
+![](https://github.com/revaturelabs/TrialoftheTitans/issues/455#issue-1147264541)
+
 2. Junction box between Curriculum and Titan.
- The document on  shows that Management and Oracles(trainers) are curriculum builders. The current state of the Curriculum object needs to be developed further to align with Curriculum as representing a program of study - defining its Titans and Skills covered. 
+ The document [here](https://github.com/revaturelabs/TrialoftheTitans/blob/main/README.md) shows that Management and Oracles(trainers) are curriculum builders. The current state of the Curriculum object needs to be developed further to align with Curriculum as representing a program of study - defining its Titans and Skills covered. 
  Titan object controls the sequencing of titans that lookup to a Curriculum through its Required Titan field and right now, hence cannot allow multiple prerequisites. Put a Curriculum-Titan-Titan junction box between Curriculum and Titan that represents that mapping of prerequisite Titan to the requiring Titan. A Titan without prerequisites maps to a null object.
 3. Remove floating objects or develop their functionality.
 4. Further develop the Curriculum object.

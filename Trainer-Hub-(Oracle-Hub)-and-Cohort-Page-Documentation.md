@@ -6,6 +6,7 @@
 ## Trainer Hub (Oracle Hub) & Cohort Page Apex Class Documentation
 ## Trainer Hub (Oracle Hub) & Cohort Page Permission Sets Documentation
 ## Notes
+* Iteration X made no modifications on the Trainer Hub and Cohort Page portions of the package.
 
 ***
 

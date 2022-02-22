@@ -96,6 +96,9 @@ Flag category has a global picklist for these values:
 ***
 
 ### lwcExamTimer controller
+Description:
+* This component displays a countdown timer for the exam based off of the default time limit field on the exam.
+
 Variables:
 * examTimeLimit: The time limit (in minutes) passed from parent component.
 * timeLeft: The countdown timer that displays the remaining time.
@@ -114,6 +117,9 @@ Methods:
 ***
 
 ### lwcSldsModal controller
+Description:
+* This component is a confirmation modal that is used to submit the exam. It opens a modal on a button click that has a title, confirmation message and buttons for cancel and confirm.
+
 Variables:
 * isModalOpen: Used to track whether the modal is open(true) or closed(false), closed by default.
 

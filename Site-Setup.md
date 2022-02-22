@@ -87,7 +87,7 @@ _Right click the folder and select sfdx deploy source to org_
 
 * Create a new contact using the `New Contact` button  
 
-* Make sure the `First Name` and `Last Name` fields match the `Account Name` you created earlier -> Save
+* Make sure the `First Name` and `Last Name` fields match the `Account Name` you created earlier -> Input a working e-mail in `E-mail` field -> Save
 
 * Click on the Contact under the bolded Contacts [It's the one in blue text and underlined]    
 ![image](https://user-images.githubusercontent.com/95701866/155047451-4d4e6dc4-eb0a-4736-9063-b4c4383a2ff8.png)
@@ -95,7 +95,7 @@ _Right click the folder and select sfdx deploy source to org_
 * Left click drop-down carrot that is on the upper right -> Enable `Customer User`  
 ![image](https://user-images.githubusercontent.com/95701866/155047592-f5485960-71b4-4432-b3af-9dc9f91821de.png)
 
-* Under the `E-mail` field, input an e-mail that works    
+* Under the `E-mail` field, input the same e-mail you inputted from creating the contact  
 
 * Set User License as `Customer Community` -> Set Profile as `Customer Community User` 
 

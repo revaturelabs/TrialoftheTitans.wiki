@@ -43,21 +43,24 @@ Right click the folder and select `sfdx deploy source to org`
 ![image](https://user-images.githubusercontent.com/95701866/155044736-d8f72eb2-c84f-419f-ad35-dfca41242446.png)
 </details>
 
-### Step 3.5 DEPLOY THESE UPDATED COMPONENTS SINCE THE MAIN PACKAGE USES OUTDATED VERSIONS IN ITS PACKAGE VERSION 
+### Step 3.5 DEPLOY THESE UPDATED COMPONENTS SINCE TrialOfTheTitansPackage@0.1.0-5 USES OUTDATED VERSIONS IN ITS PACKAGE VERSION 
  <details>
  <summary>Click to expand instructions!</summary>
 
 Reasons:  
 * The TrialOfTheTitanspackage has the outdated aura component named `HeroResultPage` for the experience builder site  
-* Extra fields were added on the Exam_Question__c object during Iteration-X with its ExamInterview Package  
+* Extra fields were added on the Exam_Question__c object during Iteration-X with its ExamInterview Package
+* In the package version of the `TrialOfTheTitansPackage@0.1.0-5`, there are outdated versions in there   
 
-**DEPLOY THE FOLLOWING THREE COMPONENTS MANUALLY **
+**DEPLOY THE FOLLOWING FIVE COMPONENTS MANUALLY **
 
 _Right click the folder and select sfdx deploy source to org_  
 
 1. TrialoftheTitansPackage\main\default -> \aura -> \HeroResultPage 
 1. TrialoftheTitansPackage\main\default -> \globalValueSets 
-1. TrialoftheTitansPackage\main\default -> \objects -> Exam_Question__c  
+1. TrialoftheTitansPackage\main\default -> \objects -> Exam_Question__c
+1. TrialoftheTitansPackage\main\default -> \layouts -> Certification__c-Certification Layout.layout-meta.xml
+1. TrialoftheTitansPackage\main\default -> \tabs -> Certification__c.tab-meta.xml  
 </details>
 
 ### Step 4. SETTING UP A COMMUNITY USER FOR THE EXPERIENCE SITE

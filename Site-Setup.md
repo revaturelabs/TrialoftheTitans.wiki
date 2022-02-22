@@ -1,6 +1,8 @@
 # Iteration X (New)
 Once you finish setting up your dev. environment, do the following instructions
 
+https://developer.salesforce.com/docs/atlas.en-us.sfdx_dev.meta/sfdx_dev/sfdx_dev_intro.htm
+
 ### Step 1. INSTALLING THE TRIALOFTHETITANSPACKAGE ONTO AN ORG
 <details>
  <summary>Click to expand instructions!</summary>

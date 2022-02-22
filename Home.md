@@ -6,7 +6,7 @@
 * [Development Environment Instructions](https://github.com/revaturelabs/TrialoftheTitans/wiki/Development-Environment-Instructions) ( Updated - Iteration X )
 
 ### Site Setup
-* [Site Setup](https://github.com/revaturelabs/TrialoftheTitans/wiki/Site-Setup) (rewrite, out-of-date)
+* [Site Setup](https://github.com/revaturelabs/TrialoftheTitans/wiki/Site-Setup) ( Updated - Iteration X )
 
 ***
 

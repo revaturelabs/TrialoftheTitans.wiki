@@ -48,6 +48,8 @@ _Child Relations_
 |--------------------|-----------------  |---------------------|
 |Hero_Assessments__r | Hero_Assessment__c|	Assessment__c|
 
+***
+
 ## Certification (API Name: Certification__c)
 
 | Field Label        | API Name             | Data Type              | In Package |
@@ -61,6 +63,7 @@ _Child Relations_
 | User               | User__c              | Lookup(User)           |Core, TitanHub|
 | Verification Site  | Verification_Site__c | Text(60)               |Core, TitanHub|
 
+***
 
 ## Certification Exam (API Name: Certification_Exam__c)
 
@@ -74,6 +77,7 @@ _Child Relations_
 | Certifications__r  | Certification__c| Certification_Exam__c |
 | Exam_Topics__r     | Certification__c| Certification_Exam__c |
 
+***
 
 ## **Coding Assessment (API Name: Coding_Assessment__c)**
 
@@ -90,6 +94,7 @@ _Child Relationships_
 |--------------------     |-----------------        |---------------------|
 |Hero_Apex_Test_Results__r|Hero_Apex_Test_Result__c |Coding_Assessment__c |
 
+***
 
 ## **Cohort (API Name: Cohort__c)**
 
@@ -110,6 +115,8 @@ _Child Relations_
 |Project_Reviews__r  |	Project_Review__c|	Cohort__c|
 |QC_Interviews__r    |	QC_Interview__c|	Cohort__c|
 
+***
+
 ## **Cohort Week (API Name: Cohort_Week__c)**
 
 | Field Label        | API Name              | Data Type           | In Package  |
@@ -118,6 +125,7 @@ _Child Relations_
 | Cohort             | Cohort__c             | Lookup(Cohort__c)   | Core, HeroHub|
 | Winning Squad      | Winning_Squad__c      | Lookup(Squad__c)    | Core, HeroHub|
 
+***
 
 ## **Contact (API Name: Contact)**
 
@@ -134,9 +142,9 @@ _Child Relations_
 | Certifications__r  | Certification__c| Candidate__c |
 | Project_Reviews__r |Project_Review__c| Contact__c  |
 
+***
 
 ## **Curriculum (API Name: Curriculum__c)**
-
 
 | Field Label              | API Name        | Data Type     | In Package |
 |--------------------|-----------------------|---------------|------------|
@@ -152,6 +160,7 @@ _Child Relations_
 |Cohorts__r	    |Cohort__c	      |Curriculum__c|
 |Titans__r	    |Titan__c	      |Curriculum__c|
 
+***
 
 ## Education (API Name: Education__c)
 
@@ -166,6 +175,8 @@ _Child Relations_
 | Portfolio Status | Portfolio_Status__c| Picklist       |Core, HeroHub|
 | User             | User__c         | Lookup(User)      |Core |
 
+***
+
 ## Equivalency (API Name: Equivalency__c)
 _Dependent Package: Trainer_
 _Required In: Trainer_
@@ -178,6 +189,7 @@ _Required In: Trainer_
 | Skill Equivalency| Skill_Equivalency__c | Number(3,0)  | Core | 
 | User             | User__c         | Lookup            | Core |
 
+***
 
 ## **Exam (API Name: Exam__c)**
 
@@ -198,8 +210,9 @@ _Child Relations_
 |Next_Exam__r        |	Exam__c                 |Next_Exam__c |
 |Titans__r	     |  Titan__c                |First_Exam__c|
 
-## Exam Pool Assignment (API Name: Exam_Pool_Assignment__c)
+***
 
+## Exam Pool Assignment (API Name: Exam_Pool_Assignment__c)
 
 | Field Label      | API Name        | Data Type                   | In Package      |
 |------------------|-----------------|-----------------------------|-----------------|
@@ -208,6 +221,7 @@ _Child Relations_
 | Exam             |Exam__c          | Master-Detail(Exam Result)  | Core    |
 | Number To Pull   |Number_To_Pull__c| Number(18, 0)               | Core    |
 
+***
 
 ## Exam Question (API Name: Exam_Question__c)
 
@@ -240,6 +254,7 @@ _Child Relations_
 |Hero_Answers__r         | Hero_Answer__c         |Exam_Question__c     |
 |Question_Assignments__r | Question_Assignment__c |Exam_Question__c     |
 
+***
 
 ## Exam Result (API Name: Exam_Result__c)
 
@@ -263,7 +278,7 @@ _Child Relations_
 |--------------------|-----------------|---------------------|
 | Hero_Answers__r    |	Hero_Answer__c | Exam_Result__c      |
 
-
+***
 
 ## Exam Topic (API Name: Exam_Topic__c)
 
@@ -278,6 +293,8 @@ _Child Relations_
 |--------------------|-----------------|---------------------|
 | Titan_Topics__r    | Titan_Topic__c  | Exam_Topic__c       |
 
+***
+
 ## Experience (API Name: Experience__c)
 
 | Field Label      | API Name        | Data Type         | In Package |
@@ -288,6 +305,8 @@ _Child Relations_
 | Position         | Position__c     | Text(30),required |Core|
 | Start Date       | Start_Date__c   | Date,required     |Core|
 | User             | User__c         | Lookup(User)      |Core|
+
+***
 
 ## Feedback (API Name: Feedback__c)
 
@@ -305,8 +324,9 @@ _Child Relations_
 
 _Comment: Fluency labels two different fields - one is required; something to address._
 
-## Hero Answer (API Name: Hero_Answer__c)
+***
 
+## Hero Answer (API Name: Hero_Answer__c)
 
 | Field Label      | API Name        | Data Type       	           | In Package|
 |------------------|-----------------|-----------------------------|-----------|
@@ -316,6 +336,7 @@ _Comment: Fluency labels two different fields - one is required; something to ad
 | Exam Question    | Exam_Question__c| Master-Detail(Exam Question)| Core      |
 | Exam Result      | Exam_Result__c  | Master-Detail(Exam Result)  | Core      |  
 
+***
 
 ## **Hero Apex Test Result (API Name: Hero_Apex_Test_Result__c)**
 
@@ -325,6 +346,8 @@ _Comment: Fluency labels two different fields - one is required; something to ad
 |Coding Assessment         | Coding_Assessment__c|Master-Detail(Coding Assessment)|Core       |
 |Method Name               | Method_Name__c      | Text(100)                     | Core       |
 |Passed                    | Passed__c           | Checkbox,default false        | Core       |
+
+***
 
 ## Hero Assessment (API Name: Hero_Assessment__c)
 
@@ -336,6 +359,8 @@ _Comment: Fluency labels two different fields - one is required; something to ad
 | Notes                  | Notes__c        | Html                        | Core     |
 | Overall Score          | Overall_Score__c| Percent(3,2)                | Core     |
 
+***
+
 ## Job (API Name: Job__c)
 | Field Label      | API Name        | Data Type         | In Package |
 |------------------|-----------------|-------------------|------------|
@@ -344,6 +369,8 @@ _Comment: Fluency labels two different fields - one is required; something to ad
 
 _Comment:_
 _Job is a floating object. It has no children or parents other than the User object through system-generated fields. Its purpose and functionality needs to be addressed._
+
+***
 
 ## MI Question Pool (API Name: MI_Question_Pool__c)
 
@@ -362,9 +389,9 @@ _Child Relations_
 | Mock_Interview_Selves2__r | Mock_Interview_Self__c | MI_Question_Pool_Other__c |
 | Mock_Interview_Selves3__r | Mock_Interview_Self__c | MI_Question_Pool__c |
 
+***
 
 ## Mock Interview Self (API Name: Mock_Interview_Self__c)
-
 
 | Field Label             | API Name                     | Data Type                    | In Package |
 |-------------------------|------------------------------|------------------------------|------------|
@@ -384,6 +411,7 @@ _Child Relations_
 |--------------------|----------------------|---------------------| 
 | Feedbacks__r       | Feedback__c          | Mock_Interview_Self__c |
 
+***
 
 ## One on One (API Name: One_on_One__c)
 
@@ -402,6 +430,7 @@ _Child Relations_
 | Trainer           | Trainer__c           | Lookup(User)         |    Core |
 | Week              | Week__c              | Picklist,required    |    Core |
 
+***
 
 ## Project (API Name: Project__c)
 
@@ -419,6 +448,8 @@ _Child Relations_
 | Equivalencies__r   | Equivalency__c         | Project__c |
 | Project_Reviews__r | Project_Review__c      | Project__c |
 
+***
+
 ## Project Review (API Name: Project_Review__c)
 
 | Field Label      | API Name        | Data Type         | In Package |
@@ -428,6 +459,7 @@ _Child Relations_
 | Contact          | Contact__c      | Lookup(Contact)   | Core | 
 | Project          | Project__c      | Lookup(Project)   | Core |
 
+***
 
 ## **QC Flag (API Name: QC_Flag__c)**
 
@@ -439,6 +471,7 @@ _Child Relations_
 | QC Interview     | QC_Interview__c | Lookup(QC Interview)  | Core          |
 | Type             | Type__c         | Picklist              | Core          |
 
+***
 
 ## QC Interview (API Name: QC_Interview__c)
 
@@ -457,6 +490,8 @@ _Child Relations_
 | QC_Flags__r	        | QC_Flag__c           |QC_Interview__c    |
 | QC_Question_Answers__r|QC_Question_Answer__c |QC_Interview__c    |
 
+***
+
 ## QC Question (API Name: QC_Question__c)
 
 | Field Label            | API Name            | Data Type       	   | In Package      |
@@ -466,6 +501,7 @@ _Child Relations_
 | QC Question Deck       | QC_Question_Deck__c | Lookup(QC Question Deck)  | Core |
 | Question Body          | Question_Body__c    | TextArea(255)required     | Core |
 
+***
 
 ## QC Question Answer (API Name: QC_Question_Answer__c)
 
@@ -477,6 +513,8 @@ _Child Relations_
 | Hero Answer            | Hero_Answer__c  | LongTextArea                  | Core |
 | QC Interview           | QC_Interview__c | Master-Detail (QC Interview)  | Core |
 | Question               | Question__c     | TextArea(255)                 | Core |
+
+***
 
 ## QC Question Deck (API Name: QC_Question_Deck__c)
 
@@ -490,6 +528,7 @@ _Child Relationships_
 |--------------------|-----------------|---------------------| 
 |QC_Questions__r     |	QC_Question__c |QC_Question_Deck__c  |
 
+***
 
 ## Question Assignment (API Name: Question_Assignment__c)
 
@@ -500,6 +539,7 @@ _Child Relationships_
 | Exam Question    | Exam_Question__c    | Master-Detail(Exam Question) | Core |
 | Question Pool    | Question_Pool__c    | Master-Detail(Question Pool) | Core |
 
+***
 
 ## Question Flow Helper (API Name: Question_Flow_Helper__c)
 
@@ -511,6 +551,8 @@ _Child Relationships_
 _Comment:_ 
 Question Flow Helper is a floating object. It has no parent or child other than the User object through system fields.
 Its purpose and functionality needs to be addressed.
+
+***
 
 ## Question Pool (API Name: Question_Pool__c)
 
@@ -525,6 +567,7 @@ _Child Relations_
 |Exam_Pools__r           |Exam_Pool_Assignment__c   |Question_Pool__c     |
 |Question_Assignments__r | Question_Assignment__c | Question_Pool__c     |
 
+***
 
 ## Skill (API Name: Skill__c)
 
@@ -543,6 +586,8 @@ _Child Relations_
 |Question_Assignments__r | Question_Assignment__c      | Question_Pool__c|
 |Exam_Questions__r       | Exam_Question__c	       | Skill__c            |
 
+***
+
 ## Squad (API Name: Squad__c)
  
 | Field Label      | API Name     | Data Type          | In Package |
@@ -550,6 +595,8 @@ _Child Relations_
 | Squad Name       | Name         | Text(80)           |  |
 | Team             | Team__c      | Master-Detail(Team)| Core          |
 | Score            | Score__c     | Number(18,0)       | Core, HeroHub |
+
+***
 
 ## Team (API Name: Team__c)
  
@@ -567,6 +614,7 @@ _Child Relations_
 |--------------------|------------------------|---------------------| 
 | Squads__r          | Squad__c               | Team__c             |
 
+***
 
 ## Titan (API Name: Titan__c)            
 
@@ -588,12 +636,16 @@ _Child Relations_
 | Skills__r              | Skill__c              | Titan__c         |
 | Titan_Topics__r        | Titan_Topic__c        | Titan__c         |
 
+***
+
 ## Titan Topic (API Name: Titan_Topic__c)
 | Field Label      | API Name        | Data Type                     | In Package |
 |------------------|-----------------|-------------------------------|------------|
 | Titan Topic Name | Name            | Text(80) Auto Number,required |            |
 | Exam Topic       | Exam_Topic__c   | Master-Detail(Exam_Topic__c)  |   TitanHub |
 | Titan            | Titan__c        | Master-Detail(Titan__c)       |   TitanHub |
+
+***
 
 ## User (API Name: User)
 
@@ -609,6 +661,8 @@ _Child Relations_
 
 _Note: All other relationships that User has are through system-generated fields._ 
 
+***
+
 ## Video (API Name: Video__c)
 | Field Label         | API Name              | Data Type                | In Package |
 |------------------   |---------------------- | -------------------------|------------|
@@ -618,6 +672,8 @@ _Note: All other relationships that User has are through system-generated fields
 | YoutubeThumbnailLink| YoutubeThumbnailLink__c| Url,required            | TitanHub|
 | YoutubeVideoLink    | YoutubeVideoLink__c   | Url,required             | TitanHub|
 
+***
+
 ## Weekly Arete (API Name: Weekly_Arete__c)
 
 | Field Label      | API Name        | Data Type               | In Package   |
@@ -626,6 +682,8 @@ _Note: All other relationships that User has are through system-generated fields
 | Active Week      | Active_Week__c  | Checkbox,default true   |       HeroHub|
 | Arete Amount     | Arete_Amount__c | Number(16, 2)           |       HeroHub|
 | Weekly Arete Number| Weekly_Arete_Number__c| Master-Detail(Account)| HeroHub|
+
+***
 
 
 

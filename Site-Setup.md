@@ -1,4 +1,150 @@
-# Iteration 9 Update
+# Iteration X (New)
+Once you finish setting up your dev. environment, do the following instructions
+
+### Step 1. INSTALLING THE TRIALOFTHETITANSPACKAGE ONTO AN ORG
+<details>
+ <summary>Click to expand instructions!</summary>
+
+* Install the TrialofthetitansPackage using the command in VS Code  
+`sfdx force:package:install --package "TrialOfTheTitansPackage@0.1.0-5" --targetusername [name of your org's username]`  
+OR  
+* Go to your playground and go to settings by clicking your profile picture upper right  
+![image](https://user-images.githubusercontent.com/95701866/155044179-6ab505fa-dc04-43ba-98c9-268e3f9caaca.png)
+* Select `Install a Package` and enter the package id: `04t5f000000GsMdAAK` | Select ALL USERS 
+
+![image](https://user-images.githubusercontent.com/95701866/155044054-a744acf9-d054-4b2b-b47b-fe3482b2fdc4.png)  
+![image](https://user-images.githubusercontent.com/95701866/155044282-18271f45-be5e-4b08-a5b9-a628ecf7aae6.png)  
+
+</details>
+
+
+### Step 2. SETTING UP THE DIGITAL EXPERIENCE PART 1
+ <details>
+ <summary>Click to expand instructions!</summary>
+
+* Go to Quick Find -> Type `Digital Experiences` -> `Settings` -> Check `Allow using standard external profiles for self-registration, user creation, and login`    
+* Go to Quick Find -> Type `Digital Experiences` -> `All Sites` -> Make a new site using `New Button` -> Build your own ( Aura ) -> Enter any site name and url name  
+</details>
+
+### Step 3. DEPLOYING THE SUB-PACKAGES
+ <details>
+ <summary>Click to expand instructions!</summary>
+
+There are 4 other sub-packages that needs to be deployed to a playground or scratch org.  
+
+[ **ChartPackage, TitanHubPackage, HeroHubPackage, and ExamInterviewPackage** ]  
+**DEPLOY ALL SEPARATE SUB-PACKAGES AT THE SAME TIME**
+
+* If that doesn't work, deploy in the following order [ Chart -> ( Titan and Hero at the same time ) -> Exam Interview ]
+
+Right click the folder and select `sfdx deploy source to org`  
+![image](https://user-images.githubusercontent.com/95701866/155044736-d8f72eb2-c84f-419f-ad35-dfca41242446.png)
+</details>
+
+### Step 3.5 DEPLOY THESE UPDATED COMPONENTS SINCE THE MAIN PACKAGE USES OUTDATED VERSIONS IN ITS PACKAGE VERSION 
+ <details>
+ <summary>Click to expand instructions!</summary>
+
+Reasons:  
+* The TrialOfTheTitanspackage has the outdated aura component named `HeroResultPage` for the experience builder site  
+* Extra fields were added on the Exam_Question__c object during Iteration-X with its ExamInterview Package  
+
+**DEPLOY THE FOLLOWING THREE COMPONENTS MANUALLY **
+
+_Right click the folder and select sfdx deploy source to org_  
+
+1. TrialoftheTitansPackage\main\default -> \aura -> \HeroResultPage 
+1. TrialoftheTitansPackage\main\default -> \globalValueSets 
+1. TrialoftheTitansPackage\main\default -> \objects -> Exam_Question__c  
+</details>
+
+### Step 4. SETTING UP A COMMUNITY USER FOR THE EXPERIENCE SITE
+ <details>
+ <summary>Click to expand instructions!</summary>
+
+* Go to Quick Find -> Type in `User` -> Click on the User under `Full Name` Category that is assigned `System Administrator` -> Click on `Edit` -> Assign `The Man` as the role  
+
+* Click on the App Launcher ( the 3 x 3 dots on the upper left )  
+
+* Type in `Accounts` in the search box  
+
+* Create an Account using the `new` button on the upper right  
+
+* Only enter the `Account Name` field with an unique name ( Example: John Smith ) -> Save    
+
+* Click on the Account you created under the `Account Name` field [It's the one in blue text]  
+![image](https://user-images.githubusercontent.com/95701866/155047779-20494b03-eaf6-4aa8-a8e2-888b5063a4b9.png)
+ 
+
+* Create a new contact using the `New Contact` button  
+
+* Make sure the `First Name` and `Last Name` fields match the `Account Name` you created earlier -> Save
+
+* Click on the Contact under the bolded Contacts [It's the one in blue text and underlined]    
+![image](https://user-images.githubusercontent.com/95701866/155047451-4d4e6dc4-eb0a-4736-9063-b4c4383a2ff8.png)
+
+* Left click drop-down carrot that is on the upper right -> Enable `Customer User`  
+![image](https://user-images.githubusercontent.com/95701866/155047592-f5485960-71b4-4432-b3af-9dc9f91821de.png)
+
+* Under the `E-mail` field, input an e-mail that works    
+
+* Set User License as `Customer Community` -> Set Profile as `Customer Community User` 
+
+* Add `Hero - Exam Page, Hero Hub, and Titans Page Permissions` to Selected Permission Sets  
+![image](https://user-images.githubusercontent.com/95701866/155050830-2d603722-9309-40d7-bfc4-567d06a44a2e.png)
+
+</details>
+
+### Step 5. SETTING UP THE DIGITAL EXPERIENCE PART 2
+ <details>
+ <summary>Click to expand instructions!</summary>
+
+* IF YOU DO NOT SEE HeroResultPage on the Theme layout component | TrialoftheTitansPackage\main\default -> \aura -> \HeroResultPage | DEPLOY THIS COMPONENT MANUALLY  
+
+* Quick Find -> CSP Trusted Sites -> `New Trusted Site` -> `Trusted Site Name`: Discord | `Trusted Site Url`: https://cdn.discordapp.com -> Check all values in CSP Directives
+
+* Add another trusted sites -> `New Trusted Site` -> `Trusted Site Name`: Rescloud | `Trusted Site Url`: https://res.cloudinary.com -> Check all values in CSP Directives
+****
+* Quick Find -> `Digit Experiences` -> `All Sites` -> `Builder` 
+
+* Click the Gear on the upper left 
+![image](https://user-images.githubusercontent.com/95701866/155053562-22536a97-4651-46c7-b929-36cb743e5388.png)
+ -> `Theme` -> `Configure` -> `New Theme Layout` -> Example: `Theme Hub` as the Name | Select `HeroResultPage` as the Theme Layout Component  
+![image](https://user-images.githubusercontent.com/95701866/155053295-d6980e36-4037-4ea4-ab95-b8965cdff764.png)
+
+* Click the Gear near the `Home` title 
+![image](https://user-images.githubusercontent.com/95701866/155053718-68c855aa-1a66-49a0-ae4d-f481d0a1a8b9.png)
+
+* Go near Layout and Enable `Override the default theme layout for this page` and select the theme you named earlier
+![image](https://user-images.githubusercontent.com/95701866/155053904-c9cb3e8a-0c03-48a6-99cc-1d2eca667df1.png)
+
+* Click the Home Title on the upper left -> Click ` + New Page ` -> Standard Page -> New Blank Page -> 1 full-width column -> Enter `Name` as Titan Hub and `API Name` as Titan_Hub -> Drag the component named `titanHubPage`
+
+* Click the Titan Hub on the upper left -> Click ` + New Page ` -> Standard Page -> New Blank Page -> 1 full-width column -> Enter `Name` as Exam Interview and `API Name` as Exam_Interview -> Drag the component named `lwcExamInterview`
+
+</details>
+
+### Step 6. TO LOGIN TO YOUR EXPERIENCE SITE
+ <details>
+ <summary>Click to expand instructions!</summary>
+
+* Search `Contacts` in App Launcher on upper left ( the 3x3 dots )  
+
+* Click on the Contact that you created in Step 4
+
+* Click on the dropdown menu carrot and select `Login as Community User`
+
+* Your experience site will load up as the logged in user
+
+</details>
+
+
+#  Previous Iterations
+<details>
+
+<summary>Click Me!</summary>
+
+# Deprecated Iteration 9 Update
 
 * Before Pushing to a scratch org create an experience cloud website. Then you can push all packages to org. DO NOT CHANGE PACKAGE ORDER.
 * After push go to TrialoftheTitansPackage\aura\HeroResultPage.cmp and uncomment all the code present.
@@ -99,3 +245,6 @@ Step 2: (Can be done in any order and any can be skipped, though all must be don
  - Setup [Oracle hub](https://github.com/revaturelabs/TrialoftheTitans/wiki/Setting-up-Trainer-hub)
  - Setup [Mock Interviews](https://github.com/revaturelabs/TrialoftheTitans/wiki/Setting-up-mock-interview)
  - Setup [Code Assesments](https://github.com/revaturelabs/TrialoftheTitans/wiki/Setting-up-code-assessment)
+
+***
+<details/>

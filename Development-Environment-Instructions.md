@@ -4,6 +4,8 @@
 These steps of instructions **DOES NOT** use scratch orgs at all. Packages and components are deployed directly into the Salesforce Org
 using Visual Studio Code and Salesforce Expansion Pack.  
 
+READ BELOW in the previous iteration for development in scratch orgs
+
 Step 1: Clone the repository by entering command below into your terminal, then open TrialoftheTitans in VS Code
 - `git clone https://github.com/revaturelabs/TrialoftheTitans`  
 

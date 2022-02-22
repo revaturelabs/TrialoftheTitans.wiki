@@ -22,8 +22,3 @@
 │ &nbsp; ├<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Documentation"><kbd>Exam Interview Package</kbd></a><br>
 ├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Archive"><kbd>Archive</kbd></a>  
 
-
-
-
-https://github.com/revaturelabs/TrialoftheTitans/wiki
-

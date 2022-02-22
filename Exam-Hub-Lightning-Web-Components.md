@@ -18,6 +18,7 @@ Quick Access
 * ✔️[lwcExamTimer controller](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#lwcExamTimer-controller)
 * ✔️[lwcGiftImport](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#gift-import)
 * ✔️[lwcMarkForReview](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#lwcMarkForReview)
+* ✔️[lwcQuestion](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#lwcQuestion)
 * ✔️[lwcQuestionFlag](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#lwcQuestionFlag)
 * ✔️[lwcSldsModal controller](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#lwcSldsModal-controller)
 * ❌[MatchingQuestionType](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#matchingquestiontype)
@@ -31,6 +32,37 @@ Quick Access
 * ❌[TrueFalseQuestion](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#truefalsequestion)
 
 ***
+
+### lwcQuestion
+Description:
+* Implements a lightning-layout to display a question, provide answer input, and  dispatch an answer to the question.
+
+Variables/properties:
+* @api parameter: 
+  * question
+    * Takes data from a Question__c record and stores the data for display
+
+* @track dynamic: 
+  * answer
+    * An internal representation of the inputted answer to the question
+  * displayAnswerGiven
+    * A string representation of answer for display
+
+Internal variables/properties:
+* display Booleans (if one is true, the rest are false): 
+  * displayTextarea, displayRadioGroup, displayInput, displayCheckboxGroup, displayComboBox
+    * These Booleans determine which lightning input component is used to display the question. The method used to set one to true also sets the other ones to false ensuring only one type is displayed at a time.
+
+* Arrays for display: 
+  * optionsForComboBox, radioCheckboxGroupComboBoxOptions_, answersForComboBox
+    * These arrays are used to show the different options to select from for an answer.
+
+* Object for display:  
+  * comboBoxAnswersProvided
+    * This object allows display of match label-to-choice type questions.
+
+***
+
 ### lwcExamOverview
 Description:
 * This component displays a button for each question in the exam, tracks the state of each question and also jumps to the question that's clicked on

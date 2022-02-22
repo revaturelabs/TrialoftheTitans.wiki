@@ -151,6 +151,13 @@ _Right click the folder and select sfdx deploy source to org_
 
 </details>
 
+### Step 7. ENTER TEST DATA
+ <details>
+ <summary>Click to expand instructions!</summary>
+
+* Read the deprecated iteration 6 for test data 
+
+</details>
 
 #  Previous Iterations
 <details>

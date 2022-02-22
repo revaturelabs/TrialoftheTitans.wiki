@@ -16,6 +16,7 @@ Quick Access
 * ✔️[lwcExamResultsPoolPage](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#lwcexamresultspoolpage)
 * ✔️[lwcExamTimer controller](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#lwcExamTimer-controller)
 * ✔️[lwcGiftImport](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#gift-import)
+* ✔️[lwcQuestionFlag](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#lwcQuestionFlag)
 * ✔️[lwcSldsModal controller](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#lwcSldsModal-controller)
 * ❌[MatchingQuestionType](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#matchingquestiontype)
 * ❌[MultiMultipleChoicesQuestion](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#multimultiplechoicesquestion)
@@ -29,6 +30,47 @@ Quick Access
 
 
 ***
+
+### lwcQuestionFlag
+Flags question for trainer review, and marks it in the exam overview
+    - brings up modal to have the test taker select catagory and leave notes
+    before sending to apex class to mark question. 
+    - Itteration 8 also wanted to use sub catagory, however due to them not 
+    showing it in the presentation I assume it was not working. 
+    I did not include it due to time constraints (Relatively easy add)
+
+    Variables:
+    maxNotesLength: max length of notes
+    categoryValue: Current value of the catagory list. used to pass into apex to set object field
+    categoryList: full lists of the global value set for the category list
+    flagNotes: Notes to be passed into apex to set text area on object
+    recordId: ID of the current question. 
+    flagInProgress: boolean used to track state of object. When recordId is false this will show error when button is clicked
+    submitted: Depracated
+    noteState: Depracated
+    submittedState: Depracated
+    objectInfo: used to pull picklist fields to be assigned to a list to be used in the combobox
+     
+    
+classes
+    -Question Flag update
+    -APEX class to update the question's IsFlagged, Flag Notes, and the Flag_Category__c. 
+
+Fields needed on the Exam question object for functionality
+    Field Label    IsFlagged     ------checkbox
+    API Name    IsFlagged__c
+
+    Field Label    Flag Notes  -------Text Area
+    API Name    Flag_Notes__c
+    
+    Field Label    Flag Category-------picklist
+    API Name    Flag_Category__c
+
+    Flag category has a global picklist for these values
+        Formatting
+        Missing Info
+        Outdated
+        Text
 
 ### lwcExamTimer controller
 

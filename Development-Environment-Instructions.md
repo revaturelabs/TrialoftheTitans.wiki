@@ -1,7 +1,7 @@
 ***
 # Iteration X (New)
 
-These steps of instructions **DOES NOT** use scratch orgs at all. Packages and components are deployed directly into the Salesforce Org
+These steps of instructions **DO NOT** use scratch orgs at all. Packages and components are deployed directly into the Salesforce Org
 using Visual Studio Code and Salesforce Expansion Pack.  
 
 _**READ BELOW in the previous iteration for development in scratch orgs**_

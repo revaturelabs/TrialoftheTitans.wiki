@@ -1,5 +1,5 @@
 ***
-# Iteration X (New)
+# Iteration X (Read Note)
 
 ## Trainer Hub (Oracle Hub) & Cohort Page Component Documentation
 ## Trainer Hub (Oracle Hub) & Cohort Page Aura Component Documentation

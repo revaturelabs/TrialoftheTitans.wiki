@@ -16,6 +16,7 @@ Quick Access
 * ✔️[lwcExamResultsPoolPage](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#lwcexamresultspoolpage)
 * ✔️[lwcExamTimer controller](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#lwcExamTimer-controller)
 * ✔️[lwcGiftImport](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#gift-import)
+* ✔️[lwcMarkForReview](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#lwcMarkForReview)
 * ✔️[lwcQuestionFlag](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#lwcQuestionFlag)
 * ✔️[lwcSldsModal controller](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#lwcSldsModal-controller)
 * ❌[MatchingQuestionType](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#matchingquestiontype)
@@ -27,6 +28,18 @@ Quick Access
 * ✔️[ResultItem cmp](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#resultitem-cmp)
 * ❌[ShortAnswerTypeQuestion](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#shortanswertypequestion)
 * ❌[TrueFalseQuestion](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#truefalsequestion)
+
+***
+
+### lwcMarkForReview
+Description:
+* This component displays a button to mark the question for reviewing. This button fires an event to lwcExamInterview component. The question will be marked and the question number color listed will be changed.
+
+Variables: 
+* none
+
+Methods: 
+* handleClick - method used to handle the button click and fire the event.
 
 ***
 

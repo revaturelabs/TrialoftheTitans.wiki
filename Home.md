@@ -68,4 +68,4 @@
   * [Exam Hub Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Documentation) ( Updated - Iteration X )
 
 ***
-###  <p align="center">[Archive](https://github.com/revaturelabs/TrialoftheTitans/wiki/Archive)</p>
+#  <p align="center">[Archive](https://github.com/revaturelabs/TrialoftheTitans/wiki/Archive)</p>

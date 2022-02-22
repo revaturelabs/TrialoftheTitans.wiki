@@ -1,5 +1,5 @@
 ***
-# Iteration X (New)
+# Iteration X (Read Note)
 
 ## QC Hub & Interview LWC Component Documentation
 * ## [Lightning Web Components](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Lightning-Web-Components)

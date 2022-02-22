@@ -34,6 +34,10 @@
         - List renders in order of Exam Result Status : Unassigned, Assigned, Completed (color-coded)
         - Hover effect to emphasize, with an on-click to navigate to desired Exam
 
+## Titan Hub Aura Component Documentation
+   * HeroResultsPage (Modification done for Hero Hub Package)
+        - Exposed HeroResultPage.cmp on the Experience site for it to be configured as a theme on the HeroHub page.
+
 ## Titan Hub Apex Class Documentation
    * **ExamTriggerHelper** _(Iteration 10)_
         - Helper Class to ExamTrigger

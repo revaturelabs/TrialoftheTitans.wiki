@@ -11,8 +11,6 @@
 ***
 
 ## General Documentation
-### Sitewide Progress
-* [ Where are we at, what is next on the list ] 
 
 ### Data Modeling/Relationships
 * [Data Model](https://github.com/revaturelabs/TrialoftheTitans/wiki/Data-Model) ( Updated - Iteration X )
@@ -47,7 +45,7 @@
 ***
 
 ## Package Overview
-  ### Package Documentation
+
   ### Trial of the Titans Package
   * [QC Hub + Interview Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/QC-Hub-and-Interview-Documentation) - **Iteration 6**
   * [Trainer Hub + Cohort Page Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Trainer-Hub-(Oracle-Hub)-and-Cohort-Page-Documentation)   - **Iteration 6**

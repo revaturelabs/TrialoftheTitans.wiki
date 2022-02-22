@@ -1,7 +1,7 @@
 [**TRIAL OF THE TITANS** ](https://github.com/revaturelabs/TrialoftheTitans/wiki)
 
 ├─<kbd>Installation Instructions</kbd></a><br>
-│ &nbsp; ├<kbd>Site Setup</kbd><br>
+│ &nbsp; ├<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Site-Setup"><kbd>Site Setup</kbd><br>
 ├─<kbd>General Documentation</kbd><br>
 │ &nbsp; ├<kbd>Data Modeling/relationships</kbd><br>
 │ &nbsp; &nbsp; &nbsp; &nbsp; ├<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Data-Model"><kbd>Data Model</kbd></a><br>

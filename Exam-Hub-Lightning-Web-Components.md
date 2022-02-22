@@ -28,11 +28,10 @@ Quick Access
 * ❌[ShortAnswerTypeQuestion](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#shortanswertypequestion)
 * ❌[TrueFalseQuestion](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#truefalsequestion)
 
-
 ***
 
 ### lwcQuestionFlag
-Description: 
+Description:
 * Flags question for trainer review, and marks it in the exam overview.
 * Brings up modal to have the test taker select category and leave notes before sending to apex class to mark question. 
 * (Note*: Iteration 8 also wanted to use sub category, however due to them not showing it in their presentation it was assumed it was not functional. Therefore, it was not included in this component due to time constraints, but it's a relatively easy add.)
@@ -48,7 +47,7 @@ Variables:
 * noteState: Depracated
 * submittedState: Depracated
 * objectInfo: used to pull picklist fields to be assigned to a list to be used in the combobox
-     
+
 Classes:
 * Question Flag update
   * APEX class to update the question's IsFlagged, Flag Notes, and the Flag_Category__c. 
@@ -67,22 +66,18 @@ Flag category has a global picklist for these values:
 * Outdated
 * Text
 
-### lwcExamTimer controller
+***
 
+### lwcExamTimer controller
 Variables:
 * examTimeLimit: The time limit (in minutes) passed from parent component.
-
 * timeLeft: The countdown timer that displays the remaining time.
-
 * countDownDate: The date and time when the count down will be done.
-
 * timeIntervalInstance: The 1 second interval to update timeLeft.
 
 Methods:
 * connectedCallback: When component inserted into DOM, call start method after 1 second delay to allow variables time to load.
-
-* start: Starts the countdown timer.
-	Using a 1 second interval:
+* start: Starts the countdown timer using a 1 second interval:
    1. Get the current time.
    2. Find the difference between countDownDate and current time.
    3. Calculate the time remaining in hours, minutes and seconds.
@@ -90,8 +85,8 @@ Methods:
    5. Check if timer is done, dispatch event to parent.
 
 ***
-### lwcSldsModal controller
 
+### lwcSldsModal controller
 Variables:
 * isModalOpen: Used to track whether the modal is open(true) or closed(false), closed by default.
 
@@ -106,21 +101,17 @@ Following variables are passed by parent component:
 
 Methods:
 * showModal: Sets the isModalOpen property to true, indicating that the Modal is Open.
-
 * closeModal: Sets the isModalOpen property to false, indicating that the Modal is Closed.
-
 * handleSubmitClick: Sends an event to parent component when show modal button is clicked and shows the modal.
-
 * handleConfirmClick: Sends an event to parent component when confirm button is clicked and hides the modal.
-
 * get modalClas: Compute the CSS classes of the Modal(popup) based on the value of isModalOpen property.
-
 * modalBackdropClass: Compute the CSS classes of the Modal Backdrop(grey overlay) based on the value of isModalOpen property.
 
 ***
 
 ### GIFT Import
-Description: Used to import files in GIFT format to create exam questions in the database. The questions are linked to a titan that is selected before importing the GIFT formatted text file. 
+Description: 
+* Used to import files in GIFT format to create exam questions in the database. The questions are linked to a titan that is selected before importing the GIFT formatted text file. 
 
 Functions:
 * connectedCallback() - Uses the AuraGIFTImportController to get the values from Salesforce for the Titan and Technology picklists.
@@ -140,7 +131,8 @@ Notes:
 ***
 
 ### Exam Creation ⚠️
-Description: Create Exams and creating exam pools assignment to assign questions pools to exam.
+Description: 
+* Create Exams and creating exam pools assignment to assign questions pools to exam.
 
 Attributes:
 * searchKeyword (String) - User search bar string.
@@ -173,7 +165,10 @@ Helper Methods:
 ***
 
 ### QuestionTableCmp
-Description: The components will display table of question records and will allow users to add questions to the existing pools.
+Description: 
+* The components will display table of question records and will allow users to add questions to the existing pools.
+
+Variables:
 * enableToast : Boolean variable to display toast or not, enableToast=True should work in Lightning Experience.
 * mydata : Variable to receive the question list from QuestionTableApexCotroller.
 * pools : Variable to receive the pool list from QuestionTableApexCotroller.
@@ -186,7 +181,7 @@ Description: The components will display table of question records and will allo
 * isLastPage : Boolean variable indicate whether the question table is on the last page.
 * dataSize : Tracks the number of results on the page
 
-Controller Methods:
+Methods:
 * connctedCallback : Sets up initial search of the exams as well as settings maxNum and minNum based on those results
 * searchQues : Calls the apex controller imperatively to return the questions matching the search
 * pool : Wires the GetPool to the apex controller to retrieve the potential pools you can add
@@ -201,8 +196,12 @@ Controller Methods:
 ***
 
 ### PoolTableCmp
-Description: Similar to QuestionTableCmp. But instead adding question to the pool, PoolTableCmp will allow user to remove question from the pool
+
+Description: 
+* Similar to QuestionTableCmp. But instead adding question to the pool, PoolTableCmp will allow user to remove question from the pool
 and display list of questions belong to that pool.
+
+Variables:
 * enableToast (Boolean) : Boolean variable to display toast or not, enableToast=True should work in Lightning Experience.
 * mydata (object) : variable to receive the question list from PoolTableApexCotroller.
 * pools (object) : variable to receive the pool list from PoolTableApexCotroller.
@@ -234,7 +233,8 @@ Helper Methods:
 ***
 
 ### HeroResultPage
-Description: Wrapper component for the `HeroResults` and `ExamResultsPoolPage` bundles. It will also retrieve titans and associated exams related to a user.
+Description: 
+* Wrapper component for the `HeroResults` and `ExamResultsPoolPage` bundles. It will also retrieve titans and associated exams related to a user.
 
 Attributes:
 * examListPanel - return value from the apex class that holds the exams taken.
@@ -268,12 +268,14 @@ Controller Methods:
 ***
 
 ### ResultItem cmp
+Description:
 * Lightning record view form to display the fields, this component was put in the hero results page component.
 
 ***
 
 ### HeroResultPageController
-Description: Apex Controller for HeroResultPage.
+Description: 
+* Apex Controller for HeroResultPage.
 
 Methods:
 * getResultList - Returns `List<Exam_Result__c>` related to the user. *Account__r.Name is hardcoded*
@@ -286,8 +288,8 @@ Code Coverage: 100%
 ***
 
 ### Exam Interview
-Updated: Iteration X
-Description: Allows the Hero to take the Exam. Holder component for each type of Question
+Description: 
+* Allows the Hero to take the Exam. Holder component for each type of Question
 
 Variables:
 * examName: The name of the exam used in the exam details header
@@ -367,8 +369,8 @@ Helper Methods:
 ***
 
 ### MatchingQuestionType
-
-Description: Component for Matching Type of Question on Exams
+Description: 
+* Component for Matching Type of Question on Exams
 
 Attributes:
 * question(Exam_Question__c) - Holds the question object received from the Exam Interview component
@@ -383,9 +385,11 @@ Controller Method:
 Helper Method:
 * loadHelper : Loads the Matching Component with the answers and sets the relevant attributes for the questions.
 
-### NumericalQuestionType
+***
 
-Description: Component for Numerical Type of Question on Exams
+### NumericalQuestionType
+Description: 
+* Component for Numerical Type of Question on Exams
 
 Attributes:
 * question(Exam_Question__c) - Holds the question object received from the Exam Interview component
@@ -396,8 +400,8 @@ Attributes:
 ***
 
 ### MultiMultipleChoicesQuestion
-
-Description: Component for Multiple Choice with Multiple Answers Type of Question on Exams
+Description: 
+* Component for Multiple Choice with Multiple Answers Type of Question on Exams
 
 Attributes:
 * question(Exam_Question__c) - Holds the question object received from the Exam Interview component
@@ -415,8 +419,8 @@ Helper Method:
 ***
 
 ### MultipleChoicesQuestion
-
-Description: Component for Multiple Choice with Multiple Answers Type of Question on Exams
+Description:
+* Component for Multiple Choice with Multiple Answers Type of Question on Exams
 
 Attributes:
 * answerChoice - Holds the answer the user selected.
@@ -432,8 +436,8 @@ Controller Method:
 ***
 
 ### TrueFalseQuestion
-
-Description: Component for True-False Type of Question on Exams
+Description:
+* Component for True-False Type of Question on Exams
 
 Attributes:
 * question(Exam_Question__c) - Holds the question object received from the Exam Interview component
@@ -451,28 +455,28 @@ Helper Method:
 ***
 
 ### ShortAnswerTypeQuestion
-
-Description: Component for Short Answer Type of Question on Exams
+Description:
+* Component for Short Answer Type of Question on Exams
 
 Attributes:
-
 * ShortQuestion(String) - Holds the question text related to the question that is sent to component
 * ShortAnswer(String) - Holds the correct answer for the question
 
 ***
 
 ### EssayTypeQuestion
-Description: Component for Essay Type of Question on Exams
+Description: 
+* Component for Essay Type of Question on Exams
 
 Attributes:
-
 * EssayQuestion(String) - Holds the question text related to the question that is sent to component
 * EssayAnswer(String) - Holds the correct answer for the question
 
 ***
 
 ### lwcExamResultsPoolPage
-Description: This component calculates the percentage of questions answered correctly for each question pool (not question) from the exam results and displays it.
+Description: 
+* This component calculates the percentage of questions answered correctly for each question pool (not question) from the exam results and displays it.
 
 Parameters:
 * recordId - If this page is within the Exam results tab, it should work fine, otherwise you should pass an ID to either recordID or examResultId (I don't actually know, examResultId is assigned the value of recordID which is gathered from the parent via @api)
@@ -494,7 +498,6 @@ To view the component you must add to your org:
 ***
 
 # Notes
-
 **NOTE:**  EDITED BY CHRIS DIRKSWAGER Iteration 6 >> Changed documentation direction, see testing/conversion coverage.
     
 **Note:** if the name doesn't have lwc in front of it, it's possible the documentation was not updated

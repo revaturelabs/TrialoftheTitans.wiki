@@ -10,9 +10,9 @@ KEY:
 Quick Access
 * ✔️[EssayTypeQuestion](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#essaytypequestion)
 * ❌[Exam Creation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#exam-creation)
-* ✔️[Exam Interview](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#exam-interview)
 * ❌[HeroResultPage](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#heroresultpage)
 * ❌[HeroResultPageController](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#heroresultpagecontroller) - Slightly differen't
+* ✔️[lwcExamInterview](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#lwcExamInterview)
 * ✔️[lwcExamOverview](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#lwcExamOverview)
 * ✔️[lwcExamResultsPoolPage](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#lwcexamresultspoolpage)
 * ✔️[lwcExamTimer controller](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Lightning-Web-Components#lwcExamTimer-controller)
@@ -132,19 +132,25 @@ Description:
 * This component displays a countdown timer for the exam based off of the default time limit field on the exam.
 
 Variables:
-* examTimeLimit: The time limit (in minutes) passed from parent component.
-* timeLeft: The countdown timer that displays the remaining time.
-* countDownDate: The date and time when the count down will be done.
-* timeIntervalInstance: The 1 second interval to update timeLeft.
+* examTimeLimit 
+  * The time limit (in minutes) passed from parent component.
+* timeLeft
+  * The countdown timer that displays the remaining time.
+* countDownDate 
+  * The date and time when the count down will be done.
+* timeIntervalInstance
+  * The 1 second interval to update timeLeft.
 
 Methods:
-* connectedCallback: When component inserted into DOM, call start method after 1 second delay to allow variables time to load.
-* start: Starts the countdown timer using a 1 second interval:
-   1. Get the current time.
-   2. Find the difference between countDownDate and current time.
-   3. Calculate the time remaining in hours, minutes and seconds.
-   4. Update timeLeft.
-   5. Check if timer is done, dispatch event to parent.
+* connectedCallback 
+  * When component inserted into DOM, call start method after 1 second delay to allow variables time to load.
+* start
+  * Starts the countdown timer using a 1 second interval:
+    1. Get the current time.
+    2. Find the difference between countDownDate and current time.
+    3. Calculate the time remaining in hours, minutes and seconds.
+    4. Update timeLeft.
+    5. Check if timer is done, dispatch event to parent.
 
 ***
 
@@ -153,24 +159,38 @@ Description:
 * This component is a confirmation modal that is used to submit the exam. It opens a modal on a button click that has a title, confirmation message and buttons for cancel and confirm.
 
 Variables:
-* isModalOpen: Used to track whether the modal is open(true) or closed(false), closed by default.
+* isModalOpen
+  * Used to track whether the modal is open(true) or closed(false), closed by default.
 
 Following variables are passed by parent component:
-* showButtonText: Label of the show modal button.
-* closeButtonText: Alternate text of the close button (X at top right of modal).
-* modalHeader: The header/title of the modal.
-* modalContent: The body/content of the modal.
-* confirmButtonLabel: Label of the confirm modal button.
-* closeButtonLabel: Label of the close modal button.
-* showButtonDisabled: Disables the show modal button when true, clickable otherwise.
+* showButtonText
+  * Label of the show modal button.
+* closeButtonText
+  * Alternate text of the close button (X at top right of modal).
+* modalHeader
+  * The header/title of the modal.
+* modalContent
+  * The body/content of the modal.
+* confirmButtonLabel
+  * Label of the confirm modal button.
+* closeButtonLabel
+  * Label of the close modal button.
+* showButtonDisabled
+  * Disables the show modal button when true, clickable otherwise.
 
 Methods:
-* showModal: Sets the isModalOpen property to true, indicating that the Modal is Open.
-* closeModal: Sets the isModalOpen property to false, indicating that the Modal is Closed.
-* handleSubmitClick: Sends an event to parent component when show modal button is clicked and shows the modal.
-* handleConfirmClick: Sends an event to parent component when confirm button is clicked and hides the modal.
-* get modalClas: Compute the CSS classes of the Modal(popup) based on the value of isModalOpen property.
-* modalBackdropClass: Compute the CSS classes of the Modal Backdrop(grey overlay) based on the value of isModalOpen property.
+* showModal
+  * Sets the isModalOpen property to true, indicating that the Modal is Open.
+* closeModal
+  * Sets the isModalOpen property to false, indicating that the Modal is Closed.
+* handleSubmitClick
+  * Sends an event to parent component when show modal button is clicked and shows the modal.
+* handleConfirmClick
+  * Sends an event to parent component when confirm button is clicked and hides the modal.
+* get modalClas
+  * Compute the CSS classes of the Modal(popup) based on the value of isModalOpen property.
+* modalBackdropClass
+  * Compute the CSS classes of the Modal Backdrop(grey overlay) based on the value of isModalOpen property.
 
 ***
 
@@ -352,7 +372,7 @@ Code Coverage: 100%
 
 ***
 
-### Exam Interview
+### lwcExamInterview
 Description: 
 * Allows the Hero to take the Exam. Holder component for each type of Question
 
@@ -438,7 +458,7 @@ Description:
 * Component for Matching Type of Question on Exams
 
 Attributes:
-* question(Exam_Question__c) - Holds the question object received from the Exam Interview component
+* question(Exam_Question__c) - Holds the question object received from the lwcExamInterview component
 * options(String[]) - Holds all of the options to match against to the answers
 * answers(String[]) - Holds each of the answers to match with the options
 * questionPrompt(String) - Holds the question text related to the question that is sent to component
@@ -457,7 +477,7 @@ Description:
 * Component for Numerical Type of Question on Exams
 
 Attributes:
-* question(Exam_Question__c) - Holds the question object received from the Exam Interview component
+* question(Exam_Question__c) - Holds the question object received from the lwcExamInterview component
 * answer(String) - Holds the correct answer for the question
 * questionPrompt(String) - Holds the question text related to the question that is sent to component
 * heroAnswer(Hero_Answer__c) - Holds the Hero’s answer to the question being answered. More functionality needed. _**Explained in the Future Iterations**_.
@@ -469,7 +489,7 @@ Description:
 * Component for Multiple Choice with Multiple Answers Type of Question on Exams
 
 Attributes:
-* question(Exam_Question__c) - Holds the question object received from the Exam Interview component
+* question(Exam_Question__c) - Holds the question object received from the lwcExamInterview component
 * questionPrompt(String) - Holds the question text related to the question that is sent to component
 * correctAnswer(String[]) - Holds the correct answer for the question
 * checkGroupOptions(String[]) - Holds the values for the choices for the question
@@ -505,7 +525,7 @@ Description:
 * Component for True-False Type of Question on Exams
 
 Attributes:
-* question(Exam_Question__c) - Holds the question object received from the Exam Interview component
+* question(Exam_Question__c) - Holds the question object received from the lwcExamInterview component
 * questionPrompt(String) - Holds the question text related to the question that is sent to component
 * correctAnswer(String[]) - Holds the correct answer for the question
 * options(List) - Holds the choices for the question

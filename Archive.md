@@ -41,6 +41,6 @@
 * [Hero Page Set up](https://github.com/revaturelabs/TrialoftheTitans/wiki/Setting-up-the-code-assessment-Hero-Page)
 * [Trial of the Titans Page Set Up](https://github.com/revaturelabs/TrialoftheTitans/wiki/Setting-up-the-code-assessment-Trial-Of-The-Titans-Page)
 * [Oracle Page Set Up](https://github.com/revaturelabs/TrialoftheTitans/wiki/Setting-up-the-code-assessment-Oracle-Page)
-( [Trainer Hub Set Up](https://github.com/revaturelabs/TrialoftheTitans/wiki/Setting-up-Trainer-hub)
+* [Trainer Hub Set Up](https://github.com/revaturelabs/TrialoftheTitans/wiki/Setting-up-Trainer-hub)
 * [Page Set Up](https://github.com/revaturelabs/TrialoftheTitans/wiki/Setting-up-the-required-setup)
 * [Default User Set Up](https://github.com/revaturelabs/TrialoftheTitans/wiki/Setting-up-default-user-for-experience-cloud-site)

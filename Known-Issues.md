@@ -4,7 +4,10 @@
 ## Exam Interview
 * Confetti may overwork computer.
 * Submitting the exam only works for assigned exams.
-* Completed Exams & Submitting Exams should lead to result page
+* Completed Exams & Submitting Exams should lead to result page.
+
+## Titan
+* Titan path should be expanded to include challenges and other QC features
 
 ## Data Model
 1. Junction box between Titan and Exam.

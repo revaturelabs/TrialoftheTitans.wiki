@@ -2,9 +2,9 @@
 # Iteration X (New)
 
 ## Exam Interview
-* Confetti may overwork computer
-* Submitting the exam only works for assigned exams
-
+* Confetti may overwork computer.
+* Submitting the exam only works for assigned exams.
+* Completed Exams & Submitting Exams should lead to result page
 
 ## Data Model
 1. Junction box between Titan and Exam.

@@ -368,7 +368,7 @@ _Comment: Fluency labels two different fields - one is required; something to ad
 | User             | User__c         | Text(18)required  | Core |      
 
 _Comment:_
-_Job is a floating object. It has no children or parents other than the User object through system-generated fields. Its purpose and functionality needs to be addressed._
+_Job is a floating object. It has no children or parents other than the User object through system fields. Its purpose and functionality needs to be addressed._
 
 ***
 
@@ -398,13 +398,13 @@ _Child Relations_
 | ID                      | Name                         | Text(80),AutoNumber,required |            |
 | AccountName             | AccountName__c               | Formula, Text                | Core       |
 | Account                 | Account__c                   | Lookup(Account)              | Core       |
-| Cohort                  | Cohort__c                    | Formula, Text                | Core |
-| MI Question Pool        | MI_Question_Pool__c          | Lookup(MI_Question_Pool__c)  | Core |
-| MI Question Pool Other  | MI_Question_Pool_Other__c    | Lookup(MI_Question_Pool__c)  | Core |
-| MI Question Pool Soft Skill | MI_Question_Pool_Soft_Skill__c |Lookup(MI_Question_Pool__c) | Core |
-| MI Question Pool Tech Skill | MI_Question_Pool_Tech_Skill__c |Lookup(MI_Question_Pool__c) | Core |
-| Public                  | Public__c                    | Checkbox,default false           | Core |
-| Video                   | Video__c                     | Htlml                            | Core |
+| Cohort                  | Cohort__c                    | Formula, Text                | Core       |
+| MI Question Pool        | MI_Question_Pool__c          | Lookup(MI Question Pool)     | Core       |
+| MI Question Pool Other  | MI_Question_Pool_Other__c    | Lookup(MI Question Pool)     | Core       |
+| MI Question Pool Soft Skill |MI_Question_Pool_Soft_Skill |Lookup(MI Question Pool     | Core       |
+| MI Question Pool Tech Skill |MI_Question_Pool_Tech_Skill |Lookup(MI Question Pool)    | Core       |
+| Public                  | Public__c                    | Checkbox,default false       | Core       |
+| Video                   | Video__c                     | Html                         | Core       |
 
 _Child Relations_
 | Relationship Name  |      Object          | Field               |

@@ -5,7 +5,7 @@
 ├─<kbd>General Documentation</kbd><br>
 │ &nbsp; ├<kbd>Data Modeling/Relationships</kbd><br>
 │ &nbsp; &nbsp; &nbsp; &nbsp; ├<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Data-Model"><kbd>Data Model</kbd></a><br>
-│ &nbsp; &nbsp; &nbsp; &nbsp; ├<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Draft:-Custom-Objects-by-Package------Fields-and-Relationships "><kbd>Custom Objects & Fields</kbd></a><br> 
+│ &nbsp; &nbsp; &nbsp; &nbsp; ├<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Custom-Objects-by-Package------Fields-and-Relationships"><kbd>Custom Objects & Fields</kbd></a><br> 
 │ &nbsp; ├<kbd>Issues & Suggestions</kbd><br>
 │ &nbsp; &nbsp; &nbsp; &nbsp; ├<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Known-Issues"><kbd>Known Issues</kbd></a><br>
 │ &nbsp; ├<kbd>Dependency Chart</kbd><br>

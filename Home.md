@@ -20,7 +20,7 @@
 * [Known Issues](https://github.com/revaturelabs/TrialoftheTitans/wiki/Known-Issues) ( Updated - Iteration X )
 
 ### Dependency Chart
-* [Dependency Chart](https://github.com/revaturelabs/TrialoftheTitans/wiki/Dependency-Chart) - **Iteration 6** (Not uptodate)
+* [Dependency Chart](https://github.com/revaturelabs/TrialoftheTitans/wiki/Dependency-Chart) - **Iteration 6** (Not up-to-date)
 
 ***
 

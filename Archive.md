@@ -30,7 +30,7 @@
 
 ***
 
-### Other
+### Data Model
 
 * [Entity Relationship Diagram](https://github.com/revaturelabs/TrialoftheTitans/wiki/Entity-Relationship-Diagram)
 * [Package Object + Fields](https://github.com/revaturelabs/TrialoftheTitans/wiki/Package---Objects-&-Fields)

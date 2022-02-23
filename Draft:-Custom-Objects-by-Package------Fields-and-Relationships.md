@@ -245,8 +245,8 @@ _Child Relations_
 | isFlagged              | isFlagged__c              | Checkbox            | Core          |
 
 _Comments:_
-1. Question Type is not a required field and has no set default value.
-2. Missing Word?  is a required field, unchecked by default. It is listed as an inactive option of the Question Type picklist. This could be a misplaced field. It could mean a "fill-in-the-blank" question type.
+1. Question Type is not a required field and has no set default value. It should be a required field.
+2. Missing Word?  is a required field, unchecked by default. It is listed as an inactive option of the Question Type picklist. This might just be a misplaced field. It could mean "fill-in-the-blank" question type.
 
 _Child Relations_
 | Relationship Name      |  Object                | Field               |

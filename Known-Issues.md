@@ -6,7 +6,7 @@
 * Submitting the exam only works for assigned exams.
 * Completed Exams & Submitting Exams should lead to result page.
 
-## Titan
+## Titan Hub
 * Titan path should be expanded to include challenges and other QC features
 
 ## Data Model

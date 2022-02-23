@@ -64,7 +64,8 @@ _Right click the folder and select sfdx deploy source to org_
 1. TrialoftheTitansPackage\main\default -> \objects -> Exam_Question__c.tab-meta.xml 
 1. TrialoftheTitansPackage\main\default -> \classes -> SetTFOptions_Helper.tab-meta.xml 
 1. TrialoftheTitansPackage\main\default -> \trigger -> SetTFOptions.tab-meta.xml 
- 
+1. TrialoftheTitans/TrialoftheTitansPackage/main/default/tabs/Video__c.tab-meta.xml
+1. TrialoftheTitans\TitanHubPackage\main\default\objects\Video__c\fields
 </details>
 
 ### Step 4. SETTING UP A COMMUNITY USER FOR THE EXPERIENCE SITE

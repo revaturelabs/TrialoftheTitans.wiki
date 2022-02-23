@@ -10,7 +10,7 @@
 * Titan path should be expanded to include challenges and other QC features
 
 ## Data Model
-1. Junction box between Titan and Exam.
+1. Junction box between Titan and Exam objects.
 ![Data Model Suggestion](https://user-images.githubusercontent.com/95704756/154524129-3d8ebea4-25b1-4e89-98b6-3e01c8f70417.png)
 
 ![](https://github.com/revaturelabs/TrialoftheTitans/issues/455#issue-1147264541)

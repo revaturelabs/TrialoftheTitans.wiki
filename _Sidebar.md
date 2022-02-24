@@ -8,7 +8,7 @@
 │ &nbsp; &nbsp; &nbsp; &nbsp; ├<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Custom-Objects-by-Package------Fields-and-Relationships"><kbd>Custom Objects & Fields</kbd></a><br> 
 │ &nbsp; ├<kbd>Issues & Suggestions</kbd><br>
 │ &nbsp; &nbsp; &nbsp; &nbsp; ├<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Known-Issues"><kbd>Known Issues</kbd></a><br>
-│ &nbsp; &nbsp; &nbsp; &nbsp; ├<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Known-Data-Model-Issues-and-Suggestions"><kbd>Known Data Model Issues and Suggestions</kbd></a><br>
+│ &nbsp; &nbsp; &nbsp; &nbsp; ├<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Known-Data-Model-Issues-and-Suggestions"><kbd>Data Model Issues & Suggestions</kbd></a><br>
 │ &nbsp; ├<kbd>Dependency Chart</kbd><br>
 ├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki#resources"><kbd>Resources</kbd></a><br>
 ├─<kbd>Package Overview</kbd><br>

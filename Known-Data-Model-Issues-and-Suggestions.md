@@ -1,3 +1,5 @@
+# Iteration X (New)
+
 ### Account Record Types
 According to the README.md documentation on the main repository, there are five user types (hence, record types):
    1. Hero (Learner)
@@ -16,6 +18,7 @@ Add the other record types but prioritize Trainer and Management record types be
 _**Figure for Curriculum and Titan objects discussed below.**_
 ![](https://github.com/acg7552442/images/blob/main/schema%20-%20curric%20skll%20titan%20acct%20cohort.png)
 
+***
 
 ### Curriculum Object
 *Current state: 
@@ -35,6 +38,8 @@ _**Figure for Curriculum and Titan objects discussed below.**_
 2. Put a junction box between Curriculum and Skill, defining the assignment of a skills set to each Curriculum instance.  Put another junction box between Curriculum and Titan that gives the assignment of a subset of the Curriculum's skills set to the Titan. 
 
 3. Junction Curriculum with Project or Titan with Project. Final projects that integrate content and skills from the totality of Titans in the associated curriculum may be defined in the Curriculum object. Smaller projects may have better association with Titan. These are issues to further analyze. Nonetheless the junction boxes connecting to Project have to exist.
+
+***
 
 ### Titan Object
 *Current state: 
@@ -56,11 +61,14 @@ Giving Titan control over Exam facilitates revisions to exam grouping, sharing, 
 
 3.Because Titan exams assess content and skills learned by Hero, junction Titan with Video/Lecture Notes and junction Skill with Video/Lecture Notes. Titan must control the grouping/sequencing of videos and lecture notes. Again, this can be done with a junction box.
 
+***
+
 ### Floating Objects
 These objects are not related to anything but the User object and only through system fields. 
 1. Job object
 1. Question Flow Helper object
 
+***
 
 ### Optional Field/s that should be required
 Exam Question object has an optional picklist field, Question Type, with no set default value. This field should always have a value.

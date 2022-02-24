@@ -32,12 +32,9 @@ _**Figure for Curriculum and Titan objects discussed below.**_
 *Suggestions for the Curriculum Object:
 1. Put a junction box between Curriculum and Titan to function as the Curriculum's mapping from Required Titan to the Requiring Titan. This allows multiple prerequisites per Titan and Titan sharing between Curricula. A Titan without prerequisites maps to Null. 
 
-2. Curriculum must define the set of skills to be developed in the learners. Titans then execute the curriculum based on the skills. Put a junction box between Curriculum and Skill, defining the assignment of a skills set to each Curriculum instance.  Put another junction box between Curriculum and Titan that gives the assignment of a subset of the Curriculum's skills set to the Titan. 
+2. Put a junction box between Curriculum and Skill, defining the assignment of a skills set to each Curriculum instance.  Put another junction box between Curriculum and Titan that gives the assignment of a subset of the Curriculum's skills set to the Titan. 
 
 3. Junction Curriculum with Project or Titan with Project. Final projects that integrate content and skills from the totality of Titans in the associated curriculum may be defined in the Curriculum object. Smaller projects may have better association with Titan. These are issues to further analyze. Nonetheless the junction boxes connecting to Project have to exist.
-
-By letting Curriculum explicitly define what its skills and content are, the junction boxes will facilitate revisions of curricula by curriculum-builders - the trainers and management.  
-
 
 ### Titan Object
 *Current state: 

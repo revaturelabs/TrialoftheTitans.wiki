@@ -18,7 +18,7 @@
 
 ### Issues & Suggestions
 * [Known Issues](https://github.com/revaturelabs/TrialoftheTitans/wiki/Known-Issues) ( Updated - Iteration X )
-* [Data Model Issues & Suggestions](https://github.com/revaturelabs/TrialoftheTitans/wiki/Known-Data-Model-Issues-and-Suggestions) (Updated - Iteration X)
+* [Data Model Issues & Suggestions](https://github.com/revaturelabs/TrialoftheTitans/wiki/Known-Data-Model-Issues-and-Suggestions) ( Updated - Iteration X )
 
 ### Dependency Chart
 * [Dependency Chart](https://github.com/revaturelabs/TrialoftheTitans/wiki/Dependency-Chart) - **Iteration 6** (Not up-to-date)

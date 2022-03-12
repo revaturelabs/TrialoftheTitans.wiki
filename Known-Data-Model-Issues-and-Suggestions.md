@@ -33,7 +33,7 @@ _**Figure for Curriculum and Titan objects discussed below.**_
 ![](https://github.com/acg7552442/images/blob/main/titan%20trees.png)
 
 *Suggestions for the Curriculum Object:
-1. Put a junction box between Curriculum and Titan to function as the Curriculum's mapping from Required Titan to the Requiring Titan. This allows multiple prerequisites per Titan and Titan sharing between Curricula. A Titan without prerequisites has no pre-image. 
+1. Put a junction box between Curriculum and Titan to function as the Curriculum's mapping from Required Titan to the Requiring Titan. This allows multiple prerequisites per Titan and Titan sharing between Curricula. A Titan without prerequisites has no pre-image; i.e., no Titan maps to it.
 
 2. Put a junction box between Curriculum and Skill, defining the assignment of a skills set to each Curriculum instance.  Put another junction box between Curriculum and Titan that gives the assignment of a subset of the Curriculum's skills set to the Titan. 
 

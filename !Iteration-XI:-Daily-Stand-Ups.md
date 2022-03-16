@@ -1,4 +1,4 @@
-# 2022.03.16
+**# 2022.03.16**
 
 ## COHORT: GENERAL STAND-UP
 
@@ -15,9 +15,9 @@ Got Approval to start work (with edits)
   </td></tr>    
 </table>
 
-# 2022.03.17
+**# 2022.03.17**
 
-## TEAM PORTFOLIO HUB:
+**## TEAM: PORTFOLIO HUB**
  
 ### Gabe
 <table style="margin-left: auto; margin-right: auto;">
@@ -110,7 +110,7 @@ Got Approval to start work (with edits)
   </td></tr>    
 </table>
 
-## TEAM TESTING AND REPORTING:
+**## TEAM: TESTING AND REPORTING**
 
 ### Matthew
 <table style="margin-left: auto; margin-right: auto;">
@@ -177,7 +177,7 @@ Got Approval to start work (with edits)
   </td></tr>    
 </table>
 
-## TEAM EXAM REACTIVITY, MODAL, AND QA PROCESS
+**## TEAM: EXAM REACTIVITY, MODAL, AND QA PROCESS**
 
 ### Eli
 <table style="margin-left: auto; margin-right: auto;">

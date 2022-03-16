@@ -4,7 +4,8 @@
 
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    Prepped for meeting w/Harvey, Mountain and Mushfiqus prepped wireframe
+    Prepped for meeting w/Harvey, Mountain and Mushfiqus prepped wireframe<br>
+Got Approval to start work (with edits)
   </td>       
   <tr><td>doing </td><td>
     Create teams, meeting w/Harvey, go over meeting details

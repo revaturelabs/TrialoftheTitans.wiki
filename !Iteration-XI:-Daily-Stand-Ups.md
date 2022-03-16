@@ -1,6 +1,8 @@
 # 2022.03.16
 
-### Name
+## TEAM PORTFOLIO HUB:
+ 
+### Gabe
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
     What was done
@@ -13,7 +15,7 @@
   </td></tr>    
 </table>
 
-### Name
+### Mohammad
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
     What was done
@@ -26,7 +28,7 @@
   </td></tr>    
 </table>
 
-### Name
+### Gabriela
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
     What was done
@@ -39,7 +41,7 @@
   </td></tr>    
 </table>
 
-### Name
+### Drew
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
     What was done
@@ -52,7 +54,7 @@
   </td></tr>    
 </table>
 
-### Name
+### Sean
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
     What was done
@@ -65,7 +67,7 @@
   </td></tr>    
 </table>
 
-### Name
+### David
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
     What was done
@@ -78,7 +80,7 @@
   </td></tr>    
 </table>
 
-### Name
+### Mountain
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
     What was done
@@ -91,7 +93,9 @@
   </td></tr>    
 </table>
 
-### Name
+## TEAM TESTING AND REPORTING:
+
+### Matthew
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
     What was done
@@ -104,7 +108,7 @@
   </td></tr>    
 </table>
 
-### Name
+### Michael
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
     What was done
@@ -117,7 +121,7 @@
   </td></tr>    
 </table>
 
-### Name
+### Luz
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
     What was done
@@ -130,7 +134,7 @@
   </td></tr>    
 </table>
 
-### Name
+### Marty
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
     What was done
@@ -143,7 +147,7 @@
   </td></tr>    
 </table>
 
-### Name
+### Whitney
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
     What was done
@@ -156,7 +160,9 @@
   </td></tr>    
 </table>
 
-### Name
+## TEAM EXAM REACTIVITY, MODAL, AND QA PROCESS
+
+### Eli
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
     What was done
@@ -169,7 +175,7 @@
   </td></tr>    
 </table>
 
-### Name
+### Mushfiqus
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
     What was done
@@ -182,7 +188,7 @@
   </td></tr>    
 </table>
 
-### Name
+### Patrick
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
     What was done
@@ -195,7 +201,7 @@
   </td></tr>    
 </table>
 
-### Name
+### Michael Siri
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
     What was done

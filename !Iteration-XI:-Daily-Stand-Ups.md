@@ -17,7 +17,7 @@ Got Approval to start work (with edits)
 
 **# 2022.03.17**
 
-**## TEAM: PORTFOLIO HUB**
+## **TEAM: PORTFOLIO HUB**
  
 ### Gabe
 <table style="margin-left: auto; margin-right: auto;">

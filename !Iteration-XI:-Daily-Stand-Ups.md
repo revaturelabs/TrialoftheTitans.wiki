@@ -93,70 +93,72 @@
   </td></tr>    
 </table>
 
+
+
 ## TEAM: TESTING AND REPORTING
 
 ### Matthew
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    What was done
+    PD1 Study / Project work / Portfolio
   </td>       
   <tr><td>doing </td><td>
-    What will be done today
+    PD1 Study / Project work
   </td>   
   <tr><td>blockers</td><td>
-    Were there blockers
+    None
   </td></tr>    
 </table>
 
 ### Michael Scott
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    What was done
+    Exploring code/data model for P3, PD1 Study
   </td>       
   <tr><td>doing </td><td>
-    What will be done today
+    PD1 Study, P3 package development
   </td>   
   <tr><td>blockers</td><td>
-    Were there blockers
+    None
   </td></tr>    
 </table>
 
 ### Luz
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    What was done
+    PD1 Study, P3 Team Workflow
   </td>       
   <tr><td>doing </td><td>
-    What will be done today
+    PD1 Study, P3 work
   </td>   
   <tr><td>blockers</td><td>
-    Were there blockers
+    None
   </td></tr>    
 </table>
 
 ### Marty
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    What was done
+    PD1 Study, Project Workflow
   </td>       
   <tr><td>doing </td><td>
-    What will be done today
+    Package based dev, PD1 Study
   </td>   
   <tr><td>blockers</td><td>
-    Were there blockers
+    None
   </td></tr>    
 </table>
 
 ### Whitney
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    What was done
+    Project familiarization, PD1 Study, portfolio, Apex Testing Training
   </td>       
   <tr><td>doing </td><td>
-    What will be done today
+    Project familization, PD1 study, P3
   </td>   
   <tr><td>blockers</td><td>
-    Were there blockers
+    None
   </td></tr>    
 </table>
 

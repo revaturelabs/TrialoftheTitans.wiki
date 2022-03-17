@@ -22,91 +22,91 @@ Got Approval to start work (with edits)
 ### Gabe
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    What was done
+    Studied for PD1, looked through features and added user stories to kanban
   </td>       
   <tr><td>doing </td><td>
-    What will be done today
+    Choose feature and begin HTML and JS implementation
   </td>   
   <tr><td>blockers</td><td>
-    Were there blockers
+    Getting LWc to work on local dev server
   </td></tr>    
 </table>
 
 ### Mohammad
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    What was done
+    Found out how to break up each component
   </td>       
   <tr><td>doing </td><td>
-    What will be done today
+    Figure out which feature I want to tackle
   </td>   
   <tr><td>blockers</td><td>
-    Were there blockers
+    None
   </td></tr>    
 </table>
 
 ### Gabriela
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    What was done
+    Went through the wireframe and got more familiar with the portfolio; studied for PD1
   </td>       
   <tr><td>doing </td><td>
-    What will be done today
+    Take second PD1 exam attempt. Decide who takes which feature - looking to do the "About Me" cmp
   </td>   
   <tr><td>blockers</td><td>
-    Were there blockers
+    None
   </td></tr>    
 </table>
 
 ### Drew
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    What was done
+    Added to the backlog; Honors and Awards Sections, studying for PD1
   </td>       
   <tr><td>doing </td><td>
-    What will be done today
+    Start digging into the project and choose feature
   </td>   
   <tr><td>blockers</td><td>
-    Were there blockers
+    PBD
   </td></tr>    
 </table>
 
 ### Sean
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    What was done
+    Worked on the info card at the top of the page
   </td>       
   <tr><td>doing </td><td>
-    What will be done today
+    Continue working on implementing info card and find new feature
   </td>   
   <tr><td>blockers</td><td>
-    Were there blockers
+    None
   </td></tr>    
 </table>
 
 ### David
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    What was done
+    Studied for PD1, looked at the data model and found the portfolio ERD
   </td>       
   <tr><td>doing </td><td>
-    What will be done today
+    Continue to study for PD1, choose feature to work on.
   </td>   
   <tr><td>blockers</td><td>
-    Were there blockers
+    None
   </td></tr>    
 </table>
 
 ### Mountain
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    What was done
+    Tried to get the progress bar to work with SLDS
   </td>       
   <tr><td>doing </td><td>
-    What will be done today
+    Clone the appropriate branch and get SLDS to work
   </td>   
   <tr><td>blockers</td><td>
-    Were there blockers
+    None
   </td></tr>    
 </table>
 

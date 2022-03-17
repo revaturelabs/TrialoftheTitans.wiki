@@ -1,20 +1,3 @@
-# 2022.03.16
-
-## COHORT: GENERAL STAND-UP
-
-<table style="margin-left: auto; margin-right: auto;">
-  <tr><td>did</td><td>
-    Prepped for meeting w/Harvey, Mountain and Mushfiqus prepped wireframe<br>
-Got Approval to start work (with edits)
-  </td>       
-  <tr><td>doing </td><td>
-    Create teams, meeting w/Harvey, go over meeting details
-  </td>   
-  <tr><td>blockers</td><td>
-    No blockers
-  </td></tr>    
-</table>
-
 # 2022.03.17
 
 ## TEAM: PORTFOLIO HUB
@@ -228,5 +211,22 @@ Got Approval to start work (with edits)
   </td>   
   <tr><td>blockers</td><td>
     Were there blockers
+  </td></tr>    
+</table>
+
+# 2022.03.16
+
+## COHORT: GENERAL STAND-UP
+
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Prepped for meeting w/Harvey, Mountain and Mushfiqus prepped wireframe<br>
+Got Approval to start work (with edits)
+  </td>       
+  <tr><td>doing </td><td>
+    Create teams, meeting w/Harvey, go over meeting details
+  </td>   
+  <tr><td>blockers</td><td>
+    No blockers
   </td></tr>    
 </table>

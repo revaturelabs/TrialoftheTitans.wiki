@@ -165,52 +165,52 @@
 ### Eli
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    What was done
+    Setting up site on scratch org, getting everyone setup w/their data
   </td>       
   <tr><td>doing </td><td>
-    What will be done today
+    Learning P3 ins and outs
   </td>   
   <tr><td>blockers</td><td>
-    Were there blockers
+    No blockers
   </td></tr>    
 </table>
 
 ### Mushfiqus
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    What was done
+    Setting up site on scratch org, getting everyone setup w/their data
   </td>       
   <tr><td>doing </td><td>
-    What will be done today
+    Learning P3 ins and outs
   </td>   
   <tr><td>blockers</td><td>
-    Were there blockers
+    No blockers
   </td></tr>    
 </table>
 
 ### Patrick
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    What was done
+    Setting up site on scratch org, getting everyone setup w/their data
   </td>       
   <tr><td>doing </td><td>
-    What will be done today
+    Learning P3 ins and outs
   </td>   
   <tr><td>blockers</td><td>
-    Were there blockers
+    No blockers
   </td></tr>    
 </table>
 
 ### Michael Siri
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    What was done
+    Setting up site on scratch org, getting everyone setup w/their data
   </td>       
   <tr><td>doing </td><td>
-    What will be done today
+    Learning P3 ins and outs
   </td>   
   <tr><td>blockers</td><td>
-    Were there blockers
+    No blockers
   </td></tr>    
 </table>
 

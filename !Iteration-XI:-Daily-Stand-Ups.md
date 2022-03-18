@@ -170,7 +170,7 @@
     Cloned It X1 Website, PD1 Practice Exam, worked on package, data factory merge
   </td>       
   <tr><td>doing </td><td>
-    What will be done today
+    Working on P3, PD1 Practice Exam
   </td>   
   <tr><td>blockers</td><td>
     None

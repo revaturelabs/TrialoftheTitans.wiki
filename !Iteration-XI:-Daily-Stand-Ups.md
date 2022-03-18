@@ -167,52 +167,52 @@
 ### Eli
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    Setting up site on scratch org, getting everyone setup w/their data
+    Cloned It X1 Website, PD1 Practice Exam, worked on package, data factory merge
   </td>       
   <tr><td>doing </td><td>
-    Learning P3 ins and outs
+    What will be done today
   </td>   
   <tr><td>blockers</td><td>
-    No blockers
+    None
   </td></tr>    
 </table>
 
 ### Mushfiqus
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    Setting up site on scratch org, getting everyone setup w/their data
+    Cloned It X1 Website, PD1 Practice Exam
   </td>       
   <tr><td>doing </td><td>
-    Learning P3 ins and outs
+    Working on P3, PD1 Practice Exam
   </td>   
   <tr><td>blockers</td><td>
-    No blockers
+    None
   </td></tr>    
 </table>
 
 ### Patrick
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    Setting up site on scratch org, getting everyone setup w/their data
+    Cloned It X1 Website, PD1 Practice Exam
   </td>       
   <tr><td>doing </td><td>
-    Learning P3 ins and outs
+    Working on P3, PD1 Practice Exam
   </td>   
   <tr><td>blockers</td><td>
-    No blockers
+    None
   </td></tr>    
 </table>
 
 ### Michael Siri
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    Setting up site on scratch org, getting everyone setup w/their data
+    Cloned It X1 Website, PD1 Practice Exam
   </td>       
   <tr><td>doing </td><td>
-    Learning P3 ins and outs
+    Working on P3, PD1 Practice Exam
   </td>   
   <tr><td>blockers</td><td>
-    No blockers
+    None
   </td></tr>    
 </table>
 

@@ -100,10 +100,10 @@
 ### Matthew
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    DataFactory, Portfolio Submission
+    PD1, Project stuff
   </td>       
   <tr><td>doing </td><td>
-    PD1 Study, DataFactory
+    AFS Interview, Panel Attempt 1
   </td>   
   <tr><td>blockers</td><td>
     None
@@ -126,10 +126,10 @@
 ### Luz
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    PD1 Study, P3 setup, ADM Study/Practice Test
+    PD1 Attempt, P3
   </td>       
   <tr><td>doing </td><td>
-    PD1 Study, P3 work
+    P3, Panel Attempt 1, ADM study
   </td>   
   <tr><td>blockers</td><td>
     None
@@ -139,10 +139,10 @@
 ### Marty
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    Package based dev, PD1 Study, P3 devlopment environment documentation
+    PD1 Attempt, PD1 Study, Accenture Research
   </td>       
   <tr><td>doing </td><td>
-    Continued P3 documentation work, PD1 study
+    Panel Attempt 1, AFS Interview, P3
   </td>   
   <tr><td>blockers</td><td>
     None
@@ -152,16 +152,14 @@
 ### Whitney
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    Project familization, PD1 study, P3
+    PD1 Attempt
   </td>       
   <tr><td>doing </td><td>
-    PD1 Study, P3 setup
+    P3 Work, Panel attempt 1
   </td>   
   <tr><td>blockers</td><td>
     None
-  </td></tr>    
-</table>
-
+  </td></tr>  
 ## TEAM: EXAM REACTIVITY, MODAL, AND QA PROCESS
 
 ### Eli

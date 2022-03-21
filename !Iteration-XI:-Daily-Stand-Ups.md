@@ -5,23 +5,23 @@
 ### Gabe
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    Studied for PD1, looked through features and added user stories to kanban
+   Studied for PD1 and took it over weekend.
   </td>       
   <tr><td>doing </td><td>
-    Choose feature and begin HTML and JS implementation
+    Do the Panel and continue working on Skill Matrix.
   </td>   
   <tr><td>blockers</td><td>
-    Getting LWc to work on local dev server
+    None
   </td></tr>    
 </table>
 
 ### Mohammad
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    Found out how to break up each component
+    Studied for PD1 and took it over the weekend.
   </td>       
   <tr><td>doing </td><td>
-    Figure out which feature I want to tackle
+    Work on Panel and then add more functionality and styling to component.
   </td>   
   <tr><td>blockers</td><td>
     None
@@ -31,10 +31,10 @@
 ### Gabriela
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    Went through the wireframe and got more familiar with the portfolio; studied for PD1
+    Studied for PD1 and took it this weekend.
   </td>       
   <tr><td>doing </td><td>
-    Take second PD1 exam attempt. Decide who takes which feature - looking to do the "About Me" cmp
+    Work on Panel and then add functionality to About Me component.
   </td>   
   <tr><td>blockers</td><td>
     None
@@ -44,23 +44,23 @@
 ### Drew
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    Added to the backlog; Honors and Awards Sections, studying for PD1
+    Did the PD1 and studied for AFS interview.
   </td>       
   <tr><td>doing </td><td>
-    Start digging into the project and choose feature
+    Do the Panel and AFS interview and then work on feature.
   </td>   
   <tr><td>blockers</td><td>
-    PBD
+    None
   </td></tr>    
 </table>
 
 ### Sean
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    Worked on the info card at the top of the page
+    Found out more details about the data model, took PD1, finished the info header.
   </td>       
   <tr><td>doing </td><td>
-    Continue working on implementing info card and find new feature
+    Continue working on working on small reusable components Experience/Ed. 
   </td>   
   <tr><td>blockers</td><td>
     None
@@ -70,10 +70,10 @@
 ### David
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    Studied for PD1, looked at the data model and found the portfolio ERD
+   Studied for PD1 and took it over weekend.
   </td>       
   <tr><td>doing </td><td>
-    Continue to study for PD1, choose feature to work on.
+    Work on the feature of saving the portfolio and bringing up correct information when clicked.
   </td>   
   <tr><td>blockers</td><td>
     None
@@ -83,10 +83,10 @@
 ### Mountain
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    Tried to get the progress bar to work with SLDS
+    Studied for PD1, added progress bar for each skill.
   </td>       
   <tr><td>doing </td><td>
-    Clone the appropriate branch and get SLDS to work
+    Take the PD1, take the Panel, update feature to communicate between components.
   </td>   
   <tr><td>blockers</td><td>
     None
@@ -222,23 +222,23 @@
 ### Gabe
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    Studied for PD1, looked through features and added user stories to kanban
+    Worked on component added record forms and some functionality.
   </td>       
   <tr><td>doing </td><td>
-    Choose feature and begin HTML and JS implementation
+    Study for PD1 and solidify the component.
   </td>   
   <tr><td>blockers</td><td>
-    Getting LWc to work on local dev server
+    None
   </td></tr>    
 </table>
 
 ### Mohammad
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    Found out how to break up each component
+    Studied for PD1, worked on component styling.
   </td>       
   <tr><td>doing </td><td>
-    Figure out which feature I want to tackle
+     Add some functionality to component + study for PD1.
   </td>   
   <tr><td>blockers</td><td>
     None
@@ -248,10 +248,9 @@
 ### Gabriela
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    Went through the wireframe and got more familiar with the portfolio; studied for PD1
-  </td>       
+    Worked on component, created skeleton but has no functionality.  </td>       
   <tr><td>doing </td><td>
-    Take second PD1 exam attempt. Decide who takes which feature - looking to do the "About Me" cmp
+    Study for PD1.
   </td>   
   <tr><td>blockers</td><td>
     None
@@ -261,23 +260,23 @@
 ### Drew
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    Added to the backlog; Honors and Awards Sections, studying for PD1
+    Mostly studying for PD1, submitting portfolio.
   </td>       
   <tr><td>doing </td><td>
-    Start digging into the project and choose feature
+    More studying and trying to get component looking good.
   </td>   
   <tr><td>blockers</td><td>
-    PBD
+    None
   </td></tr>    
 </table>
 
 ### Sean
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    Worked on the info card at the top of the page
+   Worked on Hero component: main focus to mock up data. Fighting with LWS OSS.
   </td>       
   <tr><td>doing </td><td>
-    Continue working on implementing info card and find new feature
+    Finish the hero (info) component.
   </td>   
   <tr><td>blockers</td><td>
     None
@@ -287,10 +286,10 @@
 ### David
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    Studied for PD1, looked at the data model and found the portfolio ERD
+    Studied for PD1.
   </td>       
   <tr><td>doing </td><td>
-    Continue to study for PD1, choose feature to work on.
+    Study for PD1 all day for exam tomorrow morning.
   </td>   
   <tr><td>blockers</td><td>
     None

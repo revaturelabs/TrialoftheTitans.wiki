@@ -192,10 +192,10 @@
 ### Patrick
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-PD1 Study, exam
+    PD1 Study, exam
   </td>       
   <tr><td>doing </td><td>
-    Interview this morning (went well), P3 Put data in orgs, figure color and make reactive
+    Good interview this morning, P3 Put data in orgs, figure color and make reactive
   </td>   
   <tr><td>blockers</td><td>
     None

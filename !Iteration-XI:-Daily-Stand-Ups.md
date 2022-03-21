@@ -160,28 +160,29 @@
   <tr><td>blockers</td><td>
     None
   </td></tr>  
+
 ## TEAM: EXAM REACTIVITY, MODAL, AND QA PROCESS
 
 ### Eli
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    Cloned It X1 Website, PD1 Practice Exam, worked on package, data factory merge
+    PD1 Study, exam
   </td>       
   <tr><td>doing </td><td>
-    Working on P3, PD1 Practice Exam
+    Panel, P3 Put data in orgs, figure color and make reactive
   </td>   
   <tr><td>blockers</td><td>
-    None
+    ADHD
   </td></tr>    
 </table>
 
 ### Mushfiqus
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    Cloned It X1 Website, PD1 Practice Exam
+    PD1 Study, exam
   </td>       
   <tr><td>doing </td><td>
-    Working on P3, PD1 Practice Exam
+    Panel, P3 Put data in orgs, figure color and make reactive
   </td>   
   <tr><td>blockers</td><td>
     None
@@ -191,10 +192,10 @@
 ### Patrick
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    Cloned It X1 Website, PD1 Practice Exam
+PD1 Study, exam
   </td>       
   <tr><td>doing </td><td>
-    Working on P3, PD1 Practice Exam
+    Interview this morning (went well), P3 Put data in orgs, figure color and make reactive
   </td>   
   <tr><td>blockers</td><td>
     None
@@ -204,10 +205,10 @@
 ### Michael Siri
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    Cloned It X1 Website, PD1 Practice Exam
+    PD1 Study, exam
   </td>       
   <tr><td>doing </td><td>
-    Working on P3, PD1 Practice Exam
+    Panel, P3 Put data in orgs, figure color and make reactive
   </td>   
   <tr><td>blockers</td><td>
     None

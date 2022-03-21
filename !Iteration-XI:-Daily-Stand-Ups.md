@@ -162,6 +162,7 @@
   </td></tr>  
 
 ## TEAM: EXAM REACTIVITY, MODAL, AND QA PROCESS
+
 ### Eli
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
@@ -169,12 +170,12 @@
   </td>       
   <tr><td>doing </td><td>
     Panel, P3 Put data in orgs, figure color and make reactive
-
   </td>   
   <tr><td>blockers</td><td>
     ADHD
   </td></tr>    
 </table>
+
 ### Mushfiqus
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>

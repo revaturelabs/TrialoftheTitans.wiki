@@ -150,6 +150,7 @@
 </table>
 
 ### Whitney
+### Whitney
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
     PD1 Attempt
@@ -159,8 +160,8 @@
   </td>   
   <tr><td>blockers</td><td>
     None
-  </td></tr>  
-
+  </td></tr>    
+</table>
 ## TEAM: EXAM REACTIVITY, MODAL, AND QA PROCESS
 
 ### Eli

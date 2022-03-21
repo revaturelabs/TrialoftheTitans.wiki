@@ -150,7 +150,6 @@
 </table>
 
 ### Whitney
-### Whitney
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
     PD1 Attempt

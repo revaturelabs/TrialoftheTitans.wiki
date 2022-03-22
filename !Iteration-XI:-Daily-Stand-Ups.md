@@ -103,7 +103,7 @@
     PD1, Project stuff
   </td>       
   <tr><td>doing </td><td>
-    AFS Interview, Panel Attempt 1
+    P3
   </td>   
   <tr><td>blockers</td><td>
     None
@@ -113,10 +113,10 @@
 ### Michael Scott
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-     PD1 Study, P3 package development
+     P3 testing and reporting(test class improvement)
   </td>       
   <tr><td>doing </td><td>
-     P3 testing and reporting
+     
   </td>   
   <tr><td>blockers</td><td>
     None
@@ -126,10 +126,10 @@
 ### Luz
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    PD1 Attempt, P3
+    P3 Testing Data Model, Panel Testing Attempt 1
   </td>       
   <tr><td>doing </td><td>
-    P3, Panel Attempt 1, ADM study
+    P3 Data Model, ADM Reschedule
   </td>   
   <tr><td>blockers</td><td>
     None
@@ -139,10 +139,10 @@
 ### Marty
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    PD1 Attempt, PD1 Study, Accenture Research
+    Panel Attempt 1, AFS Interview, P3 Documentation
   </td>       
   <tr><td>doing </td><td>
-    Panel Attempt 1, AFS Interview, P3
+    Documentation for setup, testing
   </td>   
   <tr><td>blockers</td><td>
     None
@@ -152,15 +152,16 @@
 ### Whitney
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    PD1 Attempt
+     P3 Work, Panel attempt 1
   </td>       
   <tr><td>doing </td><td>
-    P3 Work, Panel attempt 1
+     P3 Work, Meeting with client
   </td>   
   <tr><td>blockers</td><td>
     None
   </td></tr>    
 </table>
+
 
 ## TEAM: EXAM WORK
 

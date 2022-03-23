@@ -387,10 +387,10 @@
 ### Eli
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    PD1 Study, exam
+    Panel, worked on data in orgs, worked on answer reactivity
   </td>       
   <tr><td>doing </td><td>
-    Panel, P3 Put data in orgs, figure color and make reactive
+    Answer reactivity, prep for client meeting, data in orgs
   </td>   
   <tr><td>blockers</td><td>
     ADHD
@@ -400,10 +400,10 @@
 ### Mushfiqus
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    PD1 Study, exam
+    Panel, worked on data in orgs, worked on answer reactivity
   </td>       
   <tr><td>doing </td><td>
-    Panel, P3 Put data in orgs, figure color and make reactive
+    Answer reactivity, prep for client meeting, data in orgs
   </td>   
   <tr><td>blockers</td><td>
     None
@@ -413,10 +413,10 @@
 ### Patrick
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    PD1 Study, exam
+    Panel, worked on data in orgs, worked on answer reactivity
   </td>       
   <tr><td>doing </td><td>
-    Good interview this morning, P3 Put data in orgs, figure color and make reactive
+    Answer reactivity, data in orgs
   </td>   
   <tr><td>blockers</td><td>
     None
@@ -426,10 +426,10 @@
 ### Michael Siri
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    PD1 Study, exam
+    Panel, worked on data in orgs, worked on answer reactivity
   </td>       
   <tr><td>doing </td><td>
-    Panel, P3 Put data in orgs, figure color and make reactive
+    Answer reactivity, data in orgs
   </td>   
   <tr><td>blockers</td><td>
     None

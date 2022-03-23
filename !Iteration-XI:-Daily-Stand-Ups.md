@@ -5,10 +5,10 @@
 ### Gabe
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-   Studied for PD1 and took it over weekend.
+   Worked on styling and functionality for skills matrix
   </td>       
   <tr><td>doing </td><td>
-    Do the Panel and continue working on Skill Matrix.
+    Add new skills function, + present skills for each category.
   </td>   
   <tr><td>blockers</td><td>
     None
@@ -18,10 +18,10 @@
 ### Mohammad
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    Studied for PD1 and took it over the weekend.
+    Did the panel and got some work done on component.
   </td>       
   <tr><td>doing </td><td>
-    Work on Panel and then add more functionality and styling to component.
+    Try and finish or close to finishing component today.
   </td>   
   <tr><td>blockers</td><td>
     None
@@ -31,10 +31,11 @@
 ### Gabriela
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    Studied for PD1 and took it this weekend.
+    Worked on About Me component styling, hoping to get feedback. Put 
+the sc in the ppt.
   </td>       
   <tr><td>doing </td><td>
-    Work on Panel and then add functionality to About Me component.
+    Add some functionality to the component.
   </td>   
   <tr><td>blockers</td><td>
     None
@@ -44,10 +45,10 @@
 ### Drew
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    Did the PD1 and studied for AFS interview.
+    Did the interview and the panel, added component sc to ppt.
   </td>       
   <tr><td>doing </td><td>
-    Do the Panel and AFS interview and then work on feature.
+    Add some backend functionality on the component.
   </td>   
   <tr><td>blockers</td><td>
     None
@@ -57,10 +58,10 @@
 ### Sean
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    Found out more details about the data model, took PD1, finished the info header.
+    Added screenshot of component, did panel and worked on P3.
   </td>       
   <tr><td>doing </td><td>
-    Continue working on working on small reusable components Experience/Ed. 
+    Get the experience/ed component done. 
   </td>   
   <tr><td>blockers</td><td>
     None
@@ -70,10 +71,10 @@
 ### David
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-   Studied for PD1 and took it over weekend.
+   Wrote some apex classes for use.
   </td>       
   <tr><td>doing </td><td>
-    Work on the feature of saving the portfolio and bringing up correct information when clicked.
+    Work with Sean and Gabe on backend stuff.
   </td>   
   <tr><td>blockers</td><td>
     None
@@ -83,10 +84,10 @@
 ### Mountain
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    Studied for PD1, added progress bar for each skill.
+    Took the PD1 exam and worked on P3 styling.
   </td>       
   <tr><td>doing </td><td>
-    Take the PD1, take the Panel, update feature to communicate between components.
+    Create a separate modal for the data page.
   </td>   
   <tr><td>blockers</td><td>
     None

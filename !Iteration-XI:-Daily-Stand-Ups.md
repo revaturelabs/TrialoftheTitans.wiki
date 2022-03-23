@@ -5,10 +5,10 @@
 ### Gabe
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-   Worked on styling and functionality for skills matrix
+   Debugging component
   </td>       
   <tr><td>doing </td><td>
-    Add new skills function, + present skills for each category.
+    adding progressbars to skills matrix
   </td>   
   <tr><td>blockers</td><td>
     None
@@ -18,50 +18,49 @@
 ### Mohammad
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    Did the panel and got some work done on component.
+    Style definition
   </td>       
   <tr><td>doing </td><td>
-    Try and finish or close to finishing component today.
+    Adding functionality, finalize style
   </td>   
   <tr><td>blockers</td><td>
-    None
+    Css alternating colors
   </td></tr>    
 </table>
 
 ### Gabriela
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    Worked on About Me component styling, hoping to get feedback. Put 
-the sc in the ppt.
+    almost done with component
   </td>       
   <tr><td>doing </td><td>
-    Add some functionality to the component.
+    Figuring out overriding default submit button behavior
   </td>   
   <tr><td>blockers</td><td>
-    None
+    How to prevent submit behavior when saving
   </td></tr>    
 </table>
 
 ### Drew
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    Did the interview and the panel, added component sc to ppt.
+    worked on component, implement modal
   </td>       
   <tr><td>doing </td><td>
-    Add some backend functionality on the component.
+    more component work
   </td>   
   <tr><td>blockers</td><td>
-    None
+    modal, adding record reactively
   </td></tr>    
 </table>
 
 ### Sean
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    Added screenshot of component, did panel and worked on P3.
+    Try to resolve errors in wire service
   </td>       
   <tr><td>doing </td><td>
-    Get the experience/ed component done. 
+    Fix wire service, add edit functionality 
   </td>   
   <tr><td>blockers</td><td>
     None
@@ -71,10 +70,10 @@ the sc in the ppt.
 ### David
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-   Wrote some apex classes for use.
+   Got access to github, helped gabe with component
   </td>       
   <tr><td>doing </td><td>
-    Work with Sean and Gabe on backend stuff.
+    Be a SF database wizard, help debugging components and define data shape
   </td>   
   <tr><td>blockers</td><td>
     None

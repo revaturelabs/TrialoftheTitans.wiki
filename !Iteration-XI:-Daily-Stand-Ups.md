@@ -218,61 +218,6 @@ the sc in the ppt.
   </td></tr>    
 </table>
 
-## TEAM: EXAM WORK
-
-### Eli
-<table style="margin-left: auto; margin-right: auto;">
-  <tr><td>did</td><td>
-    PD1 Study, exam
-  </td>       
-  <tr><td>doing </td><td>
-    Panel, P3 Put data in orgs, figure color and make reactive
-  </td>   
-  <tr><td>blockers</td><td>
-    ADHD
-  </td></tr>    
-</table>
-
-### Mushfiqus
-<table style="margin-left: auto; margin-right: auto;">
-  <tr><td>did</td><td>
-    PD1 Study, exam
-  </td>       
-  <tr><td>doing </td><td>
-    Panel, P3 Put data in orgs, figure color and make reactive
-  </td>   
-  <tr><td>blockers</td><td>
-    None
-  </td></tr>    
-</table>
-
-### Patrick
-<table style="margin-left: auto; margin-right: auto;">
-  <tr><td>did</td><td>
-    PD1 Study, exam
-  </td>       
-  <tr><td>doing </td><td>
-    Good interview this morning, P3 Put data in orgs, figure color and make reactive
-  </td>   
-  <tr><td>blockers</td><td>
-    None
-  </td></tr>    
-</table>
-
-### Michael Siri
-<table style="margin-left: auto; margin-right: auto;">
-  <tr><td>did</td><td>
-    PD1 Study, exam
-  </td>       
-  <tr><td>doing </td><td>
-    Panel, P3 Put data in orgs, figure color and make reactive
-  </td>   
-  <tr><td>blockers</td><td>
-    None
-  </td></tr>    
-</table>
-
-
 # 2022.03.22
 
 ## TEAM: PORTFOLIO HUB

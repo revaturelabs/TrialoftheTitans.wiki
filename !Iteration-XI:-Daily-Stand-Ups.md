@@ -1,4 +1,4 @@
-# 2022.03.22
+# 2022.03.23
 
 ## TEAM: PORTFOLIO HUB
  
@@ -169,23 +169,23 @@ the sc in the ppt.
 ### Eli
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    PD1 Study, exam
+    Debugged color reactivity feature, exam submission to work
   </td>       
   <tr><td>doing </td><td>
-    Panel, P3 Put data in orgs, figure color and make reactive
+    More exam submission work, test color reactivity, working on modal
   </td>   
   <tr><td>blockers</td><td>
-    ADHD
+    None
   </td></tr>    
 </table>
 
 ### Mushfiqus
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    PD1 Study, exam
+    Debugged color reactivity feature, exam submission to work
   </td>       
   <tr><td>doing </td><td>
-    Panel, P3 Put data in orgs, figure color and make reactive
+    More exam submission work, test color reactivity, working on modal
   </td>   
   <tr><td>blockers</td><td>
     None
@@ -195,10 +195,10 @@ the sc in the ppt.
 ### Patrick
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    PD1 Study, exam
+    Debugged color reactivity feature, exam submission to work
   </td>       
   <tr><td>doing </td><td>
-    Good interview this morning, P3 Put data in orgs, figure color and make reactive
+    More exam submission work, test color reactivity, working on modal
   </td>   
   <tr><td>blockers</td><td>
     None
@@ -208,10 +208,10 @@ the sc in the ppt.
 ### Michael Siri
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    PD1 Study, exam
+    Debugged color reactivity feature, exam submission to work
   </td>       
   <tr><td>doing </td><td>
-    Panel, P3 Put data in orgs, figure color and make reactive
+    More exam submission work, test color reactivity, working on modal
   </td>   
   <tr><td>blockers</td><td>
     None

@@ -1,3 +1,374 @@
+# 2022.03.23
+
+## TEAM: PORTFOLIO HUB
+ 
+### Gabe
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+   Studied for PD1 and took it over weekend.
+  </td>       
+  <tr><td>doing </td><td>
+    Do the Panel and continue working on Skill Matrix.
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### Mohammad
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Studied for PD1 and took it over the weekend.
+  </td>       
+  <tr><td>doing </td><td>
+    Work on Panel and then add more functionality and styling to component.
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### Gabriela
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Studied for PD1 and took it this weekend.
+  </td>       
+  <tr><td>doing </td><td>
+    Work on Panel and then add functionality to About Me component.
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### Drew
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Did the PD1 and studied for AFS interview.
+  </td>       
+  <tr><td>doing </td><td>
+    Do the Panel and AFS interview and then work on feature.
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### Sean
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Found out more details about the data model, took PD1, finished the info header.
+  </td>       
+  <tr><td>doing </td><td>
+    Continue working on working on small reusable components Experience/Ed. 
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### David
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+   Studied for PD1 and took it over weekend.
+  </td>       
+  <tr><td>doing </td><td>
+    Work on the feature of saving the portfolio and bringing up correct information when clicked.
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### Mountain
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Studied for PD1, added progress bar for each skill.
+  </td>       
+  <tr><td>doing </td><td>
+    Take the PD1, take the Panel, update feature to communicate between components.
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+
+
+# 2022.03.22
+
+## TEAM: PORTFOLIO HUB
+ 
+### Gabe
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+   Studied for PD1 and took it over weekend.
+  </td>       
+  <tr><td>doing </td><td>
+    Do the Panel and continue working on Skill Matrix.
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### Mohammad
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Studied for PD1 and took it over the weekend.
+  </td>       
+  <tr><td>doing </td><td>
+    Work on Panel and then add more functionality and styling to component.
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### Gabriela
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Studied for PD1 and took it this weekend.
+  </td>       
+  <tr><td>doing </td><td>
+    Work on Panel and then add functionality to About Me component.
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### Drew
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Did the PD1 and studied for AFS interview.
+  </td>       
+  <tr><td>doing </td><td>
+    Do the Panel and AFS interview and then work on feature.
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### Sean
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Found out more details about the data model, took PD1, finished the info header.
+  </td>       
+  <tr><td>doing </td><td>
+    Continue working on working on small reusable components Experience/Ed. 
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### David
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+   Studied for PD1 and took it over weekend.
+  </td>       
+  <tr><td>doing </td><td>
+    Work on the feature of saving the portfolio and bringing up correct information when clicked.
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### Mountain
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Studied for PD1, added progress bar for each skill.
+  </td>       
+  <tr><td>doing </td><td>
+    Take the PD1, take the Panel, update feature to communicate between components.
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+
+
+## TEAM: TESTING AND REPORTING
+
+
+### Matthew
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    P3 work, continued data model integration
+  </td>       
+  <tr><td>doing </td><td>
+    Continued integration work, P3 model and testing
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### Michael Scott
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+     P3 testing and reporting(debugging bulk test)
+  </td>       
+  <tr><td>doing </td><td>
+     Testing Titan Detail button, testing strategy implementation
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### Luz
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    P3 Data Model, ADM Reschedule, Code coverage(45%)
+  </td>       
+  <tr><td>doing </td><td>
+    Continue code testing coverage, drug testing, AFS Interview
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### Marty
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Documentation for setup, testing
+  </td>       
+  <tr><td>doing </td><td>
+    Documentation, Exam work data generation
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### Whitney
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+     P3 Work, Meeting with client, P3 setup
+  </td>       
+  <tr><td>doing</td><td>
+     P3 work, interview prep
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+## TEAM: EXAM WORK
+
+### Eli
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    PD1 Study, exam
+  </td>       
+  <tr><td>doing </td><td>
+    Panel, P3 Put data in orgs, figure color and make reactive
+  </td>   
+  <tr><td>blockers</td><td>
+    ADHD
+  </td></tr>    
+</table>
+
+### Mushfiqus
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    PD1 Study, exam
+  </td>       
+  <tr><td>doing </td><td>
+    Panel, P3 Put data in orgs, figure color and make reactive
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### Patrick
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    PD1 Study, exam
+  </td>       
+  <tr><td>doing </td><td>
+    Good interview this morning, P3 Put data in orgs, figure color and make reactive
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### Michael Siri
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    PD1 Study, exam
+  </td>       
+  <tr><td>doing </td><td>
+    Panel, P3 Put data in orgs, figure color and make reactive
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+## TEAM: EXAM WORK
+
+### Eli
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    PD1 Study, exam
+  </td>       
+  <tr><td>doing </td><td>
+    Panel, P3 Put data in orgs, figure color and make reactive
+  </td>   
+  <tr><td>blockers</td><td>
+    ADHD
+  </td></tr>    
+</table>
+
+### Mushfiqus
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    PD1 Study, exam
+  </td>       
+  <tr><td>doing </td><td>
+    Panel, P3 Put data in orgs, figure color and make reactive
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### Patrick
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    PD1 Study, exam
+  </td>       
+  <tr><td>doing </td><td>
+    Good interview this morning, P3 Put data in orgs, figure color and make reactive
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### Michael Siri
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    PD1 Study, exam
+  </td>       
+  <tr><td>doing </td><td>
+    Panel, P3 Put data in orgs, figure color and make reactive
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+
 # 2022.03.22
 
 ## TEAM: PORTFOLIO HUB

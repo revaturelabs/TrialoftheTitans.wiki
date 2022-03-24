@@ -169,10 +169,10 @@
 ### Eli
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    Debugged color reactivity feature, exam submission to work
+    Created pass-fail modal itself and completed functionality of it
   </td>       
   <tr><td>doing </td><td>
-    More exam submission work, test color reactivity, working on modal
+    Style the pass-fail modal
   </td>   
   <tr><td>blockers</td><td>
     None
@@ -182,10 +182,10 @@
 ### Mushfiqus
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    Debugged color reactivity feature, exam submission to work
+    Created pass-fail modal itself and completed functionality of it
   </td>       
   <tr><td>doing </td><td>
-    More exam submission work, test color reactivity, working on modal
+    Style the pass-fail modal
   </td>   
   <tr><td>blockers</td><td>
     None
@@ -195,10 +195,10 @@
 ### Patrick
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    Debugged color reactivity feature, exam submission to work
+    Created pass-fail modal itself and completed functionality of it
   </td>       
   <tr><td>doing </td><td>
-    More exam submission work, test color reactivity, working on modal
+    Style the pass-fail modal
   </td>   
   <tr><td>blockers</td><td>
     None
@@ -208,10 +208,10 @@
 ### Michael Siri
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    Debugged color reactivity feature, exam submission to work
+    Created pass-fail modal itself and completed functionality of it
   </td>       
   <tr><td>doing </td><td>
-    More exam submission work, test color reactivity, working on modal
+    Style the pass-fail modal
   </td>   
   <tr><td>blockers</td><td>
     None

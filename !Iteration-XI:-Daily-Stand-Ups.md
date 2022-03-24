@@ -1,3 +1,223 @@
+# 2022.03.24
+
+## TEAM: PORTFOLIO HUB
+ 
+### Gabe
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+   Debugging component
+  </td>       
+  <tr><td>doing </td><td>
+    adding progressbars to skills matrix
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### Mohammad
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Style definition
+  </td>       
+  <tr><td>doing </td><td>
+    Adding functionality, finalize style
+  </td>   
+  <tr><td>blockers</td><td>
+    Css alternating colors
+  </td></tr>    
+</table>
+
+### Gabriela
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    almost done with component
+  </td>       
+  <tr><td>doing </td><td>
+    Figuring out overriding default submit button behavior
+  </td>   
+  <tr><td>blockers</td><td>
+    How to prevent submit behavior when saving
+  </td></tr>    
+</table>
+
+### Drew
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    worked on component, implement modal
+  </td>       
+  <tr><td>doing </td><td>
+    more component work
+  </td>   
+  <tr><td>blockers</td><td>
+    modal, adding record reactively
+  </td></tr>    
+</table>
+
+### Sean
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Try to resolve errors in wire service
+  </td>       
+  <tr><td>doing </td><td>
+    Fix wire service, add edit functionality 
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### David
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+   Got access to github, helped gabe with component
+  </td>       
+  <tr><td>doing </td><td>
+    Be a SF database wizard, help debugging components and define data shape
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### Mountain
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Took the PD1 exam and worked on P3 styling.
+  </td>       
+  <tr><td>doing </td><td>
+    Create a separate modal for the data page.
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+
+
+## TEAM: TESTING AND REPORTING
+
+### Matthew
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Continued integration work, P3 model and testing
+  </td>       
+  <tr><td>doing </td><td>
+    Working on ApexDataFactory, Generating Test Data
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### Michael Scott
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+     Testing Titan Detail button, testing strategy implementation
+  </td>       
+  <tr><td>doing </td><td>
+     Researching performance enhancements for titan display
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### Luz
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Continue code testing coverage, drug testing, AFS Interview
+  </td>       
+  <tr><td>doing </td><td>
+    Navigation to titan hubs
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### Marty
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Documentation, Exam work data generation
+  </td>       
+  <tr><td>doing </td><td>
+    Continuing ApexDataFactory and documentation
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### Whitney
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+     P3 work, interview prep, Kanban board work with known problems
+  </td>       
+  <tr><td>doing</td><td>
+     Contribute to team work
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+
+
+## TEAM: EXAM WORK
+
+### Eli
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Debugged color reactivity feature, exam submission to work
+  </td>       
+  <tr><td>doing </td><td>
+    More exam submission work, test color reactivity, working on modal
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### Mushfiqus
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Debugged color reactivity feature, exam submission to work
+  </td>       
+  <tr><td>doing </td><td>
+    More exam submission work, test color reactivity, working on modal
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### Patrick
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Debugged color reactivity feature, exam submission to work
+  </td>       
+  <tr><td>doing </td><td>
+    More exam submission work, test color reactivity, working on modal
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### Michael Siri
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Debugged color reactivity feature, exam submission to work
+  </td>       
+  <tr><td>doing </td><td>
+    More exam submission work, test color reactivity, working on modal
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
 # 2022.03.23
 
 ## TEAM: PORTFOLIO HUB

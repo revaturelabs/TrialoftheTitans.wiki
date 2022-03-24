@@ -5,10 +5,10 @@
 ### Gabe
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-   Debugging component
+   Working on Skills matrix, added progress bar inside.
   </td>       
   <tr><td>doing </td><td>
-    adding progressbars to skills matrix
+    Fix a bug where upon refresh, the info bar keeps the data.
   </td>   
   <tr><td>blockers</td><td>
     None
@@ -18,49 +18,50 @@
 ### Mohammad
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    Style definition
+    Worked on education component and setting up dev environment.
   </td>       
   <tr><td>doing </td><td>
-    Adding functionality, finalize style
+    Finishing up setting up dev environment and finishing component.
   </td>   
   <tr><td>blockers</td><td>
-    Css alternating colors
+    None
   </td></tr>    
 </table>
 
 ### Gabriela
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    almost done with component
+    Finished the about me component.
   </td>       
   <tr><td>doing </td><td>
-    Figuring out overriding default submit button behavior
+    Put some comments, test it out on the community page.
   </td>   
   <tr><td>blockers</td><td>
-    How to prevent submit behavior when saving
+    None
   </td></tr>    
 </table>
 
 ### Drew
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    worked on component, implement modal
+    Debugged component and got it to show up on community page.
   </td>       
   <tr><td>doing </td><td>
-    more component work
+    Start implementing the record-edit-form on modal, set up environment
+Create new custom object for honors/awards.
   </td>   
   <tr><td>blockers</td><td>
-    modal, adding record reactively
+    None
   </td></tr>    
 </table>
 
 ### Sean
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    Try to resolve errors in wire service
+    Debugged info component, add record-edit-form to modal.
   </td>       
   <tr><td>doing </td><td>
-    Fix wire service, add edit functionality 
+    Tracking down a little bug today about saving data.
   </td>   
   <tr><td>blockers</td><td>
     None
@@ -70,10 +71,10 @@
 ### David
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-   Got access to github, helped gabe with component
+   Made an ERD and created a document outlining all the new objects we need.
   </td>       
   <tr><td>doing </td><td>
-    Be a SF database wizard, help debugging components and define data shape
+    Help people will the backend part of their components.
   </td>   
   <tr><td>blockers</td><td>
     None
@@ -83,10 +84,10 @@
 ### Mountain
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    Took the PD1 exam and worked on P3 styling.
+    Worked on progress bar and will add a record-edit-form to strengths component.
   </td>       
   <tr><td>doing </td><td>
-    Create a separate modal for the data page.
+    Continue working and finish the strengths component.
   </td>   
   <tr><td>blockers</td><td>
     None

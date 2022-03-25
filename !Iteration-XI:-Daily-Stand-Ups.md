@@ -5,10 +5,10 @@
 ### Gabe
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-   Working on Skills matrix, added progress bar inside.
+   Finished everything except one or two components
   </td>       
   <tr><td>doing </td><td>
-    Fix a bug where upon refresh, the info bar keeps the data.
+    Completing 1-2 components, bugs, by today should be done
   </td>   
   <tr><td>blockers</td><td>
     None
@@ -18,10 +18,10 @@
 ### Mohammad
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    Worked on education component and setting up dev environment.
+    Finished everything except one or two components
   </td>       
   <tr><td>doing </td><td>
-    Finishing up setting up dev environment and finishing component.
+    Completing 1-2 components, bugs, by today should be done
   </td>   
   <tr><td>blockers</td><td>
     None
@@ -31,10 +31,10 @@
 ### Gabriela
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    Finished the about me component.
+    Finished everything except one or two components
   </td>       
   <tr><td>doing </td><td>
-    Put some comments, test it out on the community page.
+    Completing 1-2 components, bugs, by today should be done
   </td>   
   <tr><td>blockers</td><td>
     None
@@ -44,11 +44,10 @@
 ### Drew
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    Debugged component and got it to show up on community page.
+    Finished everything except one or two components
   </td>       
   <tr><td>doing </td><td>
-    Start implementing the record-edit-form on modal, set up environment
-Create new custom object for honors/awards.
+    Completing 1-2 components, bugs, by today should be done
   </td>   
   <tr><td>blockers</td><td>
     None
@@ -58,10 +57,10 @@ Create new custom object for honors/awards.
 ### Sean
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    Debugged info component, add record-edit-form to modal.
+    Finished everything except one or two components
   </td>       
   <tr><td>doing </td><td>
-    Tracking down a little bug today about saving data.
+    Completing 1-2 components, bugs, by today should be done
   </td>   
   <tr><td>blockers</td><td>
     None
@@ -71,10 +70,10 @@ Create new custom object for honors/awards.
 ### David
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-   Made an ERD and created a document outlining all the new objects we need.
+   Finished everything except one or two components
   </td>       
   <tr><td>doing </td><td>
-    Help people will the backend part of their components.
+    Completing 1-2 components, bugs, by today should be done
   </td>   
   <tr><td>blockers</td><td>
     None
@@ -84,10 +83,10 @@ Create new custom object for honors/awards.
 ### Mountain
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    Worked on progress bar and will add a record-edit-form to strengths component.
+    Finished everything except one or two components
   </td>       
   <tr><td>doing </td><td>
-    Continue working and finish the strengths component.
+    Completing 1-2 components, bugs, by today should be done
   </td>   
   <tr><td>blockers</td><td>
     None

@@ -173,7 +173,7 @@ Create new custom object for honors/awards.
     Fixed the pass-fail modal
   </td>       
   <tr><td>doing </td><td>
-    Testing phase of modal, everything
+    Testing and fixing phase of modal, everything
   </td>   
   <tr><td>blockers</td><td>
     None
@@ -186,7 +186,7 @@ Create new custom object for honors/awards.
     Fixed the pass-fail modal
   </td>       
   <tr><td>doing </td><td>
-    Testing phase of modal, everything
+    Testing and fixing phase of modal, everything
   </td>   
   <tr><td>blockers</td><td>
     None
@@ -199,7 +199,7 @@ Create new custom object for honors/awards.
     Fixed the pass-fail modal
   </td>       
   <tr><td>doing </td><td>
-    Testing phase of modal, everything
+    Testing and fixing phase of modal, everything
   </td>   
   <tr><td>blockers</td><td>
     None
@@ -212,7 +212,7 @@ Create new custom object for honors/awards.
     Fixed the pass-fail modal
   </td>       
   <tr><td>doing </td><td>
-    Testing phase of modal, everything
+    Testing and fixing phase of modal, everything
   </td>   
   <tr><td>blockers</td><td>
     None

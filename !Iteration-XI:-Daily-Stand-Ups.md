@@ -170,10 +170,10 @@ Create new custom object for honors/awards.
 ### Eli
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    Created pass-fail modal itself and completed functionality of it
+    Fixed the pass-fail modal
   </td>       
   <tr><td>doing </td><td>
-    Style the pass-fail modal
+    Testing phase of modal, everything
   </td>   
   <tr><td>blockers</td><td>
     None
@@ -183,10 +183,10 @@ Create new custom object for honors/awards.
 ### Mushfiqus
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    Created pass-fail modal itself and completed functionality of it
+    Fixed the pass-fail modal
   </td>       
   <tr><td>doing </td><td>
-    Style the pass-fail modal
+    Testing phase of modal, everything
   </td>   
   <tr><td>blockers</td><td>
     None
@@ -196,10 +196,10 @@ Create new custom object for honors/awards.
 ### Patrick
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    Created pass-fail modal itself and completed functionality of it
+    Fixed the pass-fail modal
   </td>       
   <tr><td>doing </td><td>
-    Style the pass-fail modal
+    Testing phase of modal, everything
   </td>   
   <tr><td>blockers</td><td>
     None
@@ -209,10 +209,10 @@ Create new custom object for honors/awards.
 ### Michael Siri
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    Created pass-fail modal itself and completed functionality of it
+    Fixed the pass-fail modal
   </td>       
   <tr><td>doing </td><td>
-    Style the pass-fail modal
+    Testing phase of modal, everything
   </td>   
   <tr><td>blockers</td><td>
     None

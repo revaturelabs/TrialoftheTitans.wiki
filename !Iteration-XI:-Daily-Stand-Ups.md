@@ -114,10 +114,10 @@ Create new custom object for honors/awards.
 ### Michael Scott
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-     Testing Titan Detail button, testing strategy implementation
+     Researching performance enhancements for titan display, profile button
   </td>       
   <tr><td>doing </td><td>
-     Researching performance enhancements for titan display
+     Add dynamic query to profile button across packages
   </td>   
   <tr><td>blockers</td><td>
     None
@@ -126,11 +126,11 @@ Create new custom object for honors/awards.
 
 ### Luz
 <table style="margin-left: auto; margin-right: auto;">
-  <tr><td>did</td><td>
-    Continue code testing coverage, drug testing, AFS Interview
+  <tr><td>did</td><td>    
+    Navigation to titan hubs
   </td>       
   <tr><td>doing </td><td>
-    Navigation to titan hubs
+    Relationships for Question Pools
   </td>   
   <tr><td>blockers</td><td>
     None
@@ -140,10 +140,10 @@ Create new custom object for honors/awards.
 ### Marty
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    Documentation, Exam work data generation
+    Continuing ApexDataFactory and documentation
   </td>       
   <tr><td>doing </td><td>
-    Continuing ApexDataFactory and documentation
+     Question Pool data generation
   </td>   
   <tr><td>blockers</td><td>
     None
@@ -153,10 +153,10 @@ Create new custom object for honors/awards.
 ### Whitney
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-     P3 work, interview prep, Kanban board work with known problems
+     Contribute to team work, standard notes
   </td>       
   <tr><td>doing</td><td>
-     Contribute to team work
+     Schedule meetings, check standups
   </td>   
   <tr><td>blockers</td><td>
     None

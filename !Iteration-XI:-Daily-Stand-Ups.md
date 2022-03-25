@@ -1,3 +1,225 @@
+# 2022.03.25
+
+## TEAM: PORTFOLIO HUB
+ 
+### Gabe
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+   Working on Skills matrix, added progress bar inside.
+  </td>       
+  <tr><td>doing </td><td>
+    Fix a bug where upon refresh, the info bar keeps the data.
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### Mohammad
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Worked on education component and setting up dev environment.
+  </td>       
+  <tr><td>doing </td><td>
+    Finishing up setting up dev environment and finishing component.
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### Gabriela
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Finished the about me component.
+  </td>       
+  <tr><td>doing </td><td>
+    Put some comments, test it out on the community page.
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### Drew
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Debugged component and got it to show up on community page.
+  </td>       
+  <tr><td>doing </td><td>
+    Start implementing the record-edit-form on modal, set up environment
+Create new custom object for honors/awards.
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### Sean
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Debugged info component, add record-edit-form to modal.
+  </td>       
+  <tr><td>doing </td><td>
+    Tracking down a little bug today about saving data.
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### David
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+   Made an ERD and created a document outlining all the new objects we need.
+  </td>       
+  <tr><td>doing </td><td>
+    Help people will the backend part of their components.
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### Mountain
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Worked on progress bar and will add a record-edit-form to strengths component.
+  </td>       
+  <tr><td>doing </td><td>
+    Continue working and finish the strengths component.
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+
+
+## TEAM: TESTING AND REPORTING
+
+### Matthew
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Continued integration work, P3 model and testing
+  </td>       
+  <tr><td>doing </td><td>
+    Working on ApexDataFactory, Generating Test Data
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### Michael Scott
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+     Testing Titan Detail button, testing strategy implementation
+  </td>       
+  <tr><td>doing </td><td>
+     Researching performance enhancements for titan display
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### Luz
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Continue code testing coverage, drug testing, AFS Interview
+  </td>       
+  <tr><td>doing </td><td>
+    Navigation to titan hubs
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### Marty
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Documentation, Exam work data generation
+  </td>       
+  <tr><td>doing </td><td>
+    Continuing ApexDataFactory and documentation
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### Whitney
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+     P3 work, interview prep, Kanban board work with known problems
+  </td>       
+  <tr><td>doing</td><td>
+     Contribute to team work
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+
+
+## TEAM: EXAM WORK
+
+### Eli
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Created pass-fail modal itself and completed functionality of it
+  </td>       
+  <tr><td>doing </td><td>
+    Style the pass-fail modal
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### Mushfiqus
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Created pass-fail modal itself and completed functionality of it
+  </td>       
+  <tr><td>doing </td><td>
+    Style the pass-fail modal
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### Patrick
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Created pass-fail modal itself and completed functionality of it
+  </td>       
+  <tr><td>doing </td><td>
+    Style the pass-fail modal
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### Michael Siri
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Created pass-fail modal itself and completed functionality of it
+  </td>       
+  <tr><td>doing </td><td>
+    Style the pass-fail modal
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+
 # 2022.03.24
 
 ## TEAM: PORTFOLIO HUB

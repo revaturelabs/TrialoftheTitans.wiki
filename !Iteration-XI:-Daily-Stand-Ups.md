@@ -170,10 +170,10 @@
 ### Eli
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    Fixed the pass-fail modal
+    Finished code, worked on documentation
   </td>       
   <tr><td>doing </td><td>
-    Testing and fixing phase of modal, everything
+    Install instruction touch-up, finish documentation 
   </td>   
   <tr><td>blockers</td><td>
     None
@@ -183,10 +183,10 @@
 ### Mushfiqus
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    Fixed the pass-fail modal
+    Finished code, worked on documentation
   </td>       
   <tr><td>doing </td><td>
-    Testing and fixing phase of modal, everything
+    Install instruction touch-up, finish documentation
   </td>   
   <tr><td>blockers</td><td>
     None
@@ -196,10 +196,10 @@
 ### Patrick
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    Fixed the pass-fail modal
+    Finished code, worked on documentation
   </td>       
   <tr><td>doing </td><td>
-    Testing and fixing phase of modal, everything
+    Install instruction touch-up, finish documentation
   </td>   
   <tr><td>blockers</td><td>
     None
@@ -209,10 +209,10 @@
 ### Michael Siri
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    Fixed the pass-fail modal
+    Finished code, worked on documentation
   </td>       
   <tr><td>doing </td><td>
-    Testing and fixing phase of modal, everything
+    Install instruction touch-up, finish documentation
   </td>   
   <tr><td>blockers</td><td>
     None

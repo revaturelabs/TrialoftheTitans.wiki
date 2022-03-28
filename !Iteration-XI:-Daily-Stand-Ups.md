@@ -5,10 +5,10 @@
 ### Gabe
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-   Finished everything except one or two components
+   Finished the component, added onmouseover functionality to show bar.
   </td>       
   <tr><td>doing </td><td>
-    Completing 1-2 components, bugs, by today should be done
+    Help others with finishing their components, wire them all together.
   </td>   
   <tr><td>blockers</td><td>
     None
@@ -18,10 +18,10 @@
 ### Mohammad
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    Finished everything except one or two components
+    Worked more on component, completed functionality.
   </td>       
   <tr><td>doing </td><td>
-    Completing 1-2 components, bugs, by today should be done
+    Add a few tweaks to the CSS.
   </td>   
   <tr><td>blockers</td><td>
     None
@@ -31,10 +31,10 @@
 ### Gabriela
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    Finished everything except one or two components
+    Did some work on the About Me component, fixed a refreshapex issue.
   </td>       
   <tr><td>doing </td><td>
-    Completing 1-2 components, bugs, by today should be done
+    Help the rest of the team to fix edits.
   </td>   
   <tr><td>blockers</td><td>
     None
@@ -44,10 +44,10 @@
 ### Drew
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    Finished everything except one or two components
+    Added more functionality to component, fixed styling.
   </td>       
   <tr><td>doing </td><td>
-    Completing 1-2 components, bugs, by today should be done
+    Add delete functionality to each honor/award.
   </td>   
   <tr><td>blockers</td><td>
     None
@@ -57,10 +57,10 @@
 ### Sean
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    Finished everything except one or two components
+    Got structure for showing certifications, edit bugs.
   </td>       
   <tr><td>doing </td><td>
-    Completing 1-2 components, bugs, by today should be done
+    Fix the bug of returning data.
   </td>   
   <tr><td>blockers</td><td>
     None
@@ -70,10 +70,10 @@
 ### David
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-   Finished everything except one or two components
+   Helped with editing components and backend.
   </td>       
   <tr><td>doing </td><td>
-    Completing 1-2 components, bugs, by today should be done
+    Continue helping with the components.
   </td>   
   <tr><td>blockers</td><td>
     None
@@ -83,10 +83,10 @@
 ### Mountain
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    Finished everything except one or two components
+    Worked on strengths component to edit each skill separately.
   </td>       
   <tr><td>doing </td><td>
-    Completing 1-2 components, bugs, by today should be done
+    Finalize functionality on editing each skill.
   </td>   
   <tr><td>blockers</td><td>
     None

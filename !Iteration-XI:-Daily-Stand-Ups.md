@@ -5,10 +5,10 @@
 ### Gabe
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-   Finished the component, added onmouseover functionality to show bar.
+   Finished the component syling to fit wireframe.
   </td>       
   <tr><td>doing </td><td>
-    Help others with finishing their components, wire them all together.
+    Help others wire components all together.
   </td>   
   <tr><td>blockers</td><td>
     None

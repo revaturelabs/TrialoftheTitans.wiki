@@ -18,10 +18,10 @@
 ### Mohammad
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    Worked more on component, completed functionality.
+    Finished Education component styling.
   </td>       
   <tr><td>doing </td><td>
-    Add a few tweaks to the CSS.
+    Help bring protfolio together.
   </td>   
   <tr><td>blockers</td><td>
     None
@@ -31,10 +31,10 @@
 ### Gabriela
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    Did some work on the About Me component, fixed a refreshapex issue.
+    Implemented the changes that were advised on About Me component.
   </td>       
   <tr><td>doing </td><td>
-    Help the rest of the team to fix edits.
+    Interview and finalize the About Me changes.
   </td>   
   <tr><td>blockers</td><td>
     None
@@ -44,10 +44,10 @@
 ### Drew
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    Added more functionality to component, fixed styling.
+    Finalized component CSS.
   </td>       
   <tr><td>doing </td><td>
-    Add delete functionality to each honor/award.
+    Help out where needed with getting together all the components.
   </td>   
   <tr><td>blockers</td><td>
     None
@@ -57,23 +57,23 @@
 ### Sean
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    Got structure for showing certifications, edit bugs.
+    Tried to implement the idea of changing profile picture picture on portfolio, scrapped it.
   </td>       
   <tr><td>doing </td><td>
-    Fix the bug of returning data.
+    Put the page together and completing our feature.
   </td>   
   <tr><td>blockers</td><td>
-    None
+    Make sure to push custom objects.
   </td></tr>    
 </table>
 
 ### David
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-   Helped with editing components and backend.
+   Touched up the projects component, made some comments.
   </td>       
   <tr><td>doing </td><td>
-    Continue helping with the components.
+    Put all components together.
   </td>   
   <tr><td>blockers</td><td>
     None
@@ -83,10 +83,10 @@
 ### Mountain
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    Worked on strengths component to edit each skill separately.
+    Worked on updating skills feature.
   </td>       
   <tr><td>doing </td><td>
-    Finalize functionality on editing each skill.
+     Complete the strengths component.
   </td>   
   <tr><td>blockers</td><td>
     None

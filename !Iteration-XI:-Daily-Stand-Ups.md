@@ -100,10 +100,10 @@
 ### Matthew
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    Continued integration work, P3 model and testing
+    Working on ApexDataFactory, Generating Test Data
   </td>       
   <tr><td>doing </td><td>
-    Working on ApexDataFactory, Generating Test Data
+    Test for exam interactivity, code merges
   </td>   
   <tr><td>blockers</td><td>
     None
@@ -112,11 +112,12 @@
 
 ### Michael Scott
 <table style="margin-left: auto; margin-right: auto;">
-  <tr><td>did</td><td>
-     Researching performance enhancements for titan display, profile button
+  <tr><td>did</td><td>     
+     Add dynamic query to Titan Overview button across packages / Advance Button to go to Exam
+     Transferred code for results page / queries
   </td>       
   <tr><td>doing </td><td>
-     Add dynamic query to profile button across packages
+     General team help
   </td>   
   <tr><td>blockers</td><td>
     None
@@ -126,10 +127,10 @@
 ### Luz
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>    
-    Navigation to titan hubs
+    Relationships for Question Pools
   </td>       
   <tr><td>doing </td><td>
-    Relationships for Question Pools
+    Looking for last minute code changes
   </td>   
   <tr><td>blockers</td><td>
     None
@@ -139,10 +140,10 @@
 ### Marty
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    Continuing ApexDataFactory and documentation
+    Question Pool data generation, studying for PD1
   </td>       
   <tr><td>doing </td><td>
-     Question Pool data generation
+    Finishing cohort wide instruction
   </td>   
   <tr><td>blockers</td><td>
     None
@@ -152,10 +153,10 @@
 ### Whitney
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-     Contribute to team work, standard notes
+     Schedule meetings, check standups, Portalsite Course on Apex
   </td>       
   <tr><td>doing</td><td>
-     Schedule meetings, check standups
+     Slide show for Client Meeting, Team Code Integrations
   </td>   
   <tr><td>blockers</td><td>
     None

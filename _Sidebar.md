@@ -20,5 +20,6 @@
 │ &nbsp; ├<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Hero-Hub-Documentation"><kbd>Hero Hub Package</kbd></a><br>
 │ &nbsp; ├<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Titans-Team-Documentation"><kbd>Titan Hub Package</kbd></a><br>
 │ &nbsp; ├<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Documentation"><kbd>Exam Interview Package</kbd></a><br>
+│ &nbsp; ├<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Documentation"><kbd>Portfolio Hub Package</kbd></a><br>
 ├─<a href="https://github.com/revaturelabs/TrialoftheTitans/wiki/Archive"><kbd>Archive</kbd></a>  
 

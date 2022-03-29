@@ -15,7 +15,7 @@
   </td></tr>    
 </table>
 
-### Mohammad
+### Mohammed
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
     Finished Education component styling.
@@ -236,7 +236,7 @@
   </td></tr>    
 </table>
 
-### Mohammad
+### Mohammed
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
     Worked more on component, completed functionality.
@@ -457,7 +457,7 @@
   </td></tr>    
 </table>
 
-### Mohammad
+### Mohammed
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
     Worked on education component and setting up dev environment.
@@ -678,7 +678,7 @@ Create new custom object for honors/awards.
   </td></tr>    
 </table>
 
-### Mohammad
+### Mohammed
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
     Style definition
@@ -897,7 +897,7 @@ Create new custom object for honors/awards.
   </td></tr>    
 </table>
 
-### Mohammad
+### Mohammed
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
     Studied for PD1 and took it over the weekend.
@@ -1119,7 +1119,7 @@ Create new custom object for honors/awards.
   </td></tr>    
 </table>
 
-### Mohammad
+### Mohammed
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
     Studied for PD1 and took it over the weekend.
@@ -1337,7 +1337,7 @@ Create new custom object for honors/awards.
   </td></tr>    
 </table>
 
-### Mohammad
+### Mohammed
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
     Studied for PD1, worked on component styling.
@@ -1543,7 +1543,7 @@ Create new custom object for honors/awards.
   </td></tr>    
 </table>
 
-### Mohammad
+### Mohammed
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
     Found out how to break up each component

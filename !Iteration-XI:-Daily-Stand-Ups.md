@@ -169,10 +169,10 @@
 ### Eli
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    Finished code, worked on documentation
+    Worked on documentation
   </td>       
   <tr><td>doing </td><td>
-    Install instruction touch-up, finish documentation 
+    Worked on documentation 
   </td>   
   <tr><td>blockers</td><td>
     None
@@ -182,10 +182,10 @@
 ### Mushfiqus
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    Finished code, worked on documentation
+    Worked on documentation
   </td>       
   <tr><td>doing </td><td>
-    Install instruction touch-up, finish documentation
+    Worked on documentation
   </td>   
   <tr><td>blockers</td><td>
     None
@@ -195,10 +195,10 @@
 ### Patrick
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    Finished code, worked on documentation
+    Worked on documentation
   </td>       
   <tr><td>doing </td><td>
-    Install instruction touch-up, finish documentation
+    Worked on documentation
   </td>   
   <tr><td>blockers</td><td>
     None
@@ -208,10 +208,10 @@
 ### Michael Siri
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    Finished code, worked on documentation
+    Worked on documentation
   </td>       
   <tr><td>doing </td><td>
-    Install instruction touch-up, finish documentation
+    Worked on documentation
   </td>   
   <tr><td>blockers</td><td>
     None

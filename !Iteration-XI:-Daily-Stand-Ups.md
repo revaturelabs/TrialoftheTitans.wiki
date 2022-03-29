@@ -1,3 +1,223 @@
+# 2022.03.29
+
+## TEAM: PORTFOLIO HUB
+ 
+### Gabe
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+   Finished the component syling to fit wireframe.
+  </td>       
+  <tr><td>doing </td><td>
+    Help others wire components all together.
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### Mohammed
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Finished Education component styling.
+  </td>       
+  <tr><td>doing </td><td>
+    Help bring protfolio together.
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### Gabriela
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Implemented the changes that were advised on About Me component.
+  </td>       
+  <tr><td>doing </td><td>
+    Interview and finalize the About Me changes.
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### Drew
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Finalized component CSS.
+  </td>       
+  <tr><td>doing </td><td>
+    Help out where needed with getting together all the components.
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### Sean
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Tried to implement the idea of changing profile picture picture on portfolio, scrapped it.
+  </td>       
+  <tr><td>doing </td><td>
+    Put the page together and completing our feature.
+  </td>   
+  <tr><td>blockers</td><td>
+    Make sure to push custom objects.
+  </td></tr>    
+</table>
+
+### David
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+   Touched up the projects component, made some comments.
+  </td>       
+  <tr><td>doing </td><td>
+    Put all components together.
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### Mountain
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Worked on updating skills feature.
+  </td>       
+  <tr><td>doing </td><td>
+     Complete the strengths component.
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+
+
+## TEAM: TESTING AND REPORTING
+
+### Matthew
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+     Merge 
+  </td>       
+  <tr><td>doing </td><td>
+     Presentation scripting / team ordering for presentation / presentation slides
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### Michael Scott
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+     Documentation testing / site deployment
+  </td>       
+  <tr><td>doing </td><td>
+     Presentation scripting
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### Luz
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>    
+    Cleaned branch to prepare for merge / rescheduled ADM test
+  </td>       
+  <tr><td>doing </td><td>
+    Presentation scripting / ADM / PD1 Study
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### Marty
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Documentation
+  </td>       
+  <tr><td>doing </td><td>
+    Add graphics to documentations/last minute extras/finalize
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### Whitney
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+     Presentation for sprint retro
+  </td>       
+  <tr><td>doing</td><td>
+     Project showcase presentation
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+
+
+## TEAM: EXAM WORK
+
+### Eli
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Finished code, worked on documentation
+  </td>       
+  <tr><td>doing </td><td>
+    Install instruction touch-up, finish documentation 
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### Mushfiqus
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Finished code, worked on documentation
+  </td>       
+  <tr><td>doing </td><td>
+    Install instruction touch-up, finish documentation
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### Patrick
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Finished code, worked on documentation
+  </td>       
+  <tr><td>doing </td><td>
+    Install instruction touch-up, finish documentation
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### Michael Siri
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Finished code, worked on documentation
+  </td>       
+  <tr><td>doing </td><td>
+    Install instruction touch-up, finish documentation
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
 # 2022.03.28
 
 ## TEAM: PORTFOLIO HUB

@@ -8,7 +8,7 @@
    Finalize for code freeze and merge 
   </td>       
   <tr><td>doing </td><td>
-    Finalize for code freeze and merge 
+    Work on slides/presentation
   </td>   
   <tr><td>blockers</td><td>
     None
@@ -21,7 +21,7 @@
     Finalize for code freeze and merge 
   </td>       
   <tr><td>doing </td><td>
-    Finalize for code freeze and merge 
+    Work on slides/presentation
   </td>   
   <tr><td>blockers</td><td>
     None
@@ -34,7 +34,7 @@
     Finalize for code freeze and merge 
   </td>       
   <tr><td>doing </td><td>
-   Finalize for code freeze and merge 
+   Work on slides/presentation
   </td>   
   <tr><td>blockers</td><td>
     None
@@ -47,7 +47,7 @@
     Finalize for code freeze and merge 
   </td>       
   <tr><td>doing </td><td>
-    Finalize for code freeze and merge 
+    Work on slides/presentation
   </td>   
   <tr><td>blockers</td><td>
     None
@@ -60,7 +60,7 @@
     Finalize for code freeze and merge 
   </td>       
   <tr><td>doing </td><td>
-    Finalize for code freeze and merge 
+    Work on slides/presentation
   </td>   
   <tr><td>blockers</td><td>
     Make sure to push custom objects.
@@ -73,7 +73,7 @@
    Finalize for code freeze and merge 
   </td>       
   <tr><td>doing </td><td>
-    Finalize for code freeze and merge 
+    Work on slides/presentation
   </td>   
   <tr><td>blockers</td><td>
     None
@@ -86,7 +86,7 @@
     Finalize for code freeze and merge 
   </td>       
   <tr><td>doing </td><td>
-     Finalize for code freeze and merge 
+     Work on slides/presentation
   </td>   
   <tr><td>blockers</td><td>
     None

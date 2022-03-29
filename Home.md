@@ -66,5 +66,9 @@
 
   * [Exam Hub Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Exam-Hub-Documentation) ( Updated - Iteration X )
 
+  ### Portfolio Hub Package
+
+  * [Portfolio Hub Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Documentation) ( Updated - Iteration XI )
+
 ***
 ###  <p align="center">[Archive](https://github.com/revaturelabs/TrialoftheTitans/wiki/Archive)</p>

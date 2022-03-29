@@ -5,10 +5,10 @@
 ### Gabe
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-   Finished the component syling to fit wireframe.
+   Finalize for code freeze and merge 
   </td>       
   <tr><td>doing </td><td>
-    Help others wire components all together.
+    Finalize for code freeze and merge 
   </td>   
   <tr><td>blockers</td><td>
     None
@@ -18,10 +18,10 @@
 ### Mohammed
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    Finished Education component styling.
+    Finalize for code freeze and merge 
   </td>       
   <tr><td>doing </td><td>
-    Help bring protfolio together.
+    Finalize for code freeze and merge 
   </td>   
   <tr><td>blockers</td><td>
     None
@@ -31,10 +31,10 @@
 ### Gabriela
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    Implemented the changes that were advised on About Me component.
+    Finalize for code freeze and merge 
   </td>       
   <tr><td>doing </td><td>
-    Interview and finalize the About Me changes.
+   Finalize for code freeze and merge 
   </td>   
   <tr><td>blockers</td><td>
     None
@@ -44,10 +44,10 @@
 ### Drew
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    Finalized component CSS.
+    Finalize for code freeze and merge 
   </td>       
   <tr><td>doing </td><td>
-    Help out where needed with getting together all the components.
+    Finalize for code freeze and merge 
   </td>   
   <tr><td>blockers</td><td>
     None
@@ -57,10 +57,10 @@
 ### Sean
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    Tried to implement the idea of changing profile picture picture on portfolio, scrapped it.
+    Finalize for code freeze and merge 
   </td>       
   <tr><td>doing </td><td>
-    Put the page together and completing our feature.
+    Finalize for code freeze and merge 
   </td>   
   <tr><td>blockers</td><td>
     Make sure to push custom objects.
@@ -70,10 +70,10 @@
 ### David
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-   Touched up the projects component, made some comments.
+   Finalize for code freeze and merge 
   </td>       
   <tr><td>doing </td><td>
-    Put all components together.
+    Finalize for code freeze and merge 
   </td>   
   <tr><td>blockers</td><td>
     None
@@ -83,10 +83,10 @@
 ### Mountain
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    Worked on updating skills feature.
+    Finalize for code freeze and merge 
   </td>       
   <tr><td>doing </td><td>
-     Complete the strengths component.
+     Finalize for code freeze and merge 
   </td>   
   <tr><td>blockers</td><td>
     None

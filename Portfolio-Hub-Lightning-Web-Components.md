@@ -161,7 +161,7 @@ Methods:
 
 Classes:
 * honorsAwardsCardHelper.cls:
- * 
+ * Retrieves the Award Name and Date Received with a given user.
 
 Triggers:
 * updateUserTrigger.trigger:

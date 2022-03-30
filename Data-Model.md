@@ -22,6 +22,7 @@
 
 Why SO many lookups to the User Object?
 * This is how you tell which field belongs to which user so you dont pull things that dont belong to the logged in user.
+
 ![Iteration XI Portfolio ERD](https://i.imgur.com/cC50nua.png)
 
 

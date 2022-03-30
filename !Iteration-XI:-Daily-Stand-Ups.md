@@ -1,3 +1,224 @@
+# 2022.03.30
+
+## TEAM: PORTFOLIO HUB
+ 
+### Gabe
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+   
+  </td>       
+  <tr><td>doing </td><td>
+    
+  </td>   
+  <tr><td>blockers</td><td>
+    
+  </td></tr>    
+</table>
+
+### Mohammed
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    
+  </td>       
+  <tr><td>doing </td><td>
+    
+  </td>   
+  <tr><td>blockers</td><td>
+    
+  </td></tr>    
+</table>
+
+### Gabriela
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+     
+  </td>       
+  <tr><td>doing </td><td>
+   
+  </td>   
+  <tr><td>blockers</td><td>
+    
+  </td></tr>    
+</table>
+
+### Drew
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+     
+  </td>       
+  <tr><td>doing </td><td>
+    
+  </td>   
+  <tr><td>blockers</td><td>
+    
+  </td></tr>    
+</table>
+
+### Sean
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    
+  </td>       
+  <tr><td>doing </td><td>
+    
+  </td>   
+  <tr><td>blockers</td><td>
+    
+  </td></tr>    
+</table>
+
+### David
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+	 
+  </td>       
+  <tr><td>doing </td><td>
+    
+  </td>   
+  <tr><td>blockers</td><td>
+    
+  </td></tr>    
+</table>
+
+### Mountain
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+     
+  </td>       
+  <tr><td>doing </td><td>
+     
+  </td>   
+  <tr><td>blockers</td><td>
+    
+  </td></tr>    
+</table>
+
+
+
+## TEAM: TESTING AND REPORTING
+
+### Matthew
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+      
+  </td>       
+  <tr><td>doing </td><td>
+     
+  </td>   
+  <tr><td>blockers</td><td>
+    
+  </td></tr>    
+</table>
+
+### Michael Scott
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+     
+  </td>       
+  <tr><td>doing </td><td>
+     
+  </td>   
+  <tr><td>blockers</td><td>
+    
+  </td></tr>    
+</table>
+
+### Luz
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>    
+    
+  </td>       
+  <tr><td>doing </td><td>
+    
+  </td>   
+  <tr><td>blockers</td><td>
+    
+  </td></tr>    
+</table>
+
+### Marty
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    
+  </td>       
+  <tr><td>doing </td><td>
+    
+  </td>   
+  <tr><td>blockers</td><td>
+    
+  </td></tr>    
+</table>
+
+### Whitney
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+     
+  </td>       
+  <tr><td>doing</td><td>
+     
+  </td>   
+  <tr><td>blockers</td><td>
+    
+  </td></tr>    
+</table>
+
+
+
+## TEAM: EXAM WORK
+
+### Eli
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    
+  </td>       
+  <tr><td>doing </td><td>
+     
+  </td>   
+  <tr><td>blockers</td><td>
+    
+  </td></tr>    
+</table>
+
+### Mushfiqus
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    
+  </td>       
+  <tr><td>doing </td><td>
+    
+  </td>   
+  <tr><td>blockers</td><td>
+    
+  </td></tr>    
+</table>
+
+### Patrick
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    
+  </td>       
+  <tr><td>doing </td><td>
+    
+  </td>   
+  <tr><td>blockers</td><td>
+    
+  </td></tr>    
+</table>
+
+### Michael Siri
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    
+  </td>       
+  <tr><td>doing </td><td>
+    
+  </td>   
+  <tr><td>blockers</td><td>
+    
+  </td></tr>    
+</table>
+
+
 # 2022.03.29
 
 ## TEAM: PORTFOLIO HUB

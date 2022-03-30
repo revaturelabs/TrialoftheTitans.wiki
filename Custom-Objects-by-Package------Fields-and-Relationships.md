@@ -7,9 +7,9 @@ _Core package refers to the Trial of the Titans Package_
 
 | Field Label      | API Name        | Data Type           | In Package |
 |------------------|-----------------|---------------------|------------|
-| About Me Record Name     | Name            | Text(255), required |Portfolio |
-| About Me           | About_Me__c       | Rich Text Area(32768)            | Portfolio  |
-| User           | User__c       | Lookup(User)              | Portfolio  |
+| About Me Record Name| Name         | Text(255), required |Portfolio   |
+| About Me         | About_Me__c     | Rich Text Area(32768)| Portfolio |
+| User             | User__c         | Lookup(User)        | Portfolio  |
 
 
 ## Account (API Name: Account)
@@ -76,7 +76,7 @@ _Child Relations_
 | Certification Exam | Certification_Exam__c| Master-Detail(Certification Exam) | TitanHub| 
 | Date Issued        | Date_Issued__c       | Date                   |Core, TitanHub|
 | Image URL          | Image_URL__c         | Text(140)              |Core, TitanHub|
-| List Label          | List_Label__c       | Formula(Certification_Exam__r.Name & “--” & TEXT(Date_Issued__c)| Portfolio  |
+| List Label         | List_Label__c        | Formula(Certification_Exam__r.Name & “--” & TEXT(Date_Issued__c)| Portfolio  |
 | User               | User__c              | Lookup(User)           |Core, TitanHub|
 | Verification Site  | Verification_Site__c | Text(60)               |Core, TitanHub|
 

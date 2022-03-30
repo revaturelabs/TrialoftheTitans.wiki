@@ -167,6 +167,10 @@ Triggers:
 * updateUserTrigger.trigger:
  * Trigger that inserts the user ID in the Award object when a new record is created.
 
+Custom Object:
+* Award__C:
+ * Includes custom fields 
+
 ***
 
 ### lwcprojects

@@ -7,7 +7,7 @@ _Core package refers to the Trial of the Titans Package_
 
 | Field Label      | API Name        | Data Type           | In Package |
 |------------------|-----------------|---------------------|------------|
-| About Me Record Name     | Name            | Text(255), required | |
+| About Me Record Name     | Name            | Text(255), required |Portfolio |
 | About Me           | About_Me__c       | Rich Text Area(32768)            | Portfolio  |
 | User           | User__c       | Lookup(User)              | Portfolio  |
 

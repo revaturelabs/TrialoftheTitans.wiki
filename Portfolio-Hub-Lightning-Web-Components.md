@@ -191,6 +191,15 @@ Variables:
 *  newProjectNameVAR - stores the name of the new project the user wants to add
 *  AllProjects - stores the list of all the projects
 
+Methods:
+* handleChange(event) - saves whatever the user writes
+* handleSaveProject(e) - updates the project desc when user hits save
+* deleteProject(e) - deletes project when user clicks delete
+* createProject() - adds a new project when user creates new project
+* showAddModal() - toggels the add new project modal
+* newProjectName(e) - saves new project name user entered
+* showAllModal() - toggels the show all projects modal and makes call to apex class to get those projects
+
 Classes:
 * portfolioProjectHelper.cls
   * APEX class to fetch the projects that the user owns based on the User custom field on the Projects object. Also includes methods to delete and update projects. 

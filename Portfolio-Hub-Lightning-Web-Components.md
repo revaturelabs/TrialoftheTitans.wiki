@@ -88,11 +88,11 @@ Classes:
 
 Fields needed on the Custom_Skill__c custom object for functionality:
 * Field Label    Name          ------Text Area
-  * API Name    Name
+  * API Name :   Name
 * Field Label    Skill Number  -------Auto Number
-  * API Name    Progress__c 
+  * API Name :   Skill_Number__c 
 * Field Label    Progress      -------Number
-  * API Name    Progress__c
+  * API Name :   Progress__c
 
 Fields needed on the Category__c custom object for functionality:
 * Field Label    Name          ------Text Area

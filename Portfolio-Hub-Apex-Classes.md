@@ -131,7 +131,11 @@ Description:
 * methods for the Project Componnent for the portfolio used to retrieve,add,edit and delete projects
 
 Methods:
-* 
+* getProjects() - returns latest 3 projects owned by the logged in user
+* getALLProjects() - returns all projects owned by the logged in user
+* createProjects(String newProjectName) - creates a new project record to the org
+* setProjects(String ProjectInput, String projectName) - updates the description field for project in the org
+* deleteProjects(String ProjectName) - deletes a project record
 
 - [X] Tests Written?
 

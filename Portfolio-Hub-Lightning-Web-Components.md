@@ -67,12 +67,9 @@ Description:
 
 Variables:
 * category: the value that stores the data from the wire
-* valueId:
-* progressNumber:
-* progressNum: 
-* isModalOpen: 
-* isSkillsModalOpen: 
-* wireRes: 
+* @track isModalOpen: 
+* @track isSkillsModalOpen: 
+* @track wireRes: 
 * objectName:
 * nameField: 
 * skillCategory: 

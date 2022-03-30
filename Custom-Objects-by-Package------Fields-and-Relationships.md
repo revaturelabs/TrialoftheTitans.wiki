@@ -66,6 +66,14 @@ _Child Relations_
 | User             | User__c         | Lookup(User)        |Portfolio   |
 ***
 
+## Category (API Name: Category__c)
+
+| Field Label      | API Name        | Data Type           | In Package |
+|------------------|-----------------|---------------------|------------|
+| Category Name    | Name            | Text(255), required |Portfolio   |
+| User             | User__c         | Lookup(User)        |Portfolio   |
+***
+
 ## Certification (API Name: Certification__c)
 
 | Field Label        | API Name             | Data Type              | In Package |
@@ -178,6 +186,16 @@ _Child Relations_
 |Cohorts__r	    |Cohort__c	      |Curriculum__c|
 |Titans__r	    |Titan__c	      |Curriculum__c|
 
+***
+## Custom Skill (API Name: Custom_Skill__c)
+
+| Field Label      | API Name        | Data Type           | In Package |
+|------------------|-----------------|---------------------|------------|
+| Category         | Category__c     | Master-Detail(Category)|Portfolio   |
+| Custom Skill Name| Name            | Text(255), required |Portfolio   |
+| Progress         | Progress__c     | Number(18,0)        |Portfolio   |
+| Skill Number     | Skill_Number__c | Autonumber          |Portfolio   |
+| User             | User__c         | Lookup(User)        |Portfolio   |
 ***
 
 ## Education (API Name: Education__c)

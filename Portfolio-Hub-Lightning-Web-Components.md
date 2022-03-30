@@ -162,8 +162,8 @@ Variables:
 *  AllProjects - stores the list of all the projects
 
 Classes:
-* TestDataClass.cls
-  * APEX class to fetch the names of the skills and categories, as well as the skill number and progress. Also includes the setter method for the progress bar. 
+* portfolioProjectHelper.cls
+  * APEX class to fetch the projects that the user owns based on the User custom field on the Projects object. Also includes methods to delete and update projects. 
 
 ***
 

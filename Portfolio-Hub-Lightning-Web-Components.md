@@ -75,9 +75,11 @@ Methods:
 
 ### skills
 Description:
-* Flags question for trainer review, and marks it in the exam overview.
-* Brings up modal to have the test taker select category and leave notes before sending to apex class to mark question. 
-* (Note*: Iteration 8 also wanted to use sub category, however due to them not showing it in their presentation it was assumed it was not functional. Therefore, it was not included in this component due to time constraints, but it's a relatively easy add.)
+* Displays custom skills organized in categories for client to view.
+* Brings up modal to add new skill or category.
+* Has progress bar for each skill that is editable and changes the Progress field on the Custom_Skill__c object. 
+* Can delete categories and skills. 
+
 
 Variables:
 * category: the value that stores the data from the wire
@@ -100,13 +102,17 @@ Classes:
 * TestDataClass.cls
   * APEX class to fetch the names of the skills and categories, as well as the skill number and progress. Also includes the setter method for the progress bar. 
 
-Fields needed on the Exam question object for functionality:
+Fields needed on the Custom_Skill__c custom object for functionality:
 * Field Label    Name          ------Text Area
   * API Name    Name
 * Field Label    Skill Number  -------Auto Number
   * API Name    Progress__c 
 * Field Label    Progress      -------Number
   * API Name    Progress__c
+
+Fields needed on the Category__c custom object for functionality:
+* Field Label    Name          ------Text Area
+  * API Name    Name
 
 
 ***

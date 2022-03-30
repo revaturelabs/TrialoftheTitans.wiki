@@ -150,7 +150,16 @@ Description:
 * List button to display all projects in a modal
 
 Variables:
-* 
+*  wirevalue - a variable to allow refreshapex to work
+*  projects - stores the list of the latest 3  projects
+*  exist - boolean to check if any projects are returned from the apex class
+*  projectDesc - stores any changes the user does to a project description
+*  error - stores any errors that come from the apex class
+*  projectName - stores the name of the project the user wants to delete
+*  AddModal - boolean to toggel the adding new project modal
+*  AllModal - boolean to toggel the show all projects modal
+*  newProjectNameVAR - stores the name of the new project the user wants to add
+*  AllProjects - stores the list of all the projects
 
 Private Methods:
 * 

@@ -8,14 +8,14 @@ KEY:
 ❌: Documentation is outdated 
 ```
 Quick Access
-* ✔️portfolioHubHeroInfo
-* ✔️aboutMeCMP
-* ✔️strengths
-* ✔️skills
-* ✔️portfolioeducation
-* ✔️portfolioexperience
-* ✔️honorsAwardsCard
-* ✔️lwcprojects
+* ✔️[portfolioHubHeroInfo](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Lightning-Web-Components#portfoliohubheroinfo)
+* ✔️[aboutMeCMP](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Lightning-Web-Components#aboutmecmp)
+* ✔️[strengths](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Lightning-Web-Components#strengths)
+* ✔️[skills](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Lightning-Web-Components#skills)
+* ✔️[portfolioeducation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Lightning-Web-Components#portfolioeducation)
+* ✔️[portfolioexperience](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Lightning-Web-Components#portfolioexperience)
+* ✔️[honorsAwardsCard](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Lightning-Web-Components#honorsawardscard)
+* ✔️[lwcprojects](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Lightning-Web-Components#lwcprojects)
 
 ### portfolioHubHeroInfo
 Description:

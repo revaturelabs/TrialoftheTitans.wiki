@@ -111,28 +111,67 @@ Fields needed on the Category__c custom object for functionality:
 
 ### portfolioeducation
 Description:
-* 
+* Shows the education credentials of a person.
+* Displays a modal when the plus icon is clicked.
+* User can cancel input, however once they click an entry is made to the component and record is saved.
+* An entry can be deleted by clicking on the trash on the right hand side of each entry.
 
 Variables:
-*
+* modalChecker: boolean, used for conditional rendering of modal.
+* educationObject: references the imported Education__c custom object.
+* userField: references the imported User field.
+* educationField: references the imported Education field.
+* majorField: references the imported Major field.
+* degreeField: references the imported Degree field.
+* gpaField: references the imported  Gpa field.
+* dateGraduatedField: references the imported  DateGraduated field.
+* education: holder for the wire data.
+* wireValue: used in the wire method.
 
 Methods:
-* 
+* educationList(): used for the wire method.
+* modalOpener(): used to open the modal, changes modalChecker value to true.
+* modalCloser(): used to close the modal, changes modalChecker value to false.
+* handleSuccess(): used when clicking save on the form. Creates or updates a record and does a toast event.
+* handleDelete(): used when clicking on the trash icon of the component. Deletes entry and does a toast event.
 
+Apex Classes:
+* GetEducationInformation: contains the returnEducationList() method that provides the education data.
+
+Apex Trigger:
+* educationUserTrigger: done on the Education__c object and connects entry to a user.
 ***
 
 ### portfolioexperience
 Description:
-* 
+* Shows the employment history of a person.
+* Displays a modal when the plus icon is clicked.
+* User can cancel input, however once they click an entry is made to the component and record is saved.
+* An entry can be deleted by clicking on the trash on the right hand side of each entry.
 
 Variables:
-* 
-
-Following variables are passed by parent component:
-*
+* modalChecker: boolean, used for conditional rendering of modal.
+* experienceObject: references the imported Experience__c custom object.
+* companyField: references the imported Company field.
+* positionField: references the imported Position field.
+* startDateField: references the imported Start_Date field.
+* endDateField: references the imported End_Date field.
+* experience: holder for the wire data.
+* wireValue: used in the method.
 
 Methods:
-* 
+* experienceList(): used for the wire method.
+* modalOpener(): used to open the modal, changes modalChecker value to true.
+* modalCloser(): used to close the modal, changes modalChecker value to false.
+* handleSuccess(): used when clicking save on the form. Creates or updates a record and does a toast event.
+* handleDelete(): used when clicking on the trash icon of the component. Deletes entry and does a toast event.
+
+Apex Classes:
+* GetExperienceInformation: contains the returnExperienceList() method that provides the experience data.
+
+Apex Trigger:
+* experienceUserTrigger: done on the Experience__c object and connects entry to a user.
+
 
 ***
 

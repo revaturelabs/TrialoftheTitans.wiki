@@ -148,17 +148,16 @@ Description:
 
 Variables:
 * isShowingModal: Boolean value that changes either open or close modal
-* awardsList:
+* awardsList: Used to retrieve data.
 * nameField: Equal to the name field on the object record
 * receivedDate: Equal to the date field on the object record
-* wireValue:
+* wireValue:  Necessary to use refreshapex function.
 
 Methods:
 * openModal(): Method that opens the modal by switching Boolean value to true.
 * closeModal(): Method that closes the modal by switching the Boolean value to false.
-* handleSuccess(): Saves the value to the page and sends t 
-* handleDelete():
-*
+* handleSuccess(): Saves the value to the page and sends to org. Also closed modal.
+* handleDelete(): Deletes value from the page and the org. Also shows toast event.
 
 Classes:
 * honorsAwardsCardHelper.cls:

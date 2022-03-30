@@ -3,6 +3,7 @@
 ***
 
 ## Installation Instructions
+* Development environment instructions are now included in site setup, see below
 * Deprecated by Iteration XI: [Development Environment Instructions](https://github.com/revaturelabs/TrialoftheTitans/wiki/Development-Environment-Instructions) ( Updated - Iteration X )
 
 ### Site Setup

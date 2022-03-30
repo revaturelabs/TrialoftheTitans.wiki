@@ -83,15 +83,15 @@ Variables:
 * categoryUser: 
 
 Methods:
-* handleSuccess()
-* handleSkillSuccess()
-* openModal()
-* closeModal()
-* submitDetails()
-* closeSkillsModal()
-* openSkillsModal()
-* handleDelete(event)
-* handleDeleteSkill(event)
+* handleSuccess():
+* handleSkillSuccess():
+* openModal():
+* closeModal():
+* submitDetails():
+* closeSkillsModal():
+* openSkillsModal():
+* handleDelete(event):
+* handleDeleteSkill(event):
 
 Classes:
 * TestDataClass.cls

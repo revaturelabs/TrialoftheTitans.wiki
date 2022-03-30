@@ -137,8 +137,7 @@ Methods:
 * setProjects(String ProjectInput, String projectName) - updates the description field for project in the org
 * deleteProjects(String ProjectName) - deletes a project record
 
-- [X] Tests Written?
-
-Code Coverage 100% 
+- [] Tests Written?
+ 
 
 ***

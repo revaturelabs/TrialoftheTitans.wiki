@@ -82,6 +82,17 @@ Variables:
 * categoryName: 
 * categoryUser: 
 
+Methods:
+* handleSuccess()
+* handleSkillSuccess()
+* openModal()
+* closeModal()
+* submitDetails()
+* closeSkillsModal()
+* openSkillsModal()
+* handleDelete(event)
+* handleDeleteSkill(event)
+
 Classes:
 * TestDataClass.cls
   * APEX class to fetch the names of the skills and categories, as well as the skill number and progress. Also includes the setter method for the progress bar. 

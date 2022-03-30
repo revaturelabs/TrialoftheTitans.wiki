@@ -80,34 +80,34 @@ Description:
 * (Note*: Iteration 8 also wanted to use sub category, however due to them not showing it in their presentation it was assumed it was not functional. Therefore, it was not included in this component due to time constraints, but it's a relatively easy add.)
 
 Variables:
-* maxNotesLength: max length of notes
-* categoryValue: Current value of the catagory list. used to pass into apex to set object field
-* categoryList: full lists of the global value set for the category list
-* flagNotes: Notes to be passed into apex to set text area on object
-* recordId: ID of the current question. 
-* flagInProgress: boolean used to track state of object. When recordId is false this will show error when button is clicked
-* submitted: Depracated
-* noteState: Depracated
-* submittedState: Depracated
-* objectInfo: used to pull picklist fields to be assigned to a list to be used in the combobox
+* category: the value that stores the data from the wire
+* valueId:
+* progressNumber:
+* progressNum: 
+* isModalOpen: 
+* isSkillsModalOpen: 
+* wireRes: 
+* objectName:
+* nameField: 
+* skillCategory: 
+* skillUser: 
+* skillProgress: 
+* categoryObject: 
+* categoryName: 
+* categoryUser: 
 
 Classes:
-* Question Flag update
-  * APEX class to update the question's IsFlagged, Flag Notes, and the Flag_Category__c. 
+* TestDataClass.cls
+  * APEX class to fetch the names of the skills and categories, as well as the skill number and progress. Also includes the setter method for the progress bar. 
 
 Fields needed on the Exam question object for functionality:
-* Field Label    IsFlagged     ------checkbox
-  * API Name    IsFlagged__c
-* Field Label    Flag Notes  -------Text Area
-  * API Name    Flag_Notes__c 
-* Field Label    Flag Category-------picklist
-  * API Name    Flag_Category__c
+* Field Label    Name          ------Text Area
+  * API Name    Name
+* Field Label    Skill Number  -------Auto Number
+  * API Name    Progress__c 
+* Field Label    Progress      -------Number
+  * API Name    Progress__c
 
-Flag category has a global picklist for these values:
-* Formatting
-* Missing Info
-* Outdated
-* Text
 
 ***
 

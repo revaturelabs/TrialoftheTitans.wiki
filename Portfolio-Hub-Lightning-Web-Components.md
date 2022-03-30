@@ -178,61 +178,6 @@ Methods:
 
 ***
 
-### GIFT Import
-Description: 
-* Used to import files in GIFT format to create exam questions in the database. The questions are linked to a titan that is selected before importing the GIFT formatted text file. 
-
-Functions:
-* connectedCallback() - Uses the AuraGIFTImportController to get the values from Salesforce for the Titan and Technology picklists.
-* titanOptions() - Uses values from connectedCallback in order to display a picklist for Titans.
-* techOptions() - Uses values from connectedCallback to display the selected Titan's technology.
-* handleChange(event) - When switching the selected titan, will also switch the technology to match.
-* handleNext(event) - When user clicks the next button, will switch to the upload page.
-* handleUploadFile(event) - When the user uploads a file, a file reader gets the content and sends it to the splitString function.
-* splitString(string) - Takes the string form of the uploaded file and parses it into individual questions, then sends the questions along with the selected Titan and Technology to the apex controller AuraGIFTImportController.
-* handleCancel(event) - When user clicks the cancel button on the upload screen, will send user back to the main screen and set variables back to initial values.
-* handleSubmit(event) - When user clicks submit, will first check to see if there is an uploaded file, displaying an error if no file is selected. If there is a file, will call the submitQuestionList function to save to the database, return the user to the main screen, and display how many questions were imported and how many were updated. 
-* submitQuestionList(questions, titan) - Calls the apex controller to save the questions in the Exam_Question__c object.
-
-Notes:
-* Need at least one Titan in the system for component to work
-
-***
-
-### Exam Creation ⚠️
-Description: 
-* Create Exams and creating exam pools assignment to assign questions pools to exam.
-
-Attributes:
-* searchKeyword (String) - User search bar string.
-* examId (String) - The exam Id of the exam user created.
-* numberToPull (Integer[]) - Array of integer, hold number of questions they want to pull from each pool.
-* questionPoolMap (Map) - Map with page number as key and list of question pools as value, 10 questions pool each page.
-* questionPool (List) - List of question pools currently on display.
-* currentPage (Integer) - Current page of the questions pool table.
-* isLastPage (Boolean) - Boolean that will be updated when at the last page.
-* poolDataColumns (List) - List of columns objects, use to customize question pools(left) lightning datatable.
-* questionShow (List) - List of exam questions of the selected pool.
-* questionDataColuns (List) - list of columns objects, use to customize exam questions(right) lightning datatable.
-* draftValuesMap (Map) - Map with poolId as key, and the amount of questions the user wants from a pool as value.
-* examCreated (Boolean) - Used with aura:if to change page.eq
-
-Private Methods:
-* Init() - Used to initialize the poolDataColumns and questionDataColumns. Also grab the question pool records.
-* ShowQuestionInPool() - Display questions on the right table when a question pool is selected.
-* HandleSuccess() - Change display and save examId.
-* HandleCreation() - Send information to Aura Controller to create exam pool assignment.
-* UpdateQuestionQuantity() - Update draftValuesMap everytime a user input a number of the question pool.
-* HandlePrev() - go to previous page on the question pools table.
-* HandleNext() - go to next page on the question pools table.
-
-Helper Methods:
-* GetQuestionPools(component) - get question pools from server, set page, and set questionPool and Map
-* ShowQuestion(component, payload) - get exam questions from server, set questionShow
-* CreateExamAssignment(component, draftValuesMap, examId) - send map to server to create exam pool assignment records.
-
-***
-
 ### honorsAwardsCard
 Description: 
 * The components will display table of question records and will allow users to add questions to the existing pools.

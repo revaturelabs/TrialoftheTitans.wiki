@@ -99,65 +99,65 @@
 ### Matthew
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-      
+     Finished up slides, worked on presentation
   </td>       
   <tr><td>doing </td><td>
-     
+     Work on script, presentation for tomorrow
   </td>   
   <tr><td>blockers</td><td>
-    
+    None
   </td></tr>    
 </table>
 
 ### Michael Scott
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-     
+     Finished up slides, worked on presentation
   </td>       
   <tr><td>doing </td><td>
-     
+     Work on script, presentation for tomorrow
   </td>   
   <tr><td>blockers</td><td>
-    
+    None
   </td></tr>    
 </table>
 
 ### Luz
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>    
-    
+    Finished up slides, worked on presentation
   </td>       
   <tr><td>doing </td><td>
-    
+     Work on script, presentation for tomorrow
   </td>   
   <tr><td>blockers</td><td>
-    
+    None
   </td></tr>    
 </table>
 
 ### Marty
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    
+    Finished up slides, worked on presentation
   </td>       
   <tr><td>doing </td><td>
-    
+     Work on script, presentation for tomorrow
   </td>   
   <tr><td>blockers</td><td>
-    
+    None
   </td></tr>    
 </table>
 
 ### Whitney
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-     
+     Finished up slides, worked on presentation
   </td>       
-  <tr><td>doing</td><td>
-     
+  <tr><td>doing </td><td>
+     Work on script, presentation for tomorrow
   </td>   
   <tr><td>blockers</td><td>
-    
+    None
   </td></tr>    
 </table>
 
@@ -168,52 +168,52 @@
 ### Eli
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    
+    Worked on slide for presentation
   </td>       
   <tr><td>doing </td><td>
-     
+     Worked on script, P3 presentation
   </td>   
   <tr><td>blockers</td><td>
-    
+    Internet is out
   </td></tr>    
 </table>
 
 ### Mushfiqus
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    
+    Worked on slide for presentation
   </td>       
   <tr><td>doing </td><td>
-    
+     Worked on script, P3 presentation
   </td>   
   <tr><td>blockers</td><td>
-    
+    None
   </td></tr>    
 </table>
 
 ### Patrick
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    
+    Worked on slide for presentation
   </td>       
   <tr><td>doing </td><td>
-    
+     Worked on script, P3 presentation
   </td>   
   <tr><td>blockers</td><td>
-    
+    None
   </td></tr>    
 </table>
 
 ### Michael Siri
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    
+    Worked on slide for presentation
   </td>       
   <tr><td>doing </td><td>
-    
+     Worked on script, P3 presentation
   </td>   
   <tr><td>blockers</td><td>
-    
+    None
   </td></tr>    
 </table>
 

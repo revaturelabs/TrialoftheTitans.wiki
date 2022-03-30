@@ -2,13 +2,14 @@
 
 ***
 
-## Installation Instructions
-* Development environment instructions are now included in site setup, see below
-* Deprecated by Iteration XI: [Development Environment Instructions](https://github.com/revaturelabs/TrialoftheTitans/wiki/Development-Environment-Instructions) ( Updated - Iteration X )
+## Installation and Site Setup Instructions
+* Please use the following link to access Installation and Setup Instructions:
+* [Installation and Setup](https://github.com/revaturelabs/TrialoftheTitans/wiki/Iteration-XI-Setup-Instructions)
 
-### Site Setup
-* [Site Setup](https://github.com/revaturelabs/TrialoftheTitans/wiki/Iteration-XI-Setup-Instructions)
-* Deprecated by Iteration XI: [Site Setup](https://github.com/revaturelabs/TrialoftheTitans/wiki/Site-Setup) ( Updated - Iteration X )
+
+#### Deprecated Installation and Site Setup Instructions
+* Deprecated by Iteration XI: [Development Environment Instructions](https://github.com/revaturelabs/TrialoftheTitans/wiki/Development-Environment-Instructions)
+* Deprecated by Iteration XI: [Site Setup](https://github.com/revaturelabs/TrialoftheTitans/wiki/Site-Setup)
 
 ***
 

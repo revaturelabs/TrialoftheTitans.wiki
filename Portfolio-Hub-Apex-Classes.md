@@ -128,7 +128,7 @@ Code Coverage 100%
 
 ### portfolioHelper
 Description: 
-* 
+* methods for the Project Componnent for the portfolio used to retrieve,add,edit and delete projects
 
 Methods:
 * 

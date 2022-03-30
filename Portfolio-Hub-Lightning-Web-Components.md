@@ -168,8 +168,11 @@ Triggers:
  * Trigger that inserts the user ID in the Award object when a new record is created.
 
 Custom Object:
-* Award__C:
- * Includes custom fields 
+* Award__c:
+ * Used to store the Award Name and Date Received fields on the component to the org. Includes the following custom / standard fields:
+  * Date Received (API: Date_Received__c) -- Stores the date the award was received
+  * User (API: User__c) Records the user who is on the org
+  * Award Name (API: Name) -- Standard text field that stores the name of the award
 
 ***
 

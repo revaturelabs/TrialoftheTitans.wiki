@@ -130,13 +130,32 @@ Methods:
 
 ### honorsAwardsCard
 Description: 
-* 
+* Displays and honors and awards the client wishes to showcase
+* Add button brings up modal with LWC record-edit-form to fill out award name and date received.
+* Save button stores information on the Portfolio page, as well as in a custom object Award__c within Salesforce org.
+* Delete button deletes information on the Portfolio page, as well as the record with the Award__C object.
 
 Variables:
-* 
+* isShowingModal: Boolean value that changes either open or close modal
+* awardsList:
+* nameField: Equal to the name field on the object record
+* receivedDate: Equal to the date field on the object record
+* wireValue:
 
 Methods:
-* 
+* openModal(): Method that opens the modal by switching Boolean value to true.
+* closeModal(): Method that closes the modal by switching the Boolean value to false.
+* handleSuccess(): Saves the value to the page and sends t 
+* handleDelete():
+*
+
+Classes:
+* honorsAwardsCardHelper.cls:
+ * 
+
+Triggers:
+* updateUserTrigger.trigger:
+ * Trigger that inserts the user ID in the Award object when a new record is created.
 
 ***
 

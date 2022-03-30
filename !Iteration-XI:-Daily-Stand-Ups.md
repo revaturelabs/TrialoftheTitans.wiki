@@ -5,94 +5,93 @@
 ### Gabe
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-   
+	Build slide deck for presentation
   </td>       
   <tr><td>doing </td><td>
-    
+   Finish presentation and practice 
   </td>   
   <tr><td>blockers</td><td>
-    
+    None
   </td></tr>    
 </table>
 
 ### Mohammed
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    
+   Build slide deck for presentation 
   </td>       
   <tr><td>doing </td><td>
-    
+   Finish presentation and practice 
   </td>   
   <tr><td>blockers</td><td>
-    
+    None
   </td></tr>    
 </table>
 
 ### Gabriela
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-     
+    Build slide deck for presentation 
   </td>       
   <tr><td>doing </td><td>
-   
+   Finish presentation and practice
   </td>   
   <tr><td>blockers</td><td>
-    
+    None
   </td></tr>    
 </table>
 
 ### Drew
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-     
+    Build slide deck for presentation 
   </td>       
   <tr><td>doing </td><td>
-    
+   Finish presentation and practice 
   </td>   
   <tr><td>blockers</td><td>
-    
+    None
   </td></tr>    
 </table>
 
 ### Sean
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    
+    Build slide deck for presentation
   </td>       
   <tr><td>doing </td><td>
-    
+   Finish presentation and practice 
   </td>   
   <tr><td>blockers</td><td>
-    
+    None
   </td></tr>    
 </table>
 
 ### David
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-	 
+	 Build slide deck for presentation
   </td>       
   <tr><td>doing </td><td>
-    
+   Finish presentation and practice 
   </td>   
   <tr><td>blockers</td><td>
-    
+    None
   </td></tr>    
 </table>
 
 ### Mountain
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-     
+     Build slide deck for presentation
   </td>       
   <tr><td>doing </td><td>
-     
+     Finish presentation and practice
   </td>   
   <tr><td>blockers</td><td>
-    
+    None
   </td></tr>    
 </table>
-
 
 
 ## TEAM: TESTING AND REPORTING

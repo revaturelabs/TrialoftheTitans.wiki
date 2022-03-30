@@ -18,3 +18,8 @@
 
 ![Project Portfolio ERD](https://user-images.githubusercontent.com/95704756/155032326-856b0d5e-253f-4379-ac59-2e9d3d3823f7.png)
 
+# Iteration XI Portfolio Data Model & ERD 
+
+![Iteration XI Portfolio ERD](https://i.imgur.com/cC50nua.png)
+
+

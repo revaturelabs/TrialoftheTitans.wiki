@@ -57,6 +57,14 @@ _Child Relations_
 |Hero_Assessments__r | Hero_Assessment__c|	Assessment__c|
 
 ***
+## Award (API Name: Award__c)
+
+| Field Label      | API Name        | Data Type           | In Package |
+|------------------|-----------------|---------------------|------------|
+| Award Name       | Name            | Text(255), required |Portfolio   |
+| Date Received    | Date_Received__c| Date                |Portfolio   |
+| User             | User__c         | Lookup(User)        |Portfolio   |
+***
 
 ## Certification (API Name: Certification__c)
 

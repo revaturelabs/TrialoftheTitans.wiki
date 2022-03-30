@@ -78,6 +78,8 @@ _Child Relations_
 | Field Label      | API Name        | Data Type           | In Package |
 |------------------|-----------------|---------------------|------------|
 | Certification Exam Name | Name     | Text(80)            | TitanHub   |
+| List Label          | List_Label__c       | Formula(Certification_Exam__r.Name & “--” & TEXT(Date_Issued__c)              | Portfolio  |
+
 
 _Child Relations_
 | Relationship Name  |  Object    | Field                    |

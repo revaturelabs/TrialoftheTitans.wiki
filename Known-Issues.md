@@ -1,14 +1,16 @@
 ***
-# Iteration X (New)
+# Updated By: Iteration XI
 
 ## Exam Interview
-* Confetti may overwork computer.
-* Submitting the exam only works for assigned exams.
-* Completed Exams & Submitting Exams should lead to result page.
+* Confetti may overwork computer. [Iteration X]
+* Submitting the exam only works for assigned exams. [Iteration X]
+* Completed Exams & Submitting Exams should lead to result page. [Iteration X]
 
 ## Titan Hub
-* Titan path should be expanded to include challenges and other QC features
+* Titan path should be expanded to include challenges and other QC features [Iteration X]
 
+## Portfolio Hub
+* The proggress bar on strengths doesnt automatically update when you edit the score. You need to press save twice for it to work properly. [Iteration XI]
 
 ***
 

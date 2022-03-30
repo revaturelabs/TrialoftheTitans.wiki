@@ -57,17 +57,18 @@ Code Coverage: 100%
 
 ### TestDataClass
 Description: 
-* 
+* This class is used to pull the names of each skill and category, as the Custom_Skill__c progress, and skill number fields. 
+* The class also has a setter method that updates the progress field in each Custom_Skill__c object.
 
 Public Methods:
-* 
+* setProgress(String autonumber, Integer progress)
+  * This method takes in an integer from the user input and a string of the auto number of a particular skill and sets the Progress__c field of that specific Custom_Skill__c to that integer. The Skill_Number__c field value is passed in as the autonumber to identify which Custom_Skill__c to update. 
+* retrieveCategories()
+  *  This method retrieves the Name field of all Category__c objects as well as the Name, Progress__c, and Skill_Number__c fields for every Custom_Skill__c object to use in a wire method and display in the Skill Matrix.
 
 Private Methods:
 * None
 
-- [x] Tests Written? 
-
-Code Coverage: 100%
 
 ***
 

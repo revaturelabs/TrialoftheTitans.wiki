@@ -161,11 +161,9 @@ Variables:
 *  newProjectNameVAR - stores the name of the new project the user wants to add
 *  AllProjects - stores the list of all the projects
 
-Private Methods:
-* 
-
-Helper Methods:
-* 
+Classes:
+* TestDataClass.cls
+  * APEX class to fetch the names of the skills and categories, as well as the skill number and progress. Also includes the setter method for the progress bar. 
 
 ***
 

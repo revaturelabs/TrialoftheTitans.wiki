@@ -143,7 +143,11 @@ Methods:
 ### lwcprojects
 
 Description: 
-*
+* Displays latest 3 projects by default
+* User can edit project descriptions by clicking save under the rich text area 
+* Add button opens up a modal to make a new project
+* Delete button to delete a project
+* List button to display all projects in a modal
 
 Variables:
 * 

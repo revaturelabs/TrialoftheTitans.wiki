@@ -1,7 +1,7 @@
 # Exam Section: Completed List
 
 * New ScratchOrg/Production Setup
-** Created Manifests
+* * Created Manifests
 > Removed previous iteration errors/typos
 
 * Exam Reactivity

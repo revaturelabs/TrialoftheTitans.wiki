@@ -237,7 +237,7 @@ The below instructions will help you in setting up Salesforce, changing required
 <img width="1201" alt="Hero profile Custom Object permissions" src="https://user-images.githubusercontent.com/94094697/161161663-628b6c5c-660e-4556-9626-399e5696eadf.png">
 
 
-* **Make sure to return to Steps 5 and 6 of the [Deployment section](https://github.com/revaturelabs/TrialoftheTitans/wiki/Iteration-XI-Setup-Instructions#salesforce-package-deploymentinstallation) and deploy the last manifest before proceeding further.**
+* **Make sure to return to Steps 5 and 6 of the [Deployment section](https://github.com/revaturelabs/TrialoftheTitans/wiki/Iteration-XI-Setup-Instructions#salesforce-package-deploymentinstallation) and deploy the last manifest and install PortfolioPackage before proceeding further.**
 
 
 </details>

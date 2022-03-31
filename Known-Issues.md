@@ -12,6 +12,7 @@
 ## Portfolio Hub
 * The proggress bar on strengths doesnt automatically update when you edit the score. You need to press save twice for it to work properly. [Iteration XI]
 * PortfolioHub is only viewable in the context of Hero. See "Songs of the Skald" user epic. [IterationXI]
+* Certification\_\_c.List_Label\_\_c (formula field combining Name and Date_Recieved\_\_c) should pull Name from Certification_Exam\_\_r, but the relationship is broken. Certification\_\_c is an Auto-Number, and therefor is not quite as relevant for context. [IterationXI]
 
 ***
 

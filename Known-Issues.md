@@ -11,6 +11,7 @@
 
 ## Portfolio Hub
 * The proggress bar on strengths doesnt automatically update when you edit the score. You need to press save twice for it to work properly. [Iteration XI]
+* PortfolioHub is only viewable in the context of Hero. See "Songs of the Skald" user epic. [IterationXI]
 
 ***
 

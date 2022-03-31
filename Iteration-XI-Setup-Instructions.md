@@ -224,8 +224,8 @@ The below instructions will help you in setting up Salesforce, changing required
 
 * Under the Select Profiles section, use the Search: dropdown and change it from “Internal” to “Customer”. 
 
-* In the left box, locate the “Customer Community User” profile, and add it to the right box. Scroll down and hit Save.<br>
-![CustomCommCapture](https://user-images.githubusercontent.com/18347294/160442384-11db8338-4030-48e6-9a3f-bcc1b8d1a266.JPG)
+* In the left box, locate the “Hero” profile, and add it to the right box. Scroll down and hit Save.<br>
+<img width="1070" alt="Adding Hero to Members" src="https://user-images.githubusercontent.com/94094697/161161984-2f82fb73-1152-4ef1-9536-d98cebcb1491.png">
 
 * On the left-hand side, click “Login & Registration." Scroll to the bottom where you will find a Checkbox labeled “Allow customers and partners to self-register”. Toggle this ON.<br>
    

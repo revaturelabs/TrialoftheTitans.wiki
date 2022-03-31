@@ -290,6 +290,12 @@ The below instructions will help you in setting up and creating a Community Site
 * When you search for the custom component you will use the search term lwcExamInterview. 
    
 * Drag this component to your page.
+
+### Step 4: Create Portfolio Page: <br>
+
+* Follow the same steps as above to create a new Blank single full-length-column Page. Here you will use "Portfolio" as the name and API name for the page.
+
+* Open Components, and search for 'app'. Drag the lone result from Custom Components into the Content section of the page
    
 * Click publish at the top right hand side of the page. Click Publish again in the modal that appears.
    

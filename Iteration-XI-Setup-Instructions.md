@@ -350,9 +350,9 @@ The below instructions will help you in setting up and creating a Test User for 
    
 * When the page loads add a working email and make sure their username and nickname are globally unique.
    
-* Change the License to Customer Community User
+* Change the License to Customer Community
    
-* Change the Role to Community User
+* Change the Profile to Hero
    
 * Click Save.
    

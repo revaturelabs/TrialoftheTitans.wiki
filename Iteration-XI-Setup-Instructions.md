@@ -229,8 +229,8 @@ The below instructions will help you in setting up Salesforce, changing required
 
 * On the left-hand side, click “Login & Registration." Scroll to the bottom where you will find a Checkbox labeled “Allow customers and partners to self-register”. Toggle this ON.<br>
    
-* Under the section the Checkbox opened up, locate the Profile drop down menu, select the “Customer Community User”, and then hit Save at the bottom. (Do NOT assign an Account)<br>
-![EnableCapture](https://user-images.githubusercontent.com/18347294/160442794-be469f2c-a4a1-4ee1-a9cb-8807197024c2.JPG)
+* Under the section the Checkbox opened up, locate the Profile drop down menu, select the “Hero”, and then hit Save at the bottom. (Do NOT assign an Account)<br>
+<img width="807" alt="Selecting Hero profile in Login & Registration" src="https://user-images.githubusercontent.com/94094697/161162359-e40bd385-5a43-42b8-aa37-b46eea87c491.png">
    
 * Make sure to return to the Hero Profile to edit, and set every single Custom Object to Read permission at a minimum. Here are our suggested settings:
 

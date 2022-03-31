@@ -104,6 +104,7 @@ The below instructions will help you in installing the TrialOfTheTitans base pac
 
 ### Step 6: Install PortfolioPackage:<br>
 * Install the PortfolioPackage by opening the integrated terminal and running this command:
+
     `sfdx force:package:install --package "PortfolioPackage@0.1.0-1"`
    
 </details>

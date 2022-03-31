@@ -19,17 +19,66 @@ Quick Access
 
 ### portfolioHubHeroInfo
 Description:
-* 
+* Shows basic info about the User/Hero: Name (editable), title, profile picture, and any certifications the user/hero has earned.
 
 Variables/properties:
-* 
+```js
+    // Conditional rendering
+    isEditing = false;
+    isShowingCertList = false;
+    isCertListEmpty = true;
 
-Internal variables/properties:
-* 
+    // record-edit-form
+    objectApiName = 'User';
+    recordId; // from Wire
+    nameField = NAME_FIELD;
 
+    // Hero info properties for wire service response
+    wireResponse;                       // Holds data from wire to refresh with refreshApex()
 
-* Object for display:  
-  * 
+    @track profileImgSrc;               // Url to profile image resource    (User.FullPhotoUrl)
+    @track heroName;                    // Name to display                  (User.Name)
+    @track heroTitle;                   // Prospective job title            (Account?)
+    @track certList;                    // If user has certification, show under name/title
+```
+Methods:
+```js
+    /**
+     * Get Hero info from org
+     *      profile img source
+     *      hero name
+     *      hero job title
+     */
+    @wire(getBasicUserInfo) 
+    getHeroInfo(value)
+
+    /**
+     * Get certification data from org
+     *      Image Url
+     *      Name
+     *      Date Issued]
+     */
+    @wire(getCertifications)
+    certifications({ error, data })
+```
+
+Apex/Objects
+```java
+    UserInfoHelper.cls
+
+    // [SELECT Id,Name,FullPhotoUrl FROM User LIMIT 1][0]
+    public static User getBasicUserInfo() {}
+
+    /** 
+     *  [
+     *      SELECT Image_URL__c,Certification_Exam__r.Name,Date_Issued__c 
+     *      FROM Certification__c 
+     *      WHERE User__c = :UserInfo.getUserId()
+     *  ]
+     */
+    public static List<Certification__c> getCertifications() {}
+```
+
 
 ***
 

@@ -101,6 +101,10 @@ The below instructions will help you in installing the TrialOfTheTitans base pac
    
 ### Step 5: Deploy Final Manifest:<br>
    a) Iteration-XI-LastDeploy-DataFactory.xml<br>
+
+### Step 6: Install PortfolioPackage:<br>
+* Install the PortfolioPackage by opening the integrated terminal and running this command:
+    `sfdx force:package:install --package "PortfolioPackage@0.1.0-1"`
    
 </details>
 
@@ -291,7 +295,10 @@ The below instructions will help you in setting up and creating a Community Site
 * You have now created your digital experiences site!
    
 * Proceed to the next section to set up a user for the site. If you have not created the appropriate profiles yet please return to the Salesforce User Setup section and do so at this time.<br>
-   
+
+### Step 4:
+Create the Exam Interview Page:
+
 </details>
 
 ## Test User/Account/Contact:

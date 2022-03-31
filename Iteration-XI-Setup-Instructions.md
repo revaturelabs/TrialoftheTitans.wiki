@@ -160,7 +160,9 @@ The below instructions will help you in setting up Salesforce, changing required
 
 * Name your new profile “Hero”
 
-* In the same way as with the TitanTrainer profile, enable all custom Apex Classes, and give (minimum) Read access to all Custom, Account, and Contact Objects.
+* In the same way as with the TitanTrainer profile, enable all custom Apex Classes, and give (minimum) Read access to Account and Contact Objects. 
+
+<strong>You will need to return to this profile after setting up Experience Site to apply CRUD permissions to Custom Objects</strong>
 
 ### Step 3: Set SysAdmin to have Role ‘The Man’: <br>
    
@@ -230,6 +232,11 @@ The below instructions will help you in setting up Salesforce, changing required
 * Under the section the Checkbox opened up, locate the Profile drop down menu, select the “Customer Community User”, and then hit Save at the bottom. (Do NOT assign an Account)<br>
 ![EnableCapture](https://user-images.githubusercontent.com/18347294/160442794-be469f2c-a4a1-4ee1-a9cb-8807197024c2.JPG)
    
+* Make sure to return to the Hero Profile to edit, and set every single Custom Object to Read permission at a minimum. Here are our suggested settings:
+
+<img width="1201" alt="Hero profile Custom Object permissions" src="https://user-images.githubusercontent.com/94094697/161161663-628b6c5c-660e-4556-9626-399e5696eadf.png">
+
+
 * Make sure to return to Step 5 of the Deployment section and deploy the last manifest before proceeding further.
 
 

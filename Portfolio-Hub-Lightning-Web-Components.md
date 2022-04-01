@@ -10,6 +10,7 @@ KEY:
 Quick Access
 * ✔️[portfolioHubHeroInfo](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Lightning-Web-Components#portfoliohubheroinfo)
 * ✔️[aboutMeCMP](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Lightning-Web-Components#aboutmecmp)
+* ✔️[progressbar](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Lightning-Web-Components#progressbar)
 * ✔️[strengths](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Lightning-Web-Components#strengths)
 * ✔️[skills](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Lightning-Web-Components#skills)
 * ✔️[portfolioeducation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Lightning-Web-Components#portfolioeducation)
@@ -83,6 +84,18 @@ Apex/Objects
 ***
 
 ### aboutMeCMP
+Description:
+* 
+
+Variables: 
+* 
+
+Methods:
+* 
+
+***
+
+### progressbar
 Description:
 * 
 

@@ -116,28 +116,28 @@ Description:
 
 Variables:
 * category: the value that stores the data from the wire
-* @track isModalOpen: 
-* @track isSkillsModalOpen: 
-* @track wireRes: 
-* objectName:
-* nameField: 
-* skillCategory: 
-* skillUser: 
-* skillProgress: 
-* categoryObject: 
-* categoryName: 
-* categoryUser: 
+* @track isModalOpen: Boolean variable that controls the conditional rendering of the category modal.
+* @track isSkillsModalOpen: Boolean variable that controls the conditional rendering of the skills modal.
+* @track wireRes: holds data from the wire to use with the refreshApex() method.
+* Variables for record-edit forms
+  * objectName: variable that stores the API name of the Custom_Skill__c object.
+  * nameField: variable that stores the API name of the Custom_Skill__c name field.
+  * skillCategory: variable that stores the API name of the Custom_Skill__c category field.
+  * skillUser: variable that stores the API name of the Custom_Skill__c user field.
+  * skillProgress: variable that stores the API name of the Custom_Skill__c progress field.
+  * categoryObject: variable that stores the API name of the Category__c object.
+  * categoryName: variable that stores the API name of the Category__c name field.
+  * categoryUser: variable that stores the API name of the Category__c user field.
 
 Methods:
-* handleSuccess():
-* handleSkillSuccess():
-* openModal():
-* closeModal():
-* submitDetails():
-* closeSkillsModal():
-* openSkillsModal():
-* handleDelete(event):
-* handleDeleteSkill(event):
+* handleSuccess(): presents a toast event on submission of the category record-edit-form and refreshes apex.
+* handleSkillSuccess(): presents a toast event on submission of the custom skill record-edit-form and refreshes apex.
+* openModal(): changes isModalOpen to true.
+* closeModal(): changes isModalOpen to false.
+* closeSkillsModal(): changes isSkillsModalOpen to false.
+* openSkillsModal(): changes isSkillsModalOpen to true.
+* handleDelete(event): calls the deleteRecord method with the value parameter passed down by the event holding the id of the Category__c, and refreshes apex.
+* handleDeleteSkill(event): calls the deleteRecord method with the value parameter passed down by the event holding the id of the Custom_Skill__c and refreshes apex.
 
 Classes:
 * TestDataClass.cls

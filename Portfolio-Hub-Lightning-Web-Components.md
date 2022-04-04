@@ -90,10 +90,10 @@ This component allows the user to create an “about me” section,  which is a 
 
 Variables: 
 
-    @track error: This variables holds any error that may occurs during the transaction.
+    @track error: This variable holds any error that may occurs during the transaction.
     @track editbutton: Boolean variable that allows to conditional render the "About Me" section.
-    @track myVal: Variable that hold the API of the About_Me__c field;
-    @track wirevalue: Holds data from the wire to use with the refreshApex() method.
+    @track myVal: This variable holds the API of the About_Me__c field;
+    @track wirevalue: this variable holds data from the wire to use with the refreshApex() method.
     @track aboutMeRecord: Rich text type variable that holds the rich text inputted by the user. 
 
 Methods:
@@ -106,11 +106,12 @@ Methods:
 Classes:
  
  AboutMeCreationController : This class has 3 methods 
- public static void createAboutMeSection(String aboutMeRecInput): This method includes a Soql query to the database to create a new About_Me__c.
- public static void updateAboutMeSection(String aboutMeRecInput): This Method includes a Soql query to the database to update an About_Me__c that was 
- previously created. 
- public static List<About_Me_Record__c> getAboutMeRecord(): This method includes a Soql query to the database to retrieve data from the About_Me custom 
- object associated to the current user.
+ public static void createAboutMeSection(String aboutMeRecInput): This method includes a Soql query to the database to create 
+ a new About_Me__c.
+ public static void updateAboutMeSection(String aboutMeRecInput): This Method includes a Soql query to the database to update
+ an About_Me__c that was previously created. 
+ public static List<About_Me_Record__c> getAboutMeRecord(): This method includes a Soql query to the database to retrieve data
+ from the About_Me custom object associated to the current user.
 
 ***
 

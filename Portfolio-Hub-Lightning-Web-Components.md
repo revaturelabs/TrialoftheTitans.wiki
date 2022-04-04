@@ -84,14 +84,26 @@ Apex/Objects
 ***
 
 ### aboutMeCMP
-Description:
-* 
+Description: This component allows the user to create an “about me” section,  which is a brief segment in the resume that describes the greatest strengths and showcases the greatest professional accomplishments. We made use of the lightning-input-rich-text component which creates a rich text editor based on the Quill JS library, enabling the user to add, edit, format, and delete rich text. After the record is saved, the data is presented to the user making use of the  lightning-formatted-rich-text component, which is a read-only representation of rich text. 
 
 Variables: 
-* 
+    @track error: This variables holds any error that may occurs during the transaction.
+    @track editbutton: Boolean variable that allows to conditional render the "About Me" section.
+    @track myVal: Variable that hold the API of the About_Me__c field;
+    @track wirevalue: Holds data from the wire to use with the refreshApex() method.
+    @track aboutMeRecord: Rich text type variable that holds the rich text inputted by the user. 
 
 Methods:
-* 
+    handleEditIcon(): This method allows to conditional render fields of the component.
+    handleAboutMeChange(event): This method keeps track of the changes in the About_Me__c.
+    handleCancel(event): This method handles the action to take once the user makes click on the cancel button. Changes are not committed to the Org.
+    handleSaveAboutMe(): This method commits changes to the Org once the user clicks on it.
+
+Classes:
+AboutMeCreationController : This class has 3 methods 
+ public static void createAboutMeSection(String aboutMeRecInput): This method includes a Soql query to the database to create a new About_Me__c.
+ public static void updateAboutMeSection(String aboutMeRecInput): This Method includes a Soql query to the database to update an About_Me__c that was previously created. 
+ public static List<About_Me_Record__c> getAboutMeRecord(): This method includes a Soql query to the database to retrieve data from the About_Me custom object associated to the current user.
 
 ***
 

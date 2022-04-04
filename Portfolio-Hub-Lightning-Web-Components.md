@@ -100,7 +100,8 @@ Methods:
 
     handleEditIcon(): This method allows to conditional render fields of the component.
     handleAboutMeChange(event): This method keeps track of the changes in the About_Me__c.
-    handleCancel(event): This method handles the action to take once the user makes click on the cancel button. Changes are not committed to the Org.
+    handleCancel(event): This method handles the action to take once the user makes click on the cancel button. 
+    Changes are not committed to the Org.
     handleSaveAboutMe(): This method commits changes to the Org once the user clicks on it.
 
 Classes:

@@ -6,7 +6,7 @@
 * The User object can have relationships with every single object in every ERD, most of these relationships were omitted from Iteration X ERDs for display purposes.
 * As per Iteration X project team and the data model team, we decided not to alter the data model because it met the requirements of the project.
 
-![Exam ERD](https://user-images.githubusercontent.com/95704756/154518465-bad7c053-55a2-40f4-b51d-029ef1bac3f2.jpg)
+![Exam ERD](https://github.com/revaturelabs/TrialoftheTitans/blob/main/Data%20Model/updatedExamERDImage.PNG)
 
 ![Titan Core ERD](https://user-images.githubusercontent.com/95704756/154521553-b8120193-430f-4840-9581-c408cb3c7a7f.jpg)
 

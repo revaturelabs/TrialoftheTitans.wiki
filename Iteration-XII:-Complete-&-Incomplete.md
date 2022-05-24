@@ -4,11 +4,14 @@
 * Create an experience site that is distinct from Trial Of Titans'
 * Header and navigation bar
 * Search bar
-** Name
-** Technology
-** Location
-** Advanced Search
-***
+ * Search categories
+  * Name
+  * Technology
+  * Location
+ * Advanced Search
+  * Search by all three categories simultaneously 
+  * Allow remote workers?
+  * Allow open to relocation?
 * Search results
 * Miniature profile cards
 * Candidate profile modal with read-only access

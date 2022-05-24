@@ -4,7 +4,7 @@
 
 ## Installation and Site Setup Instructions
 * Please use the following link to access Installation and Setup Instructions:
-* [Installation and Setup](https://github.com/revaturelabs/TrialoftheTitans/wiki/Iteration-XI-Setup-Instructions)
+* [Installation and Setup](https://github.com/revaturelabs/TrialoftheTitans/wiki/Setup-Instructions-(Iteration-XII-Update))
 
 
 #### Deprecated Installation and Site Setup Instructions

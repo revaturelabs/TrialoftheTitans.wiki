@@ -8,6 +8,7 @@
 
 
 #### Deprecated Installation and Site Setup Instructions
+* Deprecated by Iteration XII: [Iteration XI Set Up Instructions](https://github.com/revaturelabs/TrialoftheTitans/wiki/Iteration-XI-Setup-Instructions#salesforce-user-setup)
 * Deprecated by Iteration XI: [Development Environment Instructions](https://github.com/revaturelabs/TrialoftheTitans/wiki/Development-Environment-Instructions)
 * Deprecated by Iteration XI: [Site Setup](https://github.com/revaturelabs/TrialoftheTitans/wiki/Site-Setup)
 

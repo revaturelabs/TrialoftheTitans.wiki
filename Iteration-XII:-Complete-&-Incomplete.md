@@ -1,9 +1,9 @@
 # Employer Partner Experience Site
 
-## Completed
+## Complete
 ## Incomplete (Left for Future Iterations)
 
 # User Profile "Saga" Page
 
-## Completed
+## Complete
 ## Incomplete (Left for Future Iterations)

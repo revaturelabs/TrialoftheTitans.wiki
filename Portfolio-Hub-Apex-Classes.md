@@ -11,7 +11,7 @@ KEY:
 
 Quick Access
 * ✔️[UserInfoHelper.cls](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Apex-Classes#userinfohelper)
-* ✔️[AboutMeCreationController.cls](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Apex-Classes#aboutmecreationcontroller)
+* ❌[AboutMeCreationController.cls](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Apex-Classes#aboutmecreationcontroller)
 * ✔️[GetEquivalencies.cls](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Apex-Classes#getequivalencies)
 * ✔️[TestDataClass.cls](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Apex-Classes#testdataclass)
 * ✔️[GetEducationInformation.cls](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Apex-Classes#geteducationinformation)
@@ -19,6 +19,8 @@ Quick Access
 * ✔️[honorsAwardsCardHelper.cls](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Apex-Classes#honorsawardscardhelper)
 * ✔️[portfolioProjectHelper.cls](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Apex-Classes#portfolioprojecthelper)
 * ✔️[portfolioHelper.cls](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Apex-Classes#portfoliohelper)
+* ❌[updateRemote](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Apex-Classes#updateremote)
+* ❌[getCertificationInfo](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Apex-Classes#getcertificationinfo)
 
 ***
 
@@ -147,5 +149,37 @@ Methods:
 
 - [ ] Tests Written?
  
+
+***
+### updateremote
+Description: 
+* 
+
+Public Methods:
+* 
+
+Private Methods:
+*
+
+- [ ] Tests Written? 
+
+
+***
+### getcertificationinfo
+Description: 
+* 
+
+Public Methods:
+* 
+
+Private Methods:
+*
+
+- [ ] Tests Written? 
+
+
+***
+
+
 
 ***

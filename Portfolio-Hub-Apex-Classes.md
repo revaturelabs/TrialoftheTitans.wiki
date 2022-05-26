@@ -36,6 +36,7 @@ Private Methods:
 
 - [x] Tests Written? 
 
+Code Coverage:
 
 ***
 
@@ -78,6 +79,9 @@ Public Methods:
 Private Methods:
 * None
 
+- [ ] Tests Written?
+
+Code Coverage:
 
 ***
 
@@ -163,6 +167,7 @@ Private Methods:
 
 - [ ] Tests Written? 
 
+Code Coverage:
 
 ***
 ### getcertificationinfo
@@ -177,6 +182,7 @@ Private Methods:
 
 - [ ] Tests Written? 
 
+Code Coverage:
 
 ***
 

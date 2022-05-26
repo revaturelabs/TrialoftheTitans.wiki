@@ -6,21 +6,30 @@
 KEY: 
 ✔️: Documentation up to date    
 ❌: Documentation is outdated 
+➖: Depreciated By Iteration XII (Archive on next iteration) 
 ```
 Quick Access
-* ✔️[portfolioHubHeroInfo](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Lightning-Web-Components#portfoliohubheroinfo)
-* ✔️[aboutMeCMP](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Lightning-Web-Components#aboutmecmp)
-* ✔️[progressbar](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Lightning-Web-Components#progressbar)
-* ✔️[strengths](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Lightning-Web-Components#strengths)
+* ❌[portfolioHubHeroInfo](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Lightning-Web-Components#portfoliohubheroinfo)
+* ❌[aboutMeCMP](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Lightning-Web-Components#aboutmecmp)
+* ❌[aboutMeCheckBoxes]()
+* ➖[progressbar](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Lightning-Web-Components#progressbar)
+* ➖[strengths](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Lightning-Web-Components#strengths)
 * ✔️[skills](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Lightning-Web-Components#skills)
-* ✔️[portfolioeducation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Lightning-Web-Components#portfolioeducation)
-* ✔️[portfolioexperience](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Lightning-Web-Components#portfolioexperience)
-* ✔️[honorsAwardsCard](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Lightning-Web-Components#honorsawardscard)
+* ❌[portfolioeducation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Lightning-Web-Components#portfolioeducation)
+* ➖[portfolioexperience](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Lightning-Web-Components#portfolioexperience)
+* ➖[honorsAwardsCard](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Lightning-Web-Components#honorsawardscard)
 * ✔️[lwcprojects](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Lightning-Web-Components#lwcprojects)
+* ❌[accomplishments]()
+* ❌[portfolioNavbar]()
+* ❌[portfolioNotifications]()
+* ❌[checkboxes]()
+* ❌[masteriesAndFeats]()
+* ➖[progressbarskillmatrix]()
+* ➖[relocateRemoteCheck]()
 
 ### portfolioHubHeroInfo
 Description:
-* Shows basic info about the User/Hero: Name (editable), title, profile picture, and any certifications the user/hero has earned.
+* Shows basic info about the User/Hero: Name (editable), title, profile picture, and any certifications the user/hero has earned. When a team is in the lead the background color of the header changes to that team's main color.
 
 Variables/properties:
 ```js

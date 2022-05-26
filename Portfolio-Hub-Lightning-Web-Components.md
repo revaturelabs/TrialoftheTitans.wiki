@@ -1,6 +1,6 @@
 #  LWC Components Updated by Iteration XII
 
-[Back to PortfolioHub](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Documentation)
+[Back to PortfolioHub Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Documentation)
 
 ```
 KEY: 

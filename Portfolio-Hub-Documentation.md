@@ -2,6 +2,7 @@
 (Updated by Iteration XII)
 
 ## Description
+The Portfolio Hub, also known as the "Saga Page" or "User Profile" is the central location for a user to add information about themselves and their accomplishments.  This hub also tracks their progress through their personal Trial of the Titans Saga.
 
 ***
 

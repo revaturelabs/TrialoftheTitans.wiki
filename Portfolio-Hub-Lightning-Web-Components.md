@@ -9,23 +9,23 @@ KEY:
 ➖: Depreciated By Iteration XII (Archive on next iteration) 
 ```
 Quick Access
-* ❌[portfolioHubHeroInfo](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Lightning-Web-Components#portfoliohubheroinfo)
-* ❌[aboutMeCMP](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Lightning-Web-Components#aboutmecmp)
-* ❌[aboutMeCheckBoxes]()
+* ✔️[portfolioHubHeroInfo](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Lightning-Web-Components#portfoliohubheroinfo)
+* ✔️[aboutMeCMP](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Lightning-Web-Components#aboutmecmp)
+* ❌[aboutMeCheckBoxes](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Lightning-Web-Components#aboutmecheckboxes)
 * ➖[progressbar](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Lightning-Web-Components#progressbar)
 * ➖[strengths](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Lightning-Web-Components#strengths)
 * ✔️[skills](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Lightning-Web-Components#skills)
-* ❌[portfolioeducation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Lightning-Web-Components#portfolioeducation)
+* ✔️[portfolioeducation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Lightning-Web-Components#portfolioeducation)
 * ➖[portfolioexperience](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Lightning-Web-Components#portfolioexperience)
 * ➖[honorsAwardsCard](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Lightning-Web-Components#honorsawardscard)
 * ✔️[lwcprojects](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Lightning-Web-Components#lwcprojects)
-* ❌[accomplishments]()
-* ❌[portfolioNavbar]()
-* ❌[portfolioNotifications]()
-* ❌[checkboxes]()
-* ❌[masteriesAndFeats]()
-* ➖[progressbarskillmatrix]()
-* ➖[relocateRemoteCheck]()
+* ❌[accomplishments](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Lightning-Web-Components#accomplishments)
+* ❌[portfolioNavbar](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Lightning-Web-Components#portfolionavbar)
+* ❌[portfolioNotifications](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Lightning-Web-Components#portfolionotifications)
+* ❌[checkboxes](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Lightning-Web-Components#checkboxes)
+* ❌[masteriesAndFeats](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Lightning-Web-Components#masteriesandfeats)
+* ➖[progressbarskillmatrix](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Lightning-Web-Components#progressbarskillmatrix)
+* ➖[relocateRemoteCheck](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Lightning-Web-Components#relocateRemoteCheck)
 
 ### portfolioHubHeroInfo
 Description:
@@ -95,7 +95,7 @@ Apex/Objects
 ### aboutMeCMP
 Description: 
 
-This component allows the user to create an “about me” section,  which is a brief segment in the resume that describes the greatest strengths and showcases the greatest professional accomplishments. We made use of the lightning-input-rich-text component which creates a rich text editor based on the Quill JS library, enabling the user to add, edit, format, and delete rich text. After the record is saved, the data is presented to the user making use of the  lightning-formatted-rich-text component, which is a read-only representation of rich text. 
+This component allows the user to create an “about me” section,  which is a brief segment in the resume that describes the greatest strengths and showcases the greatest professional accomplishments. We made use of the lightning-input-rich-text component which creates a rich text editor based on the Quill JS library, enabling the user to add, edit, format, and delete rich text. After the record is saved, the data is presented to the user making use of the lightning-formatted-rich-text component, which is a read-only representation of rich text. 
 
 Variables: 
 
@@ -124,10 +124,20 @@ Classes:
  from the About_Me custom object associated to the current user.
 
 ***
-
-### progressbar
+### aboutmecheckboxes
 Description:
 * 
+
+Variables: 
+* 
+
+Methods:
+* 
+
+***
+### progressbar
+Description:
+**(DEPRECIATED by Iteration XII)**
 
 Variables: 
 * 
@@ -139,7 +149,7 @@ Methods:
 
 ### strengths
 Description:
-* 
+**(DEPRECIATED by Iteration XII)**
 
 Variables: 
 * 
@@ -205,8 +215,10 @@ Fields needed on the Category__c custom object for functionality:
 Description:
 * Shows the education credentials of a person.
 * Displays a modal when the plus icon is clicked.
-* User can cancel input, however once they click an entry is made to the component and record is saved.
-* An entry can be deleted by clicking on the trash on the right hand side of each entry.
+* User can cancel input however, once they click an entry is made to the component, and the record is saved.
+* An entry can be deleted by clicking on the trash on the right-hand side of each entry.
+* Click a button to switch between certification and education
+* XII Update: Section renamed to be called "honors" in the app instead of education
 
 Variables:
 * modalChecker: boolean, used for conditional rendering of modal.
@@ -236,6 +248,7 @@ Apex Trigger:
 
 ### portfolioexperience
 Description:
+**(DEPRECIATED by Iteration XII)**
 * Shows the employment history of a person.
 * Displays a modal when the plus icon is clicked.
 * User can cancel input, however once they click an entry is made to the component and record is saved.
@@ -269,6 +282,7 @@ Apex Trigger:
 
 ### honorsAwardsCard
 Description: 
+**(DEPRECIATED by Iteration XII)**
 * Displays and honors and awards the client wishes to showcase
 * Add button brings up modal with LWC record-edit-form to fill out award name and date received.
 * Save button stores information on the Portfolio page, as well as in a custom object Award__c within Salesforce org.
@@ -339,7 +353,83 @@ Classes:
   * APEX class to fetch the projects that the user owns based on the User custom field on the Projects object. Also includes methods to delete and update projects. 
 
 ***
+### accomplishments
+Description:
+*
 
+Variables: 
+* 
+
+Methods:
+* 
+
+***
+### portfolionavbar
+Description:
+*
+
+Variables: 
+* 
+
+Methods:
+* 
+
+***
+### portfolionotifications
+Description:
+*
+
+Variables: 
+* 
+
+Methods:
+* 
+
+***
+### checkboxes
+Description:
+*
+
+Variables: 
+* 
+
+Methods:
+* 
+
+***
+### masteriesandfeats
+Description:
+*
+
+Variables: 
+* 
+
+Methods:
+* 
+
+***
+### progressbarskillmatrix
+Description:
+**(DEPRECIATED by Iteration XII)**
+
+Variables: 
+* 
+
+Methods:
+* 
+
+***
+### relocateRemoteCheck
+Description:
+**(DEPRECIATED by Iteration XII)**
+
+Variables: 
+* 
+
+Methods:
+* 
+
+***
 
 
 ***

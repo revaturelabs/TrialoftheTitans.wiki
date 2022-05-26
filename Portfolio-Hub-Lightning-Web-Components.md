@@ -11,7 +11,7 @@ KEY:
 Quick Access
 * ✔️[portfolioHubHeroInfo](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Lightning-Web-Components#portfoliohubheroinfo)
 * ✔️[aboutMeCMP](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Lightning-Web-Components#aboutmecmp)
-* ❌[aboutMeCheckBoxes](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Lightning-Web-Components#aboutmecheckboxes)
+* ✔️[aboutMeCheckBoxes](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Lightning-Web-Components#aboutmecheckboxes)
 * ➖[progressbar](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Lightning-Web-Components#progressbar)
 * ➖[strengths](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Lightning-Web-Components#strengths)
 * ✔️[skills](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Lightning-Web-Components#skills)
@@ -19,11 +19,11 @@ Quick Access
 * ➖[portfolioexperience](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Lightning-Web-Components#portfolioexperience)
 * ➖[honorsAwardsCard](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Lightning-Web-Components#honorsawardscard)
 * ✔️[lwcprojects](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Lightning-Web-Components#lwcprojects)
-* ❌[accomplishments](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Lightning-Web-Components#accomplishments)
-* ❌[portfolioNavbar](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Lightning-Web-Components#portfolionavbar)
-* ❌[portfolioNotifications](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Lightning-Web-Components#portfolionotifications)
-* ❌[checkboxes](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Lightning-Web-Components#checkboxes)
-* ❌[masteriesAndFeats](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Lightning-Web-Components#masteriesandfeats)
+* ✔️[accomplishments](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Lightning-Web-Components#accomplishments)
+* ✔️[portfolioNavbar](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Lightning-Web-Components#portfolionavbar)
+* ✔️[portfolioNotifications](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Lightning-Web-Components#portfolionotifications)
+* ✔️[checkboxes](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Lightning-Web-Components#checkboxes)
+* ✔️[masteriesAndFeats](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Lightning-Web-Components#masteriesandfeats)
 * ➖[progressbarskillmatrix](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Lightning-Web-Components#progressbarskillmatrix)
 * ➖[relocateRemoteCheck](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Lightning-Web-Components#relocateRemoteCheck)
 
@@ -354,8 +354,13 @@ Classes:
 
 ***
 ### accomplishments
-Description:
-*
+Description: 
+* Displays totals for:
+     * Feats completed
+     * Number of Titans conquered
+     * Trials completed
+     * Arete Score
+Currently, this only has placeholders and was not fully implemented in Iteration XII to be fully functional.
 
 Variables: 
 * 
@@ -366,7 +371,7 @@ Methods:
 ***
 ### portfolionavbar
 Description:
-*
+A navbar that houses the "go to home" button that should redirect the hero back the home ToTT page. Also houses the portfolioNotifications.
 
 Variables: 
 * 
@@ -377,7 +382,7 @@ Methods:
 ***
 ### portfolionotifications
 Description:
-*
+Provides notifications for the Hero to see and is located on the portfolioNavbar
 
 Variables: 
 * 
@@ -388,7 +393,7 @@ Methods:
 ***
 ### checkboxes
 Description:
-*
+these are the checkboxes where the hero can show that they are willing to work remotely or relocate. In a future iteration (not completed in iteration XII) the employer should be able to filter heros by this checkbox.
 
 Variables: 
 * 
@@ -399,7 +404,7 @@ Methods:
 ***
 ### masteriesandfeats
 Description:
-*
+Tabs to switch between showing the masteriesTab component and the feats component
 
 Variables: 
 * 

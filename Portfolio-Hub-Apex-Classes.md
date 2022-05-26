@@ -19,7 +19,6 @@ Quick Access
 * ✔️[honorsAwardsCardHelper.cls](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Apex-Classes#honorsawardscardhelper)
 * ✔️[portfolioProjectHelper.cls](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Apex-Classes#portfolioprojecthelper)
 * ✔️[portfolioHelper.cls](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Apex-Classes#portfoliohelper)
-* ❌[updateRemote](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Apex-Classes#updateremote)
 * ❌[getCertificationInfo](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Apex-Classes#getcertificationinfo)
 
 ***
@@ -40,12 +39,20 @@ Code Coverage:
 
 ***
 
-### AboutMeCreationController
+### AboutMeCreationController updates the checkboxes when the update button is pressed
 Description: 
 * 
 
-Variables:
-* 
+Public Methods:
+* updateRemote - updates the checkboxes when the update button is pressed
+
+Private Methods:
+*
+
+- [ ] Tests Written? 
+
+Code Coverage:
+
 
 ***
 
@@ -155,24 +162,10 @@ Methods:
  
 
 ***
-### updateremote
-Description: 
-* 
 
-Public Methods:
-* 
-
-Private Methods:
-*
-
-- [ ] Tests Written? 
-
-Code Coverage:
-
-***
 ### getcertificationinfo
 Description: 
-* 
+calls in the portfolioeducation component to get the certification info needed
 
 Public Methods:
 * 

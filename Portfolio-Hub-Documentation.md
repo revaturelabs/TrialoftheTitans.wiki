@@ -13,8 +13,7 @@ The Portfolio Hub, also known as the "Saga Page" or "User Profile" is the centra
    * ## [Apex Classes](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Apex-Classes)
 
 ***
-## Wireframes
-   * ##
-
 ## Notes
    * ## 
+
+***

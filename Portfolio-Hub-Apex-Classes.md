@@ -1,17 +1,24 @@
 # Apex Classes
 
-[Back to PortfolioHub](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Documentation)
+[Back to PortfolioHub Documentation](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Documentation)
+
+```
+KEY: 
+✔️: Documentation up to date    
+❌: Documentation is outdated 
+➖: Depreciated By Iteration XII (Archive on next iteration) 
+```
 
 Quick Access
-* [UserInfoHelper.cls](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Apex-Classes#userinfohelper)
-* [AboutMeCreationController.cls](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Apex-Classes#aboutmecreationcontroller)
-* [GetEquivalencies.cls](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Apex-Classes#getequivalencies)
-* [TestDataClass.cls](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Apex-Classes#testdataclass)
-* [GetEducationInformation.cls](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Apex-Classes#geteducationinformation)
-* [GetExperiencesInformation.cls](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Apex-Classes#getexperiencesinformation)
-* [honorsAwardsCardHelper.cls](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Apex-Classes#honorsawardscardhelper)
-* [portfolioProjectHelper.cls](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Apex-Classes#portfolioprojecthelper)
-* [portfolioHelper.cls](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Apex-Classes#portfoliohelper)
+* ✔️[UserInfoHelper.cls](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Apex-Classes#userinfohelper)
+* ✔️[AboutMeCreationController.cls](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Apex-Classes#aboutmecreationcontroller)
+* ✔️[GetEquivalencies.cls](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Apex-Classes#getequivalencies)
+* ✔️[TestDataClass.cls](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Apex-Classes#testdataclass)
+* ✔️[GetEducationInformation.cls](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Apex-Classes#geteducationinformation)
+* ✔️[GetExperiencesInformation.cls](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Apex-Classes#getexperiencesinformation)
+* ✔️[honorsAwardsCardHelper.cls](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Apex-Classes#honorsawardscardhelper)
+* ✔️[portfolioProjectHelper.cls](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Apex-Classes#portfolioprojecthelper)
+* ✔️[portfolioHelper.cls](https://github.com/revaturelabs/TrialoftheTitans/wiki/Portfolio-Hub-Apex-Classes#portfoliohelper)
 
 ***
 

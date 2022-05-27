@@ -352,7 +352,7 @@ The below instructions will help you in setting up and creating a Test User for 
    
 * Create a contact based on the account you just created.
    
-* Now using the dropdown on the far right click Enable Community User.
+* Now using the dropdown on the far right click Enable Customer User.
    
 * When the page loads add a working email and make sure their username and nickname are globally unique.
    
